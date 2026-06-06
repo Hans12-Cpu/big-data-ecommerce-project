@@ -1,0 +1,7 @@
+raw_item_rows: 112650
+clean_rows: 110189
+delivered_orders: 96470
+total_revenue: 15418394.83
+avg_delivery_days: 12.41
+anomaly_count: 1698
+anomaly_threshold: 816.23

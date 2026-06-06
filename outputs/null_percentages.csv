@@ -1,0 +1,6 @@
+column_name,null_count,null_percentage
+customer_state,0,0.0
+category,0,0.0
+delivery_days,0,0.0
+primary_payment_type,3,0.0027
+payment_value,3,0.0027

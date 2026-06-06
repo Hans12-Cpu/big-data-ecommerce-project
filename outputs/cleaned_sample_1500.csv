@@ -1,0 +1,1501 @@
+order_id,item,state,city,category,month,quarter,payment,price,freight,revenue,delivery_days
+0005f50442cb953dcd1d21e1fb923495,1,SP,jandira,books_technical,2018-07,2018-Q3,credit_card,53.99,11.4,65.39,2
+00061f2a7bc09da83e415a52dc8a4af1,1,SP,piracicaba,health_beauty,2018-03,2018-Q1,credit_card,59.99,8.88,68.87,5
+00063b381e2406b52ad429470734ebd5,1,SP,monte alto,fashion_bags_accessories,2018-07,2018-Q3,credit_card,45.0,12.98,57.98,11
+000f25f4d72195062c040b12dce9a18a,1,RJ,volta redonda,office_furniture,2018-03,2018-Q1,credit_card,119.99,44.4,164.39,15
+001021efaa8636c29475e7734483457d,1,PR,ivaipora,fashion_bags_accessories,2018-02,2018-Q1,credit_card,49.0,15.1,64.1,9
+0011d82c4b53e22e84023405fb467e57,1,SP,sao paulo,luggage_accessories,2018-01,2018-Q1,credit_card,289.0,26.33,315.33,10
+00130c0eee84a3d909e75bc08c5c3ca1,1,SP,sao bernardo do campo,food,2018-06,2018-Q2,boleto,27.9,7.94,35.84,2
+0017afd5076e074a48f1f1a4c7bac9c5,1,AL,campo alegre,computers_accessories,2017-04,2017-Q2,credit_card,809.1,44.29,853.39,47
+001dbc16dc51075e987543d23a0507c7,1,MG,santos dumont,bed_bath_table,2017-01,2017-Q1,credit_card,69.9,18.0,87.9,16
+00276d5c3491fbf55305e26891040df9,1,PR,cambe,furniture_decor,2018-02,2018-Q1,credit_card,44.9,23.22,68.12,31
+003423b755b562962a6225a8de40d12e,1,BA,medeiros neto,garden_tools,2018-07,2018-Q3,boleto,232.75,28.58,261.33,16
+003a94f778ef8cfd50247c8c1b582257,1,MS,campo grande,construction_tools_construction,2018-08,2018-Q3,credit_card,39.9,18.08,57.98,21
+004345d16a1ab2c21962992c721c8643,1,GO,aguas lindas de goias,housewares,2018-07,2018-Q3,voucher,37.9,15.37,53.27,7
+0046e1d57f4c07c8c92ab26be8c3dfc0,1,SP,sao paulo,unknown,2017-09,2017-Q3,credit_card,7.79,7.78,15.57,3
+004eab0fd8f28adaf8d488976f77febe,1,RJ,rio de janeiro,sports_leisure,2017-08,2017-Q3,credit_card,21.5,11.98,33.48,1
+00526a9d4ebde463baee25f386963ddc,2,SP,ferraz de vasconcelos,food,2018-08,2018-Q3,credit_card,33.89,8.4,42.29,9
+00526a9d4ebde463baee25f386963ddc,1,SP,ferraz de vasconcelos,food,2018-08,2018-Q3,credit_card,33.89,8.4,42.29,9
+00526a9d4ebde463baee25f386963ddc,4,SP,ferraz de vasconcelos,food,2018-08,2018-Q3,credit_card,33.89,8.4,42.29,9
+00526a9d4ebde463baee25f386963ddc,3,SP,ferraz de vasconcelos,food,2018-08,2018-Q3,credit_card,33.89,8.4,42.29,9
+005e5166e99d1e4d0c4f808b0540ba94,1,SC,itajai,computers_accessories,2018-02,2018-Q1,boleto,120.1,16.6,136.7,34
+0068c109948b9a1dfb8530d1978acef3,1,MT,cuiaba,air_conditioning,2018-01,2018-Q1,boleto,35.9,15.79,51.69,17
+0068c109948b9a1dfb8530d1978acef3,2,MT,cuiaba,air_conditioning,2018-01,2018-Q1,boleto,35.9,15.79,51.69,17
+006e05e81c068ddc38e48ebe189b922e,1,MG,santa luzia,watches_gifts,2017-12,2017-Q4,credit_card,29.0,14.1,43.1,7
+00772b2af35643653f108fdac1155ee3,1,SP,indaiatuba,sports_leisure,2017-04,2017-Q2,credit_card,37.0,10.96,47.96,12
+0084e195fbd72ae51599af47f04afede,1,RS,porto alegre,computers_accessories,2018-03,2018-Q1,credit_card,89.9,23.13,113.03,51
+00891ba5de66f55000ee358ceea9b345,1,DF,brasilia,sports_leisure,2017-05,2017-Q2,credit_card,133.0,16.69,149.69,9
+008a1b3db2a8bf63418c2cf7c7f494b1,1,MG,brumadinho,health_beauty,2018-04,2018-Q2,credit_card,14.89,18.23,33.12,31
+00946f674d880be1f188abc10ad7cf46,1,SP,osasco,pet_shop,2017-12,2017-Q4,credit_card,99.9,18.57,118.47,8
+00946f674d880be1f188abc10ad7cf46,2,SP,osasco,pet_shop,2017-12,2017-Q4,credit_card,99.9,14.35,114.25,8
+00949655cdd8d0465e433a5e6c9643e5,1,SP,sao paulo,construction_tools_construction,2018-06,2018-Q2,boleto,18.0,7.87,25.87,3
+0098dbda25722a3f019fe252a0cd10b3,1,GO,sao joao d'alianca,bed_bath_table,2017-09,2017-Q3,boleto,143.54,21.49,165.03,13
+009e11afa25aa95ae78e60a793995c9b,1,AM,manaus,garden_tools,2017-10,2017-Q4,credit_card,30.99,34.15,65.14,12
+00a12754417a49a9dec20361849aa917,1,SP,sao paulo,housewares,2018-05,2018-Q2,credit_card,48.9,8.82,57.72,2
+00a250dbdb3153cc6ecf4d3f07ef6a17,1,SP,sao jose dos campos,perfumery,2017-12,2017-Q4,credit_card,53.99,7.78,61.77,4
+00ab9fa91aafa3d881164b0da48999aa,1,MG,nova lima,small_appliances_home_oven_and_coffee,2018-05,2018-Q2,credit_card,579.0,65.34,644.34,13
+00ad1a02d4d9decad15c7e8f8a9470cc,1,CE,caucaia,watches_gifts,2018-08,2018-Q3,boleto,49.0,19.25,68.25,13
+00b44ba3d7c4a5e9a9ebafef9150781d,1,SP,santo andre,fashion_bags_accessories,2018-08,2018-Q3,credit_card,59.9,7.68,67.58,2
+00b4a910f64f24dbcac04fe54088a443,1,RJ,rio de janeiro,garden_tools,2017-01,2017-Q1,voucher,33.99,16.6,50.59,8
+00b6e66f005a657a6b13eedcacdf9342,1,RJ,macae,telephony,2018-08,2018-Q3,credit_card,199.0,39.66,238.66,10
+00b6e66f005a657a6b13eedcacdf9342,2,RJ,macae,telephony,2018-08,2018-Q3,credit_card,199.0,39.66,238.66,10
+00b7174ea52bb811ebe2663add51afc0,1,SP,votuporanga,auto,2018-05,2018-Q2,credit_card,69.9,23.07,92.97,5
+00c47fefb9a49baec12ab3654d7f548e,1,AP,macapa,auto,2017-12,2017-Q4,credit_card,199.0,67.69,266.69,41
+00c9f7d4b0e87781465e562dc109f6aa,1,GO,rio verde,auto,2017-05,2017-Q2,credit_card,14.99,15.1,30.09,10
+00c9f7d4b0e87781465e562dc109f6aa,2,GO,rio verde,auto,2017-05,2017-Q2,credit_card,14.99,15.1,30.09,10
+00c9f7d4b0e87781465e562dc109f6aa,3,GO,rio verde,auto,2017-05,2017-Q2,credit_card,14.99,15.1,30.09,10
+00c9f7d4b0e87781465e562dc109f6aa,4,GO,rio verde,auto,2017-05,2017-Q2,credit_card,14.99,15.1,30.09,10
+00cfabbe2a93b70beeec4894f86712a8,1,SC,palhoca,furniture_decor,2017-06,2017-Q2,boleto,29.99,15.11,45.1,12
+00d0ff2017f9ea13dd7eec7470ca473a,1,SP,pederneiras,health_beauty,2018-06,2018-Q2,boleto,56.0,18.69,74.69,9
+00d831d5c3ea03b7cd6f883ad799c7e4,1,SP,sao paulo,health_beauty,2018-03,2018-Q1,credit_card,128.9,9.26,138.16,5
+00dc6ad47477b3b62d3c0acbe98a82a4,1,PE,caruaru,art,2018-02,2018-Q1,credit_card,110.99,33.23,144.22,19
+00e365f4fc03d1098841af23d05c17a6,1,PR,cascavel,watches_gifts,2018-08,2018-Q3,credit_card,175.0,19.33,194.33,9
+00e4050fe32e786290a29c61141e979f,1,MG,contagem,fashion_bags_accessories,2017-08,2017-Q3,credit_card,49.9,14.1,64.0,12
+00e5b655df1cc911466758210325c67c,1,MG,pouso alegre,toys,2017-07,2017-Q3,credit_card,44.9,11.85,56.75,11
+00e5b655df1cc911466758210325c67c,2,MG,pouso alegre,toys,2017-07,2017-Q3,credit_card,44.9,11.85,56.75,11
+00e6bc6b166eb28b4502c1cad4457248,1,SP,osasco,watches_gifts,2018-07,2018-Q3,credit_card,132.9,19.03,151.93,4
+00efb72d8e18533f736e86770705d094,1,DF,brasilia,health_beauty,2018-06,2018-Q2,credit_card,66.99,22.97,89.96,9
+00f1bb0af030935db1745ee28367ea26,1,ES,cachoeiro de itapemirim,watches_gifts,2018-08,2018-Q3,credit_card,268.9,19.98,288.88,12
+00f2c876aa08fbba04199823952e96c1,1,RJ,rio de janeiro,housewares,2017-04,2017-Q2,boleto,69.0,17.22,86.22,12
+00f57f2ccce2a2e3f393fe8f5e616e0d,1,RJ,teresopolis,home_construction,2018-07,2018-Q3,credit_card,225.0,60.81,285.81,8
+00f621226c6f4e938348f6f3a71fdc62,1,MG,passos,cool_stuff,2018-05,2018-Q2,boleto,199.0,32.79,231.79,8
+00f7c5b41250e0126ced62d612ff4711,1,PI,piripiri,sports_leisure,2018-01,2018-Q1,boleto,45.0,35.67,80.67,12
+00faa6afcde74aaa630e1d2fda2bb0f7,1,ES,sao gabriel da palha,party_supplies,2018-08,2018-Q3,boleto,22.5,18.26,40.76,9
+00fb055886536063afa0dbee07a0944f,1,RJ,rio de janeiro,toys,2017-05,2017-Q2,boleto,11.9,16.79,28.69,8
+00fb055886536063afa0dbee07a0944f,2,RJ,rio de janeiro,toys,2017-05,2017-Q2,boleto,11.9,16.79,28.69,8
+00fc308dd7f0937682698becaa9dcc45,1,MG,belo horizonte,housewares,2018-08,2018-Q3,voucher,85.71,18.4,104.11,8
+00fed9e582d5a3e38566872eec164ac6,2,RJ,santo antonio de padua,bed_bath_table,2017-09,2017-Q3,credit_card,179.99,26.1,206.09,13
+00fed9e582d5a3e38566872eec164ac6,1,RJ,santo antonio de padua,bed_bath_table,2017-09,2017-Q3,credit_card,179.99,26.1,206.09,13
+01074135a88ffa5978eaadfc7f482f2b,1,MG,montalvania,sports_leisure,2018-03,2018-Q1,credit_card,89.9,26.71,116.61,18
+0108fba93678555ad1cec9c267848187,1,SP,sao paulo,sports_leisure,2017-06,2017-Q2,credit_card,199.0,20.12,219.12,3
+010c995323bc17d8156fbe2c37fed63e,1,SP,guapiacu,electronics,2017-03,2017-Q1,credit_card,42.0,14.12,56.12,6
+0115d160c5fbd758a139ff90821db60d,1,MG,patos de minas,construction_tools_construction,2017-08,2017-Q3,boleto,389.0,22.63,411.63,20
+011a43bc9bb525517251ebb3ebc99b69,1,SP,sao paulo,bed_bath_table,2018-04,2018-Q2,credit_card,899.0,21.2,920.2,5
+0120e3dd2696a3bbb68dc2860815f7f2,1,RJ,rio de janeiro,small_appliances,2018-03,2018-Q1,credit_card,239.0,19.25,258.25,15
+01218a8a807fc187849529e6f12237a9,1,PR,pinhais,computers_accessories,2017-10,2017-Q4,credit_card,13.99,16.11,30.1,10
+012a238ab54294a3b365812ccc82b135,1,SP,campinas,furniture_decor,2017-09,2017-Q3,credit_card,45.9,12.65,58.55,12
+012a238ab54294a3b365812ccc82b135,2,SP,campinas,furniture_decor,2017-09,2017-Q3,credit_card,45.9,12.71,58.61,12
+012a238ab54294a3b365812ccc82b135,3,SP,campinas,furniture_decor,2017-09,2017-Q3,credit_card,45.9,12.71,58.61,12
+012e93f8170eb75b2f2f650629d04517,1,ES,vitoria,fashion_bags_accessories,2018-02,2018-Q1,credit_card,50.0,15.1,65.1,6
+013a98b3a668bcef05b98898177f6923,1,RJ,mendes,bed_bath_table,2018-08,2018-Q3,credit_card,63.0,23.35,86.35,6
+013a98b3a668bcef05b98898177f6923,2,RJ,mendes,bed_bath_table,2018-08,2018-Q3,credit_card,89.0,23.35,112.35,6
+0143924743f240e1fdcd6a8918fbe147,1,SP,guarulhos,cool_stuff,2017-07,2017-Q3,credit_card,99.99,11.9,111.89,3
+014405982914c2cde2796ddcf0b8703d,1,RJ,mesquita,perfumery,2017-07,2017-Q3,credit_card,27.9,3.81,31.71,5
+014405982914c2cde2796ddcf0b8703d,2,RJ,mesquita,sports_leisure,2017-07,2017-Q3,credit_card,21.33,25.39,46.72,5
+015975a1ff4fdab8ae6f42eaaffd39fb,1,AL,piacabucu,stationery,2018-01,2018-Q1,credit_card,129.0,38.45,167.45,24
+015a7c64361928a0782ec0e705174b6d,1,RS,liberato salzano,telephony,2018-06,2018-Q2,boleto,12.99,18.23,31.22,12
+016495aaab3fb481dc9decab2b4fdbfb,1,SP,hortolandia,books_general_interest,2017-11,2017-Q4,boleto,15.0,7.78,22.78,3
+0168a7f186c1f066748d15d8c51f489a,1,SP,suzano,housewares,2017-05,2017-Q2,boleto,149.9,8.3,158.2,5
+016a938f2b34aa5ef05027fc83f5b81b,2,RJ,rio de janeiro,small_appliances,2018-01,2018-Q1,credit_card,299.0,22.58,321.58,7
+016a938f2b34aa5ef05027fc83f5b81b,1,RJ,rio de janeiro,small_appliances,2018-01,2018-Q1,credit_card,299.0,22.58,321.58,7
+016b1af508245e59ef75d83e3fe20a92,1,PR,roncador,cool_stuff,2017-04,2017-Q2,boleto,129.99,17.65,147.64,13
+016c6bb57a9de6b4e8f938fa6dde61b3,1,RS,frederico westphalen,stationery,2017-11,2017-Q4,credit_card,129.9,16.67,146.57,8
+016fbc333d66b414be541c6159576c40,1,RJ,rio de janeiro,sports_leisure,2018-05,2018-Q2,credit_card,84.9,18.52,103.42,12
+01825d0debce07b6502f4aff38a00e69,1,BA,coronel joao sa,bed_bath_table,2018-07,2018-Q3,credit_card,189.0,23.25,212.25,14
+0193517cd10a54473b6fd8392b58313f,1,PE,terra nova,cool_stuff,2018-06,2018-Q2,credit_card,209.99,57.94,267.93,14
+019886de8f385a39b75bedbb726fd4ef,1,MS,campo grande,housewares,2018-02,2018-Q1,credit_card,159.9,28.5,188.4,13
+019bdbaef5b5121c9b1811976aa510a5,2,SC,campos novos,furniture_decor,2018-05,2018-Q2,boleto,35.0,19.32,54.32,10
+019bdbaef5b5121c9b1811976aa510a5,1,SC,campos novos,furniture_decor,2018-05,2018-Q2,boleto,35.0,19.32,54.32,10
+019ccfeea1ea9afbebdad57d65f2e36f,1,RJ,rio claro,fashion_underwear_beach,2017-11,2017-Q4,credit_card,152.0,15.81,167.81,10
+019d79b37e56c6d56d6323fed0c54d70,1,GO,nova america,computers_accessories,2017-05,2017-Q2,credit_card,51.0,15.11,66.11,16
+01a0013ddc7cd129e350e8671b56a263,1,GO,pires do rio,garden_tools,2017-03,2017-Q1,credit_card,579.0,24.5,603.5,20
+01a0013ddc7cd129e350e8671b56a263,3,GO,pires do rio,garden_tools,2017-03,2017-Q1,credit_card,579.0,24.5,603.5,20
+01a0013ddc7cd129e350e8671b56a263,2,GO,pires do rio,garden_tools,2017-03,2017-Q1,credit_card,579.0,24.5,603.5,20
+01a49649881d677e0c901ca0f6564382,1,MG,belo horizonte,auto,2018-05,2018-Q2,boleto,12.9,7.71,20.61,9
+01a6ad782455876aa89081449d49c452,1,RS,santo angelo,telephony,2018-01,2018-Q1,credit_card,34.99,15.1,50.09,14
+01b15a896c5842077af2aaf4a9f94309,1,MG,conselheiro lafaiete,pet_shop,2018-03,2018-Q1,boleto,109.99,19.74,129.73,28
+01b84214591ddd4edad9fa4a1f344f84,1,SP,ribeirao preto,musical_instruments,2018-01,2018-Q1,credit_card,629.9,21.66,651.56,13
+01be2f7ca246adb9112cb75096af2ee0,1,RJ,rio de janeiro,unknown,2018-02,2018-Q1,credit_card,157.77,14.85,172.62,14
+01c26a0b2736899633cfd6a3c1749428,1,SP,santos,baby,2017-04,2017-Q2,credit_card,59.99,11.81,71.8,41
+01c2c8708930c4fb8ed278dfe7ec93c7,1,SC,balneario camboriu,computers_accessories,2017-11,2017-Q4,credit_card,239.99,17.44,257.43,4
+01d3d4cb8c553d507dfd26fbd8b41e95,1,RJ,monnerat,office_furniture,2017-10,2017-Q4,credit_card,114.94,34.16,149.1,18
+01d907b3e209269e120a365fc2b97524,1,SP,ferraz de vasconcelos,bed_bath_table,2017-08,2017-Q3,credit_card,151.99,17.77,169.76,7
+01dbd2da9b685e6d444416f7825d0931,1,RS,porto alegre,fashion_bags_accessories,2017-10,2017-Q4,credit_card,33.6,15.1,48.7,16
+01dcbb39823b4cda39ddcc6679fb00ac,1,ES,vitoria,furniture_decor,2017-05,2017-Q2,voucher,39.9,17.6,57.5,9
+01dcbb39823b4cda39ddcc6679fb00ac,2,ES,vitoria,furniture_decor,2017-05,2017-Q2,voucher,39.9,17.6,57.5,9
+01dd7b32b57e2e5633984f61e456b046,1,SP,sao paulo,signaling_and_security,2018-04,2018-Q2,credit_card,16.0,7.87,23.87,4
+01e4121d4b2dcfb2ba6b8f367652aee8,1,RJ,petropolis,health_beauty,2017-10,2017-Q4,credit_card,98.0,12.69,110.69,4
+01eaa000fe5c9f80f535c3d0cad25a47,1,MG,andradas,stationery,2018-08,2018-Q3,credit_card,135.9,16.02,151.92,2
+01f11912a2c502cc940f607b1f6b2ab0,1,RJ,japuiba,garden_tools,2018-02,2018-Q1,credit_card,120.0,45.3,165.3,18
+01f74d38c7379a28cc0ac3d90e80c7ea,1,SC,ipora do oeste,sports_leisure,2018-01,2018-Q1,boleto,29.9,15.1,45.0,27
+02036bc298ab3c1efc98b116f420d646,1,PR,curitiba,health_beauty,2018-08,2018-Q3,credit_card,24.99,17.98,42.97,4
+0213da24bc9b884c4792ae4c54eb0bf3,1,RJ,rio de janeiro,auto,2017-11,2017-Q4,boleto,25.0,14.1,39.1,10
+0214781b6f9215eb09fb1b78de35b07e,1,SP,sao paulo,construction_tools_construction,2018-08,2018-Q3,credit_card,109.9,8.93,118.83,2
+021d0261c214591da7db51193c9aeb29,1,SP,sao bernardo do campo,auto,2017-09,2017-Q3,credit_card,179.49,9.45,188.94,1
+021d35119e0e191a4fa47715d479b6f8,1,SP,sao paulo,watches_gifts,2018-03,2018-Q1,credit_card,84.99,12.09,97.08,14
+0221d784b11a24077b3531e860b73434,1,CE,fortaleza,housewares,2017-12,2017-Q4,credit_card,32.0,17.63,49.63,12
+0222b443ebbd702540abbaf4f5ff7edf,1,AL,maceio,furniture_decor,2018-07,2018-Q3,credit_card,70.0,27.26,97.26,25
+022d47e6dd2e127493b8f51c8408078c,1,SP,sao caetano do sul,stationery,2018-01,2018-Q1,credit_card,99.0,13.71,112.71,9
+0232512713ff84ce6ae5c96971894149,1,SP,embu das artes,office_furniture,2018-03,2018-Q1,boleto,149.99,21.09,171.08,17
+023aa4b0585594124bc50e55e0e11a5f,1,SP,sao paulo,housewares,2018-04,2018-Q2,boleto,69.0,13.84,82.84,8
+023b3575b6649cf01cb239c0e9603262,1,SP,sao paulo,bed_bath_table,2017-12,2017-Q4,credit_card,149.9,21.54,171.44,18
+02447024ad7cd72fab1af9b28bebb901,1,SP,sao paulo,stationery,2018-04,2018-Q2,credit_card,73.9,11.62,85.52,2
+024f8681c73783017f7cd5d5b061be3a,1,SP,sao caetano do sul,watches_gifts,2017-09,2017-Q3,credit_card,49.0,7.78,56.78,2
+02546acbfd2949a1f63c44ad04978ea1,1,SP,sao jose dos campos,watches_gifts,2018-07,2018-Q3,credit_card,78.0,7.81,85.81,4
+02593f8472d9ab3c2620b1b46166c231,1,SP,sao paulo,toys,2017-07,2017-Q3,credit_card,499.9,10.75,510.65,13
+0259ec3c458d0e8c7564647a42408fa6,1,PR,querencia do norte,bed_bath_table,2018-03,2018-Q1,credit_card,79.9,19.53,99.43,19
+02624f7cd7272b3e027320023dbdc99b,1,SC,peritiba,computers_accessories,2017-10,2017-Q4,boleto,31.9,16.79,48.69,15
+026381d57420b32237d7d89a8daf21c9,1,RJ,belford roxo,pet_shop,2017-07,2017-Q3,credit_card,16.99,15.11,32.1,8
+026a8d09914c519feb34944477b6bd41,1,MG,belo horizonte,furniture_decor,2017-08,2017-Q3,credit_card,35.99,19.59,55.58,13
+027d2a0c2a94018f57fd1b15f32a18a3,1,SP,santo andre,stationery,2018-01,2018-Q1,credit_card,129.0,13.92,142.92,11
+027fb2504084c231e857f6cf558a9992,1,SP,barueri,sports_leisure,2017-10,2017-Q4,credit_card,124.9,17.12,142.02,5
+02852b112ad108b3d2b3d4ee198d84a8,1,BA,salvador,bed_bath_table,2017-11,2017-Q4,credit_card,69.9,50.15,120.05,49
+028587d8834cae89e572f1db671d0419,1,BA,itapitanga,luggage_accessories,2017-08,2017-Q3,credit_card,99.9,23.57,123.47,12
+0286e258217733541e80588e29c208c1,1,AL,maceio,sports_leisure,2017-10,2017-Q4,credit_card,58.9,22.73,81.63,13
+028aa70283170bf3cbfdce2c1b751cfa,1,MG,capinopolis,electronics,2018-08,2018-Q3,credit_card,64.5,19.64,84.14,6
+028cad58dbd393e348c73435f8192919,1,SP,lins,art,2018-07,2018-Q3,credit_card,99.99,15.01,115.0,9
+028dc52e12ddda803ec1e35eb0b7b0d9,1,SP,poa,toys,2017-12,2017-Q4,debit_card,49.99,11.73,61.72,2
+02b2c02d27d60c0e658675335ca80216,1,RJ,duque de caxias,garden_tools,2017-08,2017-Q3,credit_card,59.9,17.67,77.57,26
+02b39a781ee24f6997ad691ea7a01491,1,SP,sao paulo,computers_accessories,2017-12,2017-Q4,credit_card,105.0,21.57,126.57,7
+02b8c16664d3c254052472397ae6d244,1,SP,guaira,cool_stuff,2017-08,2017-Q3,boleto,108.0,13.1,121.1,9
+02bd92abe094825e0683bacaacb64285,1,TO,palmas,health_beauty,2017-11,2017-Q4,credit_card,59.9,25.7,85.6,17
+02c05171c3cd91c2cdce7e0f861c9a9d,1,MG,belo horizonte,telephony,2017-12,2017-Q4,boleto,29.99,14.1,44.09,12
+02c8a77069dc7fd1cf273312c3a6e499,1,RJ,cordeiro,unknown,2017-08,2017-Q3,credit_card,279.99,15.55,295.54,5
+02c9fa29186a8d00b3e73d3837ea40e5,1,RJ,vassouras,pet_shop,2018-08,2018-Q3,credit_card,25.99,18.25,44.24,5
+02c9fa29186a8d00b3e73d3837ea40e5,2,RJ,vassouras,pet_shop,2018-08,2018-Q3,credit_card,19.0,18.25,37.25,5
+02e3d94731a28fe10ec1aa91b72b544b,1,PR,itaipulandia,computers_accessories,2018-04,2018-Q2,credit_card,24.99,18.23,43.22,9
+02ed129a369c56d40549270ac5900864,1,MG,itauna,watches_gifts,2018-07,2018-Q3,credit_card,139.0,14.31,153.31,3
+02ed3b96772956405d25c2d35c766c68,1,MG,belo horizonte,stationery,2018-04,2018-Q2,credit_card,89.9,9.36,99.26,1
+02f6d9982a52e44cf5a2be82598d078d,1,RJ,armacao dos buzios,baby,2017-09,2017-Q3,credit_card,213.0,18.74,231.74,18
+02f82a2b0b79e9dbb86c47cef1e92063,1,SP,sao jose dos campos,furniture_decor,2017-05,2017-Q2,boleto,109.9,15.88,125.78,10
+030aeef4719e9d33e0c39bd00a9a14be,1,SP,guarulhos,baby,2017-06,2017-Q2,credit_card,388.0,50.22,438.22,18
+030e16ae69706dde9e78557f9b501657,1,RJ,rio de janeiro,toys,2017-05,2017-Q2,credit_card,399.99,15.63,415.62,5
+030f7abd700a4ceae9a8c4cff4b3dc95,1,SP,indaiatuba,auto,2017-10,2017-Q4,credit_card,399.99,19.05,419.04,7
+03167be79e12e9d70dc67d864eea2300,1,SP,braganca paulista,health_beauty,2017-12,2017-Q4,credit_card,89.99,9.44,99.43,6
+03171e00c28f7c3e5c779c2c1009a458,1,SP,sao paulo,air_conditioning,2017-08,2017-Q3,credit_card,144.0,14.74,158.74,15
+03181fddac1b424c893821ec539b2abf,1,SP,guarulhos,signaling_and_security,2018-05,2018-Q2,credit_card,7.9,7.87,15.77,3
+031a9aee4d307a1ae62ed71224c63215,1,SP,piracicaba,perfumery,2018-02,2018-Q1,credit_card,56.99,8.72,65.71,8
+031f488d7e8549b5d8af94f5a3e9300e,1,MG,nova lima,cool_stuff,2018-03,2018-Q1,credit_card,144.99,17.26,162.25,22
+03286323ba721edf10e38e1abeb159be,1,SP,aracatuba,furniture_decor,2018-03,2018-Q1,credit_card,230.0,18.52,248.52,8
+032a688c9db451501788d95c7f794ed6,1,DF,brasilia,fashion_bags_accessories,2017-09,2017-Q3,credit_card,27.3,15.1,42.4,22
+032bc75236a1cbaf410bb596a509e774,1,SP,ourinhos,furniture_decor,2017-01,2017-Q1,credit_card,39.9,11.74,51.64,10
+0339ed6316da69c73459e191c10ff6ac,1,SP,sertaozinho,fashion_bags_accessories,2018-08,2018-Q3,boleto,49.9,13.01,62.91,5
+033abfda50a317e7664dc789031fbdef,1,SP,sao paulo,toys,2018-06,2018-Q2,credit_card,117.0,21.26,138.26,8
+033be53bbe3f76953bada81a6a40d3b6,1,SP,ubatuba,home_appliances_2,2017-11,2017-Q4,boleto,159.0,27.43,186.43,15
+033dac2c6721b55b4323f622ea5c1500,1,PA,belem,watches_gifts,2018-06,2018-Q2,credit_card,259.9,20.73,280.63,14
+0340d758cc0da066316cbc55fb7f7596,1,SP,ribeirao preto,furniture_decor,2018-02,2018-Q1,boleto,184.9,21.78,206.68,24
+03515a836bb855b03f7df9dee520a8fc,1,RS,palmares do sul,health_beauty,2018-01,2018-Q1,credit_card,89.99,16.39,106.38,17
+0352796ceb3700a87606f6f19b1d20b3,1,SP,santos,furniture_decor,2018-02,2018-Q1,credit_card,139.99,17.37,157.36,8
+0352f2ba09b99ccae0751e133332a46b,1,RJ,volta redonda,health_beauty,2018-07,2018-Q3,credit_card,69.5,18.59,88.09,14
+035678e70978296fb0e7469a611c322e,1,SC,florianopolis,garden_tools,2018-01,2018-Q1,voucher,179.99,23.58,203.57,12
+0357e50e9686e55b75e6873a97993075,1,MG,uba,furniture_decor,2018-01,2018-Q1,boleto,45.91,17.6,63.51,9
+035ab6fc3b7f9d16f714a337ee63b7be,1,PA,ananindeua,fashion_bags_accessories,2017-01,2017-Q1,credit_card,19.9,24.84,44.74,15
+0362e923f805ae4dce58fd78c86c96c4,1,MG,belo horizonte,kitchen_dining_laundry_garden_furniture,2018-04,2018-Q2,credit_card,129.9,71.46,201.36,7
+0362e923f805ae4dce58fd78c86c96c4,2,MG,belo horizonte,housewares,2018-04,2018-Q2,credit_card,40.85,71.46,112.31,7
+036322082c079184f5bc9e0b338e1f1d,1,PR,rolandia,bed_bath_table,2018-04,2018-Q2,credit_card,36.9,19.32,56.22,8
+036467185263519cd4f15dde1f8664e6,1,SP,taquaritinga,perfumery,2017-11,2017-Q4,boleto,143.0,38.55,181.55,14
+03681e41ebddb2ca0241b148a40773d0,1,RJ,rio de janeiro,bed_bath_table,2017-10,2017-Q4,credit_card,70.0,16.74,86.74,11
+036bbb637f99f662c928d303d461ffe1,1,SP,santos,toys,2018-03,2018-Q1,credit_card,200.0,20.37,220.37,8
+036dd381dfb3ec75e0a63e14828cc871,1,RJ,queimados,watches_gifts,2017-09,2017-Q3,credit_card,55.0,14.14,69.14,9
+03708181cb41c558287d1feff6df5cb6,1,MG,uberlandia,housewares,2017-12,2017-Q4,credit_card,177.99,18.82,196.81,22
+03720fdc92032ee4abd471d172006ab0,1,MG,belo horizonte,furniture_living_room,2018-08,2018-Q3,credit_card,99.0,44.49,143.49,16
+03789728a4b9475c05f6fe33ced95ccd,1,SP,sao caetano do sul,toys,2018-03,2018-Q1,credit_card,229.9,16.49,246.39,7
+0381dc399ab9a6c55f83eca96907a034,1,MS,chapadao do sul,computers_accessories,2018-02,2018-Q1,boleto,74.9,16.96,91.86,17
+0385da8ba64dbb10adf8f80e55cae6f4,1,SP,sao paulo,stationery,2018-04,2018-Q2,credit_card,159.9,9.47,169.37,5
+0392299d0f8bdd68d559aff77bf44bab,1,BA,nucleo residencial pilar,sports_leisure,2018-04,2018-Q2,credit_card,122.99,22.57,145.56,26
+0394e320572c0048e41267320a28270e,1,AP,santana,health_beauty,2017-05,2017-Q2,boleto,116.0,25.3,141.3,21
+039ab3369f399f5a3ac25e99435a8251,1,RN,areia branca,watches_gifts,2018-06,2018-Q2,boleto,39.0,50.99,89.99,12
+039bf70a4c27073ca9d7a4e509b42dc1,1,SP,sao paulo,housewares,2017-06,2017-Q2,credit_card,49.0,11.73,60.73,8
+039fcd445ffe2e560443c34326f2b764,1,SE,aracaju,watches_gifts,2018-06,2018-Q2,credit_card,78.0,23.05,101.05,9
+03aba68b07658f28f29612641f08d4ba,3,RS,porto alegre,telephony,2018-08,2018-Q3,credit_card,170.0,30.44,200.44,13
+03aba68b07658f28f29612641f08d4ba,4,RS,porto alegre,telephony,2018-08,2018-Q3,credit_card,170.0,30.44,200.44,13
+03aba68b07658f28f29612641f08d4ba,6,RS,porto alegre,telephony,2018-08,2018-Q3,credit_card,170.0,30.44,200.44,13
+03aba68b07658f28f29612641f08d4ba,5,RS,porto alegre,telephony,2018-08,2018-Q3,credit_card,170.0,30.44,200.44,13
+03aba68b07658f28f29612641f08d4ba,1,RS,porto alegre,telephony,2018-08,2018-Q3,credit_card,170.0,30.44,200.44,13
+03aba68b07658f28f29612641f08d4ba,2,RS,porto alegre,telephony,2018-08,2018-Q3,credit_card,170.0,30.44,200.44,13
+03af220bbd928b7dac065e6febed1c5e,1,SP,sao paulo,furniture_decor,2018-02,2018-Q1,credit_card,124.9,18.12,143.02,11
+03af60619b8abd880dd136ed837be800,1,RJ,nova iguacu,health_beauty,2018-03,2018-Q1,credit_card,59.89,15.3,75.19,50
+03b0f1587efe1abafd2dfd0e900b1eb2,1,RS,porto alegre,bed_bath_table,2018-06,2018-Q2,credit_card,125.9,23.46,149.36,12
+03bb0baa2f30152130d3d5df8e44507e,1,SP,sao paulo,housewares,2018-07,2018-Q3,credit_card,379.9,69.01,448.91,2
+03bf6a245a6dfdc3cea6bb75ae4fa3d7,1,RJ,macae,audio,2018-03,2018-Q1,credit_card,467.0,21.15,488.15,30
+03ce210a1614bb5a5bd3f4e3296840a1,1,SP,ribeirao preto,baby,2018-01,2018-Q1,credit_card,499.0,59.16,558.16,4
+03d11bececb87dec8b11f5bd6fa62472,1,PE,recife,auto,2018-07,2018-Q3,credit_card,119.9,23.12,143.02,11
+03d3db2eb72705d4b4dd30987cf610f8,1,MG,caete,health_beauty,2018-04,2018-Q2,credit_card,135.9,21.88,157.78,15
+03d409e5b5b19ae88c43b41b503fdc5f,1,SP,braganca paulista,housewares,2017-09,2017-Q3,boleto,23.9,9.34,33.24,4
+03d7f508a18d76f89489c40b7008f7e4,1,RJ,volta redonda,health_beauty,2018-03,2018-Q1,credit_card,180.0,8.29,188.29,5
+03d81b72be3d0b572b58b215fc156e72,1,SP,louveira,auto,2018-01,2018-Q1,credit_card,37.9,52.71,90.61,9
+03d842e44ef7cae41da34acb402983fa,1,DF,brasilia,auto,2018-07,2018-Q3,credit_card,59.9,43.22,103.12,7
+03d9b0241efc2b1690172701f6800f21,1,SP,tarabai,pet_shop,2018-07,2018-Q3,boleto,37.9,12.93,50.83,12
+03e533f76e0f8827796f3d0a45c61dc0,1,SP,guaruja,electronics,2018-04,2018-Q2,credit_card,18.9,13.47,32.37,10
+03e6de4517499ee6aaae7d9004799504,1,RJ,rio de janeiro,sports_leisure,2018-05,2018-Q2,credit_card,149.9,23.98,173.88,13
+03ebfa9712b7dbc7031291856263b314,1,SP,santo andre,small_appliances,2018-03,2018-Q1,boleto,46.9,8.88,55.78,4
+03ee28c413aaef04d718e00ed85eb678,1,MG,francisco badaro,sports_leisure,2017-02,2017-Q1,credit_card,45.7,20.43,66.13,10
+03f127181062ad98441893efffd412c5,2,SP,sao paulo,bed_bath_table,2018-06,2018-Q2,credit_card,49.9,13.71,63.61,8
+03f127181062ad98441893efffd412c5,1,SP,sao paulo,bed_bath_table,2018-06,2018-Q2,credit_card,49.9,13.71,63.61,8
+03f51c9adce893f63936c5146701aa2f,1,PA,belem,housewares,2018-06,2018-Q2,credit_card,155.9,45.01,200.91,11
+03f51c9adce893f63936c5146701aa2f,2,PA,belem,housewares,2018-06,2018-Q2,credit_card,155.9,45.01,200.91,11
+03f83b59e7c7355647462745b18119f1,1,RS,pelotas,telephony,2017-07,2017-Q3,boleto,12.5,15.1,27.6,24
+03faedb6f3c4299c7cd934f5242b194c,1,RS,tramandai,auto,2018-05,2018-Q2,credit_card,39.0,18.23,57.23,7
+03fe9fc6d464322a67f3a221777a82d3,1,SP,bauru,telephony,2017-04,2017-Q2,credit_card,34.99,10.96,45.95,7
+0401f33945d6292657d6a4d951191570,1,SP,araraquara,furniture_decor,2017-04,2017-Q2,credit_card,44.55,11.74,56.29,8
+04040ee654b248cdc512a68ecc83e4cc,1,SP,atibaia,bed_bath_table,2018-03,2018-Q1,credit_card,259.9,15.29,275.19,2
+0406e86d8cc991f78438e19919b901de,1,SP,araraquara,perfumery,2018-05,2018-Q2,credit_card,69.0,12.92,81.92,7
+04082ed3fe3aa0b4af00796e94ead6ba,1,CE,fortaleza,watches_gifts,2018-05,2018-Q2,credit_card,118.0,21.01,139.01,15
+04093e1c2379ed67d202eb2914ded68f,1,SP,santos,computers_accessories,2018-05,2018-Q2,credit_card,98.81,13.81,112.62,10
+04164ec24abde688d0451ee982797344,1,SP,sao paulo,watches_gifts,2017-11,2017-Q4,credit_card,95.0,7.92,102.92,7
+041cbce90c076b8e9eb9f79112a59899,1,SP,guara,computers_accessories,2018-03,2018-Q1,credit_card,139.0,54.72,193.72,12
+041fd411ba3cebfe101d1dadc0666ce6,1,RS,santa maria,auto,2018-02,2018-Q1,credit_card,119.9,25.68,145.58,21
+0420da8d50a3784011290a782f25a8a8,1,SP,sao carlos,toys,2018-08,2018-Q3,credit_card,59.9,14.73,74.63,7
+042649285cd08ef7c546445419b43407,1,BA,salvador,baby,2018-03,2018-Q1,voucher,59.99,18.35,78.34,3
+042cfa84b1415cdcea821bcbc1bb8f4c,1,SP,sorocaba,health_beauty,2017-12,2017-Q4,credit_card,54.49,7.78,62.27,5
+0435e97505a412ee97a24d62beb81cf0,1,RS,lajeado,home_construction,2018-05,2018-Q2,credit_card,225.0,20.72,245.72,22
+0438fc3e115633e11a93c878a1591016,1,BA,andorinha,telephony,2018-08,2018-Q3,credit_card,249.0,15.22,264.22,9
+04398fd8d888a4857774d982da494987,1,MG,ipatinga,toys,2017-05,2017-Q2,credit_card,39.9,17.6,57.5,8
+043c74b543e990bd18b14ef1e4344031,1,RJ,rio de janeiro,housewares,2017-08,2017-Q3,credit_card,129.9,17.35,147.25,20
+043f43899c67438005004d160d18f55c,1,SP,sao jose dos campos,fashion_bags_accessories,2018-06,2018-Q2,credit_card,225.0,8.84,233.84,6
+04464191f1b76f60684eac5609f3bdda,1,SP,sao paulo,watches_gifts,2018-07,2018-Q3,credit_card,478.0,12.1,490.1,3
+044cbf8cf2b8839acd8f0fbc6faeeabd,1,SP,sao paulo,telephony,2018-08,2018-Q3,credit_card,38.95,7.53,46.48,4
+045797b656bf633566b0bcff412442a3,1,RJ,rio de janeiro,watches_gifts,2017-11,2017-Q4,credit_card,170.0,21.68,191.68,24
+045806c8806bca9909e23a1a79cfdd0c,1,SP,itanhaem,baby,2017-12,2017-Q4,credit_card,139.9,34.25,174.15,17
+0459f8e390241a0cad720e0fce4e66a7,1,SP,sao paulo,watches_gifts,2017-09,2017-Q3,boleto,212.0,12.98,224.98,8
+045d5f2b9ec233c262c0ba79867e37fb,1,MG,caete,sports_leisure,2018-01,2018-Q1,credit_card,219.0,17.97,236.97,16
+045e9ebd4d41affc66333d58c3d107c1,1,RJ,rio de janeiro,office_furniture,2017-03,2017-Q1,credit_card,176.96,33.52,210.48,12
+046023c2e3840562a6320b2bc22bda81,1,SP,barueri,sports_leisure,2017-11,2017-Q4,credit_card,335.9,16.86,352.76,4
+047250e11ece4201a2083bc3b62866bf,1,SP,valinhos,cool_stuff,2018-08,2018-Q3,credit_card,34.9,8.4,43.3,9
+0473cdb86b1d6469287e484366a1a608,1,RJ,comendador levy gasparian,consoles_games,2017-08,2017-Q3,credit_card,69.99,15.24,85.23,9
+04767604594dae9050fbaf22bca08e6e,1,RJ,rio de janeiro,perfumery,2017-05,2017-Q2,boleto,159.9,9.86,169.76,3
+0487b902149eab8ec30e844142ee3e3a,1,SP,vargem grande paulista,housewares,2017-11,2017-Q4,credit_card,94.9,13.22,108.12,4
+0489c7b710f3ebccafbd087c3c53bc2d,1,GO,anapolis,toys,2017-10,2017-Q4,boleto,69.0,12.61,81.61,15
+048fec87f5858e3a91ce55d3a944b457,2,SC,florianopolis,housewares,2018-05,2018-Q2,credit_card,42.42,19.36,61.78,6
+048fec87f5858e3a91ce55d3a944b457,3,SC,florianopolis,housewares,2018-05,2018-Q2,credit_card,161.42,19.35,180.77,6
+048fec87f5858e3a91ce55d3a944b457,1,SC,florianopolis,housewares,2018-05,2018-Q2,credit_card,42.42,19.36,61.78,6
+0497899302217e8f8ea8645ac33c1882,1,RJ,cachoeiras de macacu,health_beauty,2017-02,2017-Q1,credit_card,99.0,22.16,121.16,9
+04a2349771026865337d7e70a2ae0af4,1,MG,belo horizonte,home_appliances_2,2017-08,2017-Q3,credit_card,229.99,60.16,290.15,10
+04a38c066d7f34688a58ac150102619e,1,SP,sao paulo,electronics,2017-12,2017-Q4,credit_card,29.99,7.78,37.77,8
+04ab36803e2945bace40db80eaa54bc4,4,MG,tiradentes,bed_bath_table,2017-10,2017-Q4,credit_card,38.99,16.11,55.1,16
+04ab36803e2945bace40db80eaa54bc4,2,MG,tiradentes,bed_bath_table,2017-10,2017-Q4,credit_card,38.99,16.11,55.1,16
+04ab36803e2945bace40db80eaa54bc4,3,MG,tiradentes,bed_bath_table,2017-10,2017-Q4,credit_card,38.99,16.11,55.1,16
+04ab36803e2945bace40db80eaa54bc4,1,MG,tiradentes,bed_bath_table,2017-10,2017-Q4,credit_card,38.99,16.11,55.1,16
+04ad6306c963b60d59a354f6cb9a3e13,1,SP,cunha,sports_leisure,2018-03,2018-Q1,credit_card,219.0,13.97,232.97,15
+04ad8c8d81d4c6b6936947bfe41c20fd,1,BA,salvador,garden_tools,2018-02,2018-Q1,credit_card,53.9,19.62,73.52,22
+04af40a6714e5ab254138fcd4863f0c1,1,SP,sao paulo,sports_leisure,2018-03,2018-Q1,credit_card,40.0,7.39,47.39,6
+04bc36cd51141e11c2cbbd188b6e47ca,1,SP,campinas,computers_accessories,2016-10,2016-Q4,credit_card,43.89,14.52,58.41,8
+04ca915235b56ef2ce81703cdaa6a24b,1,MG,itamonte,cool_stuff,2018-07,2018-Q3,credit_card,89.99,23.43,113.42,6
+04d545b51bf8586200b03f1e22db97e2,2,SP,sorocaba,perfumery,2017-10,2017-Q4,boleto,16.9,8.11,25.01,14
+04d545b51bf8586200b03f1e22db97e2,1,SP,sorocaba,perfumery,2017-10,2017-Q4,boleto,16.9,8.11,25.01,14
+04dc24624a669b293bee03e97b344440,1,PB,assuncao,health_beauty,2018-04,2018-Q2,credit_card,80.0,52.69,132.69,53
+04e1ca520a917164808b7fd567f9b57c,2,RS,nova petropolis,sports_leisure,2017-05,2017-Q2,credit_card,28.0,15.1,43.1,12
+04e1ca520a917164808b7fd567f9b57c,1,RS,nova petropolis,sports_leisure,2017-05,2017-Q2,credit_card,28.0,15.1,43.1,12
+04ef688ecd44ca2621c3f78abfdf42f9,1,CE,fortaleza,health_beauty,2017-06,2017-Q2,boleto,59.99,17.73,77.72,24
+05086b5a715c97d1971784b6ae899a6d,2,SP,sao paulo,health_beauty,2018-06,2018-Q2,credit_card,110.32,8.03,118.35,4
+05086b5a715c97d1971784b6ae899a6d,1,SP,sao paulo,health_beauty,2018-06,2018-Q2,credit_card,110.32,8.03,118.35,4
+0510fbef17088fdb22eed8b459322c62,1,SP,itaquaquecetuba,sports_leisure,2018-04,2018-Q2,credit_card,105.3,7.92,113.22,2
+0512bcd90b810913b8177d5324c5ee0d,1,SP,cotia,bed_bath_table,2017-06,2017-Q2,credit_card,69.9,17.74,87.64,9
+051c701261744807b2535ab976842f7e,1,SP,santana de parnaiba,bed_bath_table,2018-07,2018-Q3,credit_card,159.9,18.33,178.23,3
+051fcda88d997d3ff86012da2a556342,1,SP,maua,fashion_bags_accessories,2018-08,2018-Q3,credit_card,49.0,7.6,56.6,5
+0524a4740833e4c479484d6fd2735725,1,SP,sao paulo,bed_bath_table,2018-07,2018-Q3,credit_card,139.9,18.11,158.01,4
+052b102ad85bbd141261bbb4ad13edfc,1,RJ,saquarema,home_appliances,2017-06,2017-Q2,boleto,26.0,16.11,42.11,13
+05393e8d9957461611ec8c8d55b13c02,1,MG,caratinga,furniture_decor,2018-03,2018-Q1,credit_card,35.0,26.43,61.43,12
+05393e8d9957461611ec8c8d55b13c02,2,MG,caratinga,furniture_decor,2018-03,2018-Q1,credit_card,35.0,26.43,61.43,12
+0539642c2ba6dfd6c8ca8dbdb16d85d4,1,SP,catanduva,watches_gifts,2018-02,2018-Q1,credit_card,189.9,12.83,202.73,5
+0541ce103afcdd3940e866e3cbf7a77c,1,PR,matinhos,auto,2018-06,2018-Q2,credit_card,59.9,43.22,103.12,9
+05457977f35122e71095989d738e4a37,1,MG,belo horizonte,home_confort,2018-05,2018-Q2,boleto,219.0,24.07,243.07,9
+0546ac640227025eb2df422b1f613f66,1,SP,santos,cool_stuff,2017-06,2017-Q2,credit_card,139.9,13.11,153.01,11
+0550cddd79cea841641e17c802d9c403,1,SP,mogi das cruzes,consoles_games,2017-08,2017-Q3,boleto,1004.99,15.85,1020.84,5
+055aed279e13c9571499453c260726e9,1,RS,protasio alves,bed_bath_table,2018-01,2018-Q1,credit_card,48.0,15.1,63.1,22
+05709f85ee94e226753ae0ed0886b69b,1,GO,goiania,bed_bath_table,2017-03,2017-Q1,boleto,159.9,27.55,187.45,15
+05728fca024954ba1ce915ad5c94991f,2,RS,ronda alta,office_furniture,2018-05,2018-Q2,credit_card,156.94,47.9,204.84,31
+05728fca024954ba1ce915ad5c94991f,4,RS,ronda alta,office_furniture,2018-05,2018-Q2,credit_card,156.94,47.9,204.84,31
+05728fca024954ba1ce915ad5c94991f,1,RS,ronda alta,office_furniture,2018-05,2018-Q2,credit_card,156.94,47.9,204.84,31
+05728fca024954ba1ce915ad5c94991f,3,RS,ronda alta,office_furniture,2018-05,2018-Q2,credit_card,156.94,47.9,204.84,31
+05728fca024954ba1ce915ad5c94991f,5,RS,ronda alta,office_furniture,2018-05,2018-Q2,credit_card,156.94,47.9,204.84,31
+0572c29de369acbc110ad921d93d01a1,1,GO,itapuranga,housewares,2017-09,2017-Q3,credit_card,59.9,15.15,75.05,10
+0572c29de369acbc110ad921d93d01a1,2,GO,itapuranga,housewares,2017-09,2017-Q3,credit_card,65.9,18.74,84.64,10
+0573b5e23cbd798006520e1d5b4c6714,1,SP,lucelia,art,2017-07,2017-Q3,boleto,36.85,15.1,51.95,9
+0577713eb945f355426be26104c26b77,1,RJ,rio de janeiro,bed_bath_table,2017-04,2017-Q2,credit_card,79.9,17.3,97.2,26
+057a97c066cbaf1feaba87f5422ce04a,1,SP,sao paulo,telephony,2017-06,2017-Q2,credit_card,399.99,23.6,423.59,8
+057c13c6bd8799710c70ad3c7b2087ca,1,SE,aracaju,sports_leisure,2017-07,2017-Q3,credit_card,39.9,21.15,61.05,9
+057c9f435d8e14fda9a72b7bbf8b381d,1,RJ,sao joao de meriti,housewares,2018-04,2018-Q2,voucher,72.9,18.09,90.99,8
+0580802ab0d4809dc16b4c9002c01a27,1,PI,picos,health_beauty,2018-01,2018-Q1,credit_card,121.35,34.65,156.0,12
+0580cfd05da4901cede805697f39a632,1,SP,santo andre,pet_shop,2018-03,2018-Q1,credit_card,59.9,34.19,94.09,6
+0583f502e04564cfe79eb0e4f5939729,1,ES,vila velha,watches_gifts,2018-02,2018-Q1,credit_card,199.0,21.88,220.88,17
+05981a7bf1a18eb991af55a8a8dbdf83,1,SP,sao jose do rio preto,telephony,2017-11,2017-Q4,credit_card,17.99,11.85,29.84,25
+059bbeb3477ed66fd7e670c3f879009a,1,SP,mogi mirim,auto,2017-07,2017-Q3,credit_card,31.0,11.85,42.85,6
+059d893dde97f787f2f608d5a5d13e0b,1,DF,brasilia,baby,2018-03,2018-Q1,boleto,42.9,19.04,61.94,8
+059f6abcb045619604ec4af08b4b5456,1,DF,brasilia,bed_bath_table,2018-01,2018-Q1,voucher,85.5,17.85,103.35,19
+05a9d9ce2b1a217223ff7c5a60e509b2,1,SP,sao paulo,luggage_accessories,2018-01,2018-Q1,credit_card,19.99,9.34,29.33,2
+05ae7d6bd78e2a61f4c0076a9d690aa8,1,SP,jundiai,home_confort,2018-07,2018-Q3,credit_card,219.0,16.83,235.83,5
+05afef1c185862cab9062b322ff25cc5,2,RN,parnamirim,housewares,2017-07,2017-Q3,credit_card,27.99,22.67,50.66,27
+05afef1c185862cab9062b322ff25cc5,1,RN,parnamirim,housewares,2017-07,2017-Q3,credit_card,27.99,22.67,50.66,27
+05b771d711b0fa6d8ca9f42c3cc29f41,1,SP,birigui,computers_accessories,2017-08,2017-Q3,credit_card,58.0,12.75,70.75,6
+05be057d337a9ea02bb4111d054a670a,1,RJ,rio de janeiro,baby,2018-08,2018-Q3,boleto,48.9,19.53,68.43,12
+05bef443b850685058070c9e781988e8,1,MA,sao luis,musical_instruments,2018-05,2018-Q2,credit_card,55.0,24.52,79.52,27
+05c1808ab7242e387b4947245e0c0649,1,RJ,macae,fashion_bags_accessories,2017-03,2017-Q1,credit_card,49.0,14.52,63.52,12
+05cdf90df5dcc062b68cd8b3803f6228,1,SP,sao paulo,bed_bath_table,2018-02,2018-Q1,credit_card,34.9,16.11,51.01,12
+05ce7829fca9c640cd884ba446956158,1,DF,brasilia,pet_shop,2018-01,2018-Q1,credit_card,599.9,22.74,622.64,11
+05d3fead61b937bd7176c28ef8ed34be,1,RJ,barra do pirai,telephony,2018-01,2018-Q1,credit_card,79.49,17.0,96.49,26
+05d46826bd0fb605d6b00e30e9141882,1,SP,sao paulo,food,2018-08,2018-Q3,credit_card,49.99,11.37,61.36,2
+05e6d57ea1f64b4e9a0b37c669515cfc,1,DF,brasilia,toys,2018-07,2018-Q3,voucher,42.2,44.1,86.3,4
+05ea901eba2a26661f43478b5c6b02d0,1,GO,goiania,furniture_decor,2017-11,2017-Q4,boleto,24.9,16.11,41.01,12
+05ea901eba2a26661f43478b5c6b02d0,2,GO,goiania,furniture_decor,2017-11,2017-Q4,boleto,24.9,16.11,41.01,12
+05ea901eba2a26661f43478b5c6b02d0,3,GO,goiania,furniture_decor,2017-11,2017-Q4,boleto,24.9,16.11,41.01,12
+05ea901eba2a26661f43478b5c6b02d0,4,GO,goiania,furniture_decor,2017-11,2017-Q4,boleto,24.9,16.11,41.01,12
+05ea910f7ffffe471fab783ea0d8e424,1,RJ,rio de janeiro,computers_accessories,2017-06,2017-Q2,credit_card,19.9,15.1,35.0,6
+05ea910f7ffffe471fab783ea0d8e424,2,RJ,rio de janeiro,computers_accessories,2017-06,2017-Q2,credit_card,19.9,15.1,35.0,6
+05efc756dc2f2fdb4e8e914ad1a73f3c,1,RJ,rio de janeiro,toys,2017-05,2017-Q2,credit_card,79.9,14.31,94.21,2
+05f215a71e36c6985cb764b530d1e45c,1,RJ,barra do pirai,housewares,2017-07,2017-Q3,credit_card,20.7,15.1,35.8,11
+05fad97db96406de1787c7a532c46a2b,1,RS,sao jose do hortencio,garden_tools,2018-06,2018-Q2,voucher,82.99,23.38,106.37,7
+0607f0efea4b566f1eb8f7d3c2397320,1,SP,sumare,furniture_decor,2018-03,2018-Q1,credit_card,62.99,10.09,73.08,3
+0607f0efea4b566f1eb8f7d3c2397320,2,SP,sumare,furniture_decor,2018-03,2018-Q1,credit_card,62.99,10.09,73.08,3
+0608b2d283db5e818a5056e8afc122b5,1,SP,campinas,sports_leisure,2018-03,2018-Q1,credit_card,46.0,7.39,53.39,5
+062682155c454b125c630e1deebff4ea,1,PR,curitiba,unknown,2018-04,2018-Q2,credit_card,84.99,18.47,103.46,8
+0630ba8015b69f03e65dbe4be3aceb4f,1,MG,fervedouro,auto,2017-03,2017-Q1,credit_card,117.3,22.29,139.59,14
+064406f58fe12697ff148d9a5851fe9e,1,SP,campinas,stationery,2018-02,2018-Q1,boleto,89.0,9.44,98.44,8
+0647c4896cbb3bcfe3a48f652dd058ca,1,DF,brasilia,computers_accessories,2018-02,2018-Q1,credit_card,269.0,15.63,284.63,9
+0647f4a0c12192bfb5ea1032d2e2ecdb,1,SP,sao paulo,garden_tools,2017-09,2017-Q3,credit_card,72.8,12.01,84.81,3
+064895b0b58ab3f84d9d3b0a2b800205,1,PR,londrina,pet_shop,2017-09,2017-Q3,boleto,59.99,16.18,76.17,9
+064e219a982901ccffc2d33432b77a2c,1,SP,sao paulo,sports_leisure,2018-04,2018-Q2,credit_card,134.0,15.03,149.03,10
+065be848b8cc9a907f12d443b2e4df7f,1,SP,sao paulo,housewares,2017-10,2017-Q4,boleto,69.9,13.08,82.98,3
+065fb1ee0ec59ea0a68b3105a59a69ce,1,RJ,conceicao de macabu,bed_bath_table,2018-01,2018-Q1,credit_card,84.44,19.83,104.27,28
+0660b9ab6d1e2653ba4395a095e58cad,1,SP,ferraz de vasconcelos,watches_gifts,2018-02,2018-Q1,credit_card,124.0,15.62,139.62,21
+0668d086b3ae41adde3aed3dacbc8fae,1,CE,sucesso,sports_leisure,2018-07,2018-Q3,debit_card,209.0,43.74,252.74,23
+066ff76c980db5a993df8048ff8fe60d,1,SP,rio claro,watches_gifts,2018-05,2018-Q2,credit_card,78.0,7.41,85.41,3
+067c946a70abc2e1e8d9185ae309b48a,1,GO,jatai,bed_bath_table,2017-07,2017-Q3,credit_card,205.0,26.27,231.27,10
+067ce97888318cd8d89a45bcb4adc94b,1,RS,alvorada,bed_bath_table,2017-10,2017-Q4,credit_card,99.99,25.54,125.53,10
+068b6cedb09dad00249cb7fc310bc067,1,RJ,rio de janeiro,housewares,2018-05,2018-Q2,credit_card,48.9,27.08,75.98,11
+068b6cedb09dad00249cb7fc310bc067,2,RJ,rio de janeiro,housewares,2018-05,2018-Q2,credit_card,48.9,27.08,75.98,11
+069d921a767dfeb76fb4a7f39bc4217c,1,SP,sao paulo,office_furniture,2018-07,2018-Q3,credit_card,144.9,13.31,158.21,6
+06a31d324c43e3350e4a83fb663c151a,1,BA,alagoinhas,bed_bath_table,2018-07,2018-Q3,boleto,124.9,27.82,152.72,20
+06a6627d9cc91a04e9d146bf65fee0a2,1,SP,mairipora,bed_bath_table,2017-07,2017-Q3,credit_card,99.9,13.72,113.62,5
+06a9ff8c19b2d371a45c48568283929b,1,BA,salvador,bed_bath_table,2018-02,2018-Q1,credit_card,32.2,16.92,49.12,10
+06addb9b5cc9c47e661a6eed12276418,1,AL,maceio,garden_tools,2018-02,2018-Q1,credit_card,179.0,81.42,260.42,32
+06b29dbcb820a53c15525933a91ada27,1,SP,osasco,computers_accessories,2017-10,2017-Q4,credit_card,96.99,13.7,110.69,3
+06b491ece3a9bd260341c1ad36870e8b,1,RJ,queimados,electronics,2017-06,2017-Q2,boleto,14.9,16.79,31.69,11
+06b8cdbbc86d64ea69af76036c523827,4,SP,santos,small_appliances,2018-07,2018-Q3,credit_card,22.9,7.42,30.32,1
+06b8cdbbc86d64ea69af76036c523827,6,SP,santos,small_appliances,2018-07,2018-Q3,credit_card,22.9,7.42,30.32,1
+06b8cdbbc86d64ea69af76036c523827,1,SP,santos,small_appliances,2018-07,2018-Q3,credit_card,22.9,7.42,30.32,1
+06b8cdbbc86d64ea69af76036c523827,5,SP,santos,small_appliances,2018-07,2018-Q3,credit_card,22.9,7.42,30.32,1
+06b8cdbbc86d64ea69af76036c523827,3,SP,santos,small_appliances,2018-07,2018-Q3,credit_card,22.9,7.42,30.32,1
+06b8cdbbc86d64ea69af76036c523827,2,SP,santos,small_appliances,2018-07,2018-Q3,credit_card,22.9,7.42,30.32,1
+06bad3a130e91f7b26791dba22abc0f5,1,MG,santa cruz de salinas,housewares,2018-02,2018-Q1,credit_card,165.0,17.63,182.63,45
+06bc7036f4e52afa8213176211d6ebba,1,DF,brasilia,perfumery,2018-08,2018-Q3,credit_card,79.9,15.66,95.56,4
+06be68018b6226b425f2a633f053b282,1,SC,blumenau,bed_bath_table,2018-01,2018-Q1,credit_card,159.0,21.6,180.6,17
+06be68018b6226b425f2a633f053b282,2,SC,blumenau,bed_bath_table,2018-01,2018-Q1,credit_card,159.0,21.6,180.6,17
+06c07d5b2696b9631375e2877c955b3b,1,SP,cotia,garden_tools,2017-11,2017-Q4,credit_card,99.0,33.08,132.08,7
+06c5eb90406de0ba873e721e9182ecfd,1,PR,londrina,bed_bath_table,2018-06,2018-Q2,credit_card,299.0,43.07,342.07,7
+06cbf106e272a3ec4e936665d4489591,1,SC,sao jose,audio,2017-11,2017-Q4,credit_card,190.9,16.09,206.99,22
+06d4759251d186697714a0c1a3fccb0c,1,RJ,itaborai,telephony,2018-08,2018-Q3,credit_card,199.0,21.66,220.66,12
+06d614f169d6f1a04c85b382d4bd462c,1,MG,juiz de fora,perfumery,2017-11,2017-Q4,credit_card,359.9,14.52,374.42,5
+06d6f2f9ce499ed49d414ff36f583abf,1,SP,sao paulo,sports_leisure,2018-08,2018-Q3,credit_card,134.99,23.75,158.74,7
+06d6f2f9ce499ed49d414ff36f583abf,2,SP,sao paulo,sports_leisure,2018-08,2018-Q3,credit_card,134.99,23.75,158.74,7
+06db57a9e774a7fbdb7c8ee188baef65,1,SC,jaragua do sul,perfumery,2017-10,2017-Q4,credit_card,56.99,15.15,72.14,7
+06de165212eea16e848d38f4392d5c11,1,GO,luziania,computers_accessories,2017-06,2017-Q2,voucher,19.9,15.1,35.0,9
+06e15cff14f4bc72fac07dd6e6518113,1,SP,ribeirao preto,housewares,2017-12,2017-Q4,credit_card,39.0,12.69,51.69,5
+06e30282882c8f52575603b55ed877ce,1,SP,sao paulo,housewares,2018-05,2018-Q2,credit_card,79.9,19.53,99.43,17
+06e83e2884ecfcff09067ddaef752b49,1,RS,gravatai,baby,2017-11,2017-Q4,credit_card,109.9,17.02,126.92,14
+06e93d3bf0469b969d3eb95a8d55d68f,1,SP,sao paulo,bed_bath_table,2018-02,2018-Q1,credit_card,115.0,9.62,124.62,1
+06ec25371486403c9aa7249f067fc5aa,1,RJ,vassouras,toys,2018-03,2018-Q1,credit_card,119.99,26.92,146.91,5
+06f0522e3c0dd8f8ea7a738176844f04,1,SP,maua,auto,2018-06,2018-Q2,credit_card,58.9,14.72,73.62,7
+06f2e7e5aa8764a77b596c6eb6d56fd6,1,MG,bonito de minas,sports_leisure,2017-10,2017-Q4,boleto,99.99,15.45,115.44,26
+06fec3f6e9e72edb698e63c30a8f027f,1,AL,maceio,bed_bath_table,2018-06,2018-Q2,credit_card,79.9,57.33,137.23,27
+06fef28288938378d269904800db589f,1,SP,bauru,garden_tools,2018-08,2018-Q3,debit_card,99.99,44.5,144.49,7
+06ff862a85c2402aa52dc9edf150bf30,1,CE,fortaleza,computers_accessories,2017-11,2017-Q4,boleto,41.9,17.63,59.53,28
+070cc53897ed4829689c415f99d37c3e,1,SP,sao paulo,garden_tools,2018-05,2018-Q2,boleto,19.9,16.32,36.22,5
+0711b9c575a5235790c3f863179c3267,1,MG,sao joao nepomuceno,housewares,2018-06,2018-Q2,boleto,130.0,23.49,153.49,12
+0711b9c575a5235790c3f863179c3267,3,MG,sao joao nepomuceno,housewares,2018-06,2018-Q2,boleto,130.0,23.49,153.49,12
+0711b9c575a5235790c3f863179c3267,2,MG,sao joao nepomuceno,housewares,2018-06,2018-Q2,boleto,130.0,23.49,153.49,12
+0713892246596f649555ebebe57a9a7b,1,SP,vargem grande do sul,home_confort,2017-11,2017-Q4,credit_card,89.9,13.65,103.55,11
+07156fa55794dec196d72e6d8b07339a,1,SP,santos,health_beauty,2018-08,2018-Q3,credit_card,120.49,13.14,133.63,9
+071773cf1c4d6c91cce83af65b9f8fff,1,SP,sao paulo,perfumery,2018-07,2018-Q3,credit_card,53.9,9.13,63.03,4
+071a4b7cb627e6acfcbde9c7ec233893,1,RJ,rio de janeiro,unknown,2017-06,2017-Q2,credit_card,49.59,16.6,66.19,9
+072500f428180f8c177181dd1e027d5b,1,RJ,rio de janeiro,baby,2018-02,2018-Q1,debit_card,70.0,17.77,87.77,49
+07320b1c77905dc3d2e11126b143221e,1,BA,santo antonio de jesus,sports_leisure,2017-07,2017-Q3,credit_card,130.0,17.35,147.35,9
+073632ef894dcb45601e326b8d97cd11,1,RJ,tres rios,computers_accessories,2018-06,2018-Q2,credit_card,135.0,22.88,157.88,6
+0741ee0ba3cb46d86325be2879e18706,1,RS,cruz alta,auto,2018-02,2018-Q1,credit_card,659.0,53.14,712.14,15
+07440dff5293ea24c5fac25a473c2eef,1,SE,poco verde,auto,2018-03,2018-Q1,credit_card,75.0,51.03,126.03,47
+0759ac0ac1a0c11ab13fc66564f4e112,3,MG,ribeirao das neves,sports_leisure,2018-04,2018-Q2,credit_card,169.0,25.31,194.31,12
+0759ac0ac1a0c11ab13fc66564f4e112,2,MG,ribeirao das neves,sports_leisure,2018-04,2018-Q2,credit_card,169.0,25.31,194.31,12
+0759ac0ac1a0c11ab13fc66564f4e112,4,MG,ribeirao das neves,sports_leisure,2018-04,2018-Q2,credit_card,169.0,25.31,194.31,12
+0759ac0ac1a0c11ab13fc66564f4e112,1,MG,ribeirao das neves,sports_leisure,2018-04,2018-Q2,credit_card,169.0,25.31,194.31,12
+0762fe35b71987563f8771eb6d14938f,1,SP,sao bernardo do campo,computers_accessories,2018-01,2018-Q1,credit_card,75.0,12.03,87.03,21
+0767f7b9a6d2c7db242000b27ca8e063,1,SP,taubate,electronics,2018-01,2018-Q1,credit_card,9.0,11.85,20.85,7
+07684a430f124ffa76c3415f04fb2ed5,1,SP,bauru,sports_leisure,2017-07,2017-Q3,boleto,59.9,12.55,72.45,8
+076a94fba0a6b3a82345423e9f1bd3dc,1,RS,toropi,furniture_decor,2018-02,2018-Q1,credit_card,79.9,17.81,97.71,13
+076d3284be23e6c6ed0267f87775b62f,1,SP,osasco,garden_tools,2018-02,2018-Q1,credit_card,33.89,15.79,49.68,14
+076e07cd8d9c8b47dfc2fbb22c58e895,1,PB,campina grande,musical_instruments,2017-10,2017-Q4,credit_card,799.0,57.95,856.95,16
+07732c37b9e8ad65b02e545a3343f361,1,MG,barbacena,bed_bath_table,2018-04,2018-Q2,boleto,39.99,16.95,56.94,9
+077700dcf4e3bb4128459fc825a4056c,1,MG,belo horizonte,watches_gifts,2017-11,2017-Q4,credit_card,199.9,15.15,215.05,9
+0777a9060e11a166516210320a84d38c,1,SP,itapevi,housewares,2018-02,2018-Q1,credit_card,56.9,8.72,65.62,7
+077c51e0b25a9c8393b39a3f8c4a8cfe,1,SP,mogi das cruzes,auto,2017-11,2017-Q4,credit_card,335.0,10.91,345.91,2
+078631b9a61981e46492905d792730c2,1,MT,cuiaba,health_beauty,2018-01,2018-Q1,boleto,36.99,21.15,58.14,22
+078c2d9bb7e5905e870838448db0d3b3,2,MG,belo horizonte,bed_bath_table,2018-03,2018-Q1,credit_card,29.9,18.69,48.59,3
+078c2d9bb7e5905e870838448db0d3b3,1,MG,belo horizonte,bed_bath_table,2018-03,2018-Q1,credit_card,68.0,18.69,86.69,3
+079ade008533bd5cb246826aceace87d,1,SP,carapicuiba,office_furniture,2018-01,2018-Q1,boleto,40.0,8.72,48.72,3
+079f35f555387ba548cf2a98cca8c43e,1,SP,sao paulo,health_beauty,2018-04,2018-Q2,credit_card,129.9,15.79,145.69,13
+07a26b88cc90e93f5c9401de11a60793,1,SP,sao paulo,baby,2018-08,2018-Q3,credit_card,12.9,7.39,20.29,3
+07a95f982477a213f498dba6bd405372,1,SP,campinas,furniture_decor,2018-05,2018-Q2,boleto,60.0,8.88,68.88,7
+07a97e5f41dfa29925b661eee8e73c26,1,TO,araguaina,computers_accessories,2017-08,2017-Q3,credit_card,59.0,25.69,84.69,13
+07b6b194d5b1f0c26bbc794748048aeb,1,SP,santo andre,sports_leisure,2017-10,2017-Q4,credit_card,229.0,12.81,241.81,2
+07c7fa36b89dfaf7267abe05818b2322,1,SP,marilia,unknown,2017-05,2017-Q2,boleto,94.99,16.29,111.28,11
+07d08b17b3bcb01de09f8306ee0c32ca,1,RJ,nova iguacu,health_beauty,2018-03,2018-Q1,boleto,58.99,16.73,75.72,19
+07d13d352c85dfbfa60dc56dea818335,1,SP,sao paulo,health_beauty,2017-01,2017-Q1,boleto,23.9,8.72,32.62,10
+07d2babcd3c3d273aee2781512cc5904,1,SP,presidente prudente,christmas_supplies,2017-12,2017-Q4,credit_card,69.9,18.38,88.28,9
+07d395244b58ce72bbecdafbb1b60ace,1,MG,campo alegre de minas,computers_accessories,2018-07,2018-Q3,boleto,119.0,18.93,137.93,18
+07d4b24a68e2180d4bc5aaf5384fa78b,2,MG,joao monlevade,fashion_bags_accessories,2017-12,2017-Q4,credit_card,59.0,15.13,74.13,9
+07d4b24a68e2180d4bc5aaf5384fa78b,1,MG,joao monlevade,fashion_bags_accessories,2017-12,2017-Q4,credit_card,49.0,15.13,64.13,9
+07da984520cb8c0de39f0b96b92c08f6,1,PR,curitiba,luggage_accessories,2018-03,2018-Q1,credit_card,49.99,16.32,66.31,15
+07e43f12d5d3bd569e03916b9482a8d5,1,ES,governador lindenberg,telephony,2017-08,2017-Q3,boleto,12.97,15.1,28.07,11
+07e59229a9b5b12c82297cc571bd8281,1,RJ,nova iguacu,baby,2017-03,2017-Q1,credit_card,25.0,17.78,42.78,6
+07f18be24ff2d6a39b166d2fce1bc2b3,1,BA,salvador,pet_shop,2018-05,2018-Q2,credit_card,129.99,19.6,149.59,12
+07f6947cb721727031402e0cd6d6e5e9,1,SP,mogi-guacu,christmas_supplies,2018-08,2018-Q3,credit_card,19.83,12.8,32.63,6
+07ff1545b26c5800dc2d25ab88055082,1,SC,florianopolis,industry_commerce_and_business,2018-03,2018-Q1,boleto,70.0,20.6,90.6,15
+0800193c2810da8b955ec8cae2b82e11,1,MG,belo horizonte,toys,2018-01,2018-Q1,credit_card,99.0,25.73,124.73,7
+0807b732c1e7621078473cec87389c8d,2,RS,porto alegre,stationery,2018-04,2018-Q2,credit_card,44.0,15.23,59.23,8
+0807b732c1e7621078473cec87389c8d,1,RS,porto alegre,stationery,2018-04,2018-Q2,credit_card,39.0,15.23,54.23,8
+080c5db822472f28f4193dc902b9be32,1,SP,sao paulo,furniture_decor,2018-07,2018-Q3,boleto,49.99,9.1,59.09,7
+0810ae0fa88d7880bf3d2fa5fa172f60,1,RJ,trajano de moraes,bed_bath_table,2018-01,2018-Q1,credit_card,159.0,18.36,177.36,25
+0814daa4d12a646aeb73c429d5852f4d,1,MG,pirapora,furniture_decor,2018-07,2018-Q3,voucher,49.97,23.34,73.31,5
+0818699476819463109688475b808343,3,SP,olimpia,small_appliances,2018-06,2018-Q2,credit_card,849.0,20.03,869.03,8
+0818699476819463109688475b808343,1,SP,olimpia,small_appliances,2018-06,2018-Q2,credit_card,849.0,20.03,869.03,8
+0818699476819463109688475b808343,2,SP,olimpia,small_appliances,2018-06,2018-Q2,credit_card,849.0,20.03,869.03,8
+082c2f05e569e5d095ac086461bef733,1,GO,goiania,health_beauty,2018-01,2018-Q1,credit_card,179.9,16.02,195.92,9
+082c7986084072affce4f8c0a20a39df,1,MG,lavras,computers_accessories,2018-02,2018-Q1,boleto,42.79,12.48,55.27,23
+082d1a4833001c9e4d9a97109ea180d6,1,SP,ribeirao preto,health_beauty,2017-10,2017-Q4,credit_card,249.9,14.77,264.67,2
+0830fb3429c4807bd185a32fe5241b8a,1,SP,campinas,drinks,2017-12,2017-Q4,credit_card,51.49,9.94,61.43,18
+083715659baf44018ac67f7914b85cdb,1,SP,mineiros do tiete,fashion_bags_accessories,2018-05,2018-Q2,credit_card,79.9,13.0,92.9,5
+0838c36e9894cf5d929f58210d5b5bb0,1,PA,belem,market_place,2017-06,2017-Q2,boleto,79.9,25.01,104.91,14
+083fa2fb9d3de18eabbb3427045a1a1f,1,RJ,rio de janeiro,watches_gifts,2018-07,2018-Q3,credit_card,119.0,18.93,137.93,9
+084051935208c688c8cd5fae3d15810d,1,BA,porto seguro,auto,2017-02,2017-Q1,voucher,44.9,17.78,62.68,32
+0848fc09700c8afc1c372a4b2b7be70a,1,SP,osvaldo cruz,construction_tools_construction,2017-12,2017-Q4,boleto,32.0,11.85,43.85,14
+0848fc09700c8afc1c372a4b2b7be70a,2,SP,osvaldo cruz,construction_tools_construction,2017-12,2017-Q4,boleto,32.0,11.85,43.85,14
+0848fc09700c8afc1c372a4b2b7be70a,3,SP,osvaldo cruz,construction_tools_construction,2017-12,2017-Q4,boleto,32.0,11.85,43.85,14
+0849eaf857ddbba0d7a97887503f9795,1,DF,brasilia,housewares,2017-12,2017-Q4,credit_card,85.0,21.43,106.43,16
+084ba79e5ae4e7d7ff0221c538c38832,1,RJ,rio de janeiro,electronics,2018-04,2018-Q2,credit_card,24.89,17.06,41.95,7
+08523d94685d7c7efc1381136873cab3,1,SC,camboriu,furniture_decor,2017-11,2017-Q4,boleto,75.0,21.02,96.02,18
+0853e0536bc0b71240beedd97501bd7b,1,RJ,rio de janeiro,fashion_bags_accessories,2018-07,2018-Q3,credit_card,478.0,20.28,498.28,9
+0858c9b11272c041d6de2fdcdbc392f1,1,SP,registro,auto,2017-04,2017-Q2,credit_card,169.0,18.47,187.47,9
+086336eee2f5956e2a6a18369abd023d,1,SP,sao paulo,stationery,2017-07,2017-Q3,credit_card,180.5,10.08,190.58,3
+08659a24c131a7a894f45544a4ab4751,1,MA,cururupu,computers_accessories,2018-02,2018-Q1,credit_card,320.36,51.9,372.26,24
+0872d0faafe0cb56e6f2c594cca1522c,1,MG,lavras,bed_bath_table,2017-09,2017-Q3,credit_card,109.9,18.02,127.92,10
+08791ec24b12af5af099ce45bdf3a396,1,SC,ararangua,agro_industry_and_commerce,2018-04,2018-Q2,credit_card,412.0,33.87,445.87,8
+087a1c1dfd41b68ab6a6cd8551147bb2,1,SP,sao paulo,food,2018-07,2018-Q3,credit_card,27.9,7.46,35.36,14
+087a471c766adfaa11fd61670213b4c3,1,SP,itapevi,bed_bath_table,2017-04,2017-Q2,credit_card,119.9,12.23,132.13,18
+087c44ddc65697d4a3a2af9234c5a22b,1,RS,caxias do sul,computers_accessories,2018-04,2018-Q2,credit_card,49.3,16.95,66.25,11
+0886b681f437971243d241ece6cf21d9,1,MG,comercinho,watches_gifts,2017-11,2017-Q4,boleto,129.0,15.65,144.65,16
+08915d73ff742886f0b4c9429af3c959,1,SP,sao paulo,housewares,2018-04,2018-Q2,boleto,89.18,8.98,98.16,5
+08a5453387460507541a8dc95bd67856,1,MG,belo horizonte,computers_accessories,2017-12,2017-Q4,boleto,262.0,24.15,286.15,15
+08a8150915627e46099f01a220ed8efd,1,SC,florianopolis,drinks,2018-03,2018-Q1,credit_card,47.49,19.32,66.81,19
+08a893d69f0279b78939b77cffeaebaa,1,RS,canoas,computers_accessories,2018-01,2018-Q1,boleto,64.99,22.77,87.76,13
+08a9de4f4b0ea83738478f16caae7bea,1,RJ,nova friburgo,computers_accessories,2018-02,2018-Q1,credit_card,149.9,27.59,177.49,10
+08b3dc9205759c9df94d231f6257b344,1,SP,sao paulo,musical_instruments,2018-02,2018-Q1,credit_card,339.0,15.98,354.98,3
+08b450b388221bfe5472ed23887a7564,1,SC,palhoca,sports_leisure,2017-11,2017-Q4,credit_card,145.9,21.51,167.41,6
+08cede37de35a7af6d659a2ea4b17707,1,PR,curitiba,electronics,2017-07,2017-Q3,credit_card,12.9,12.48,25.38,10
+08d2474dd3622ba4e0992955a950810f,1,SP,sao paulo,drinks,2018-01,2018-Q1,credit_card,47.49,9.94,57.43,4
+08d27643b4ade2434f167dc1ba237b4b,1,SP,colina,bed_bath_table,2018-02,2018-Q1,credit_card,81.4,12.91,94.31,13
+08d3b6ee17b7cb32e530f4488c3f6abf,1,SP,marilia,pet_shop,2018-07,2018-Q3,credit_card,36.99,14.57,51.56,7
+08db2dff56f31598b313e96bd2b04520,1,SP,sao paulo,furniture_decor,2018-01,2018-Q1,boleto,69.9,13.08,82.98,6
+08dfcccb31a3a2b6f527d245ebd3310b,1,RJ,rio de janeiro,garden_tools,2017-10,2017-Q4,credit_card,99.0,38.53,137.53,15
+08e33dc1bf04d3cbc2fb5e93fbfcd6c2,1,RS,porto alegre,electronics,2018-06,2018-Q2,boleto,67.9,37.85,105.75,9
+08e68e2142974e562f504a105edbba76,1,ES,vitoria,toys,2017-06,2017-Q2,credit_card,89.9,16.88,106.78,17
+08ea06da9974b971f8fad4929380e24b,2,RJ,duque de caxias,bed_bath_table,2017-11,2017-Q4,credit_card,116.9,16.58,133.48,19
+08ea06da9974b971f8fad4929380e24b,1,RJ,duque de caxias,bed_bath_table,2017-11,2017-Q4,credit_card,116.9,16.58,133.48,19
+08eb6a0ddc93b1cf16dd629389dc691b,1,GO,mineiros,sports_leisure,2018-03,2018-Q1,credit_card,133.0,23.51,156.51,14
+08ede61c43aa112b05a8207ec1847298,1,SP,sao paulo,bed_bath_table,2017-06,2017-Q2,credit_card,78.99,16.18,95.17,14
+08edff712f0cd04883215bdb5b0d7c7f,1,SP,campinas,garden_tools,2016-10,2016-Q4,credit_card,69.99,12.09,82.08,7
+08f09d9ef3e4f3cdfa18431097f40682,1,SP,sao paulo,furniture_living_room,2017-09,2017-Q3,boleto,139.9,20.89,160.79,12
+08f47d708b29e500be7ee1576343f2f9,1,SP,cajamar,housewares,2017-10,2017-Q4,boleto,44.5,7.78,52.28,9
+08f77a9d173ce275845e91e81500838c,1,RJ,niteroi,health_beauty,2018-07,2018-Q3,voucher,69.9,9.18,79.08,3
+08fb515ec54c34ca06b1e2268acc429c,1,GO,anapolis,sports_leisure,2018-01,2018-Q1,credit_card,64.49,16.21,80.7,10
+08fec9b7a19902c2485f6f104e547f52,1,SP,salto,health_beauty,2017-12,2017-Q4,credit_card,19.9,7.78,27.68,8
+09026ebcef956ddfbc9af4af7c46d377,1,PR,colombo,garden_tools,2017-09,2017-Q3,voucher,59.9,17.67,77.57,15
+0909121693cdb66d170b212e65c2bf59,1,BA,barreiras,cool_stuff,2018-06,2018-Q2,boleto,164.9,23.08,187.98,27
+090967205f5215e5d3053cefdbce5aac,2,PA,belem,auto,2017-03,2017-Q1,credit_card,359.0,87.81,446.81,14
+090967205f5215e5d3053cefdbce5aac,1,PA,belem,auto,2017-03,2017-Q1,credit_card,359.0,87.81,446.81,14
+090c8122737bb94ca7fcbbf412be42d0,1,SP,aruja,toys,2018-02,2018-Q1,credit_card,119.9,14.59,134.49,9
+09115b2d7c4d9d65a35b13be42e668e7,1,PR,curitiba,bed_bath_table,2017-12,2017-Q4,credit_card,99.9,17.95,117.85,23
+091c0f9393510fe12cc5409a2601ff22,1,SP,sorocaba,bed_bath_table,2018-06,2018-Q2,credit_card,74.99,8.88,83.87,4
+091c34308e51d6dff47fe839b7aebbd5,1,PR,londrina,computers_accessories,2018-08,2018-Q3,credit_card,40.0,9.59,49.59,4
+09224348db675e0c2a00ebe2bd9599db,2,SP,guaruja,cool_stuff,2017-07,2017-Q3,credit_card,14.8,4.09,18.89,7
+09224348db675e0c2a00ebe2bd9599db,1,SP,guaruja,cool_stuff,2017-07,2017-Q3,credit_card,99.9,34.91,134.81,7
+09286ea342ad6877942f93c17e1caf4c,1,SP,mongagua,health_beauty,2018-02,2018-Q1,credit_card,199.89,14.42,214.31,28
+09324a6d203673f8d0b62bd726f25a87,1,RJ,campos dos goytacazes,bed_bath_table,2017-12,2017-Q4,credit_card,134.9,18.19,153.09,16
+093b4a025c91a570d1f3b60d428b60a0,1,RJ,rio de janeiro,computers_accessories,2018-02,2018-Q1,credit_card,69.9,16.25,86.15,50
+093e88889ed876560de2968023715771,1,RJ,nova iguacu,books_technical,2018-04,2018-Q2,credit_card,45.0,15.23,60.23,7
+0943d27820129d9446a32ca20cf9bee1,1,PR,cafelandia,housewares,2017-02,2017-Q1,credit_card,48.0,24.84,72.84,21
+0943d27820129d9446a32ca20cf9bee1,2,PR,cafelandia,housewares,2017-02,2017-Q1,credit_card,48.0,24.84,72.84,21
+09475a764868b0fa004ced42388fe6c6,1,SP,marilia,toys,2018-05,2018-Q2,credit_card,38.9,13.71,52.61,10
+0955f133d0afa54f738fd6ac4c9bc83b,1,RJ,niteroi,garden_tools,2017-12,2017-Q4,credit_card,89.99,45.09,135.08,26
+0957ed870116e596b800540427c61497,1,RN,natal,toys,2017-01,2017-Q1,credit_card,129.99,28.0,157.99,10
+095e9e0811476409362d72fa70d73a6c,1,RJ,rio de janeiro,computers_accessories,2018-02,2018-Q1,credit_card,82.0,17.01,99.01,11
+0963806fc66877ce2fbc42be9a91f3f1,1,GO,diorama,bed_bath_table,2018-04,2018-Q2,credit_card,92.9,24.86,117.76,19
+096d4376832d3c6a12a5b6815590a657,1,SP,itaquaquecetuba,auto,2018-02,2018-Q1,boleto,61.72,15.18,76.9,14
+09722e140e3e1e92b67fd75e2b14b6fb,2,PA,belem,furniture_decor,2017-03,2017-Q1,credit_card,99.0,26.43,125.43,10
+09722e140e3e1e92b67fd75e2b14b6fb,1,PA,belem,furniture_decor,2017-03,2017-Q1,credit_card,99.0,26.43,125.43,10
+09722e140e3e1e92b67fd75e2b14b6fb,3,PA,belem,furniture_decor,2017-03,2017-Q1,credit_card,99.0,26.43,125.43,10
+09722e140e3e1e92b67fd75e2b14b6fb,4,PA,belem,furniture_decor,2017-03,2017-Q1,credit_card,99.0,26.43,125.43,10
+09744659d8e64274cf91bb288d9c3aec,1,PE,belo jardim,health_beauty,2018-07,2018-Q3,credit_card,364.0,64.8,428.8,14
+097452f101cb19b0ccc80d3a980d9755,1,BA,ilheus,computers_accessories,2018-03,2018-Q1,credit_card,149.9,23.98,173.88,12
+098252064bc68acd5911a587b58b2cc4,1,SP,sao paulo,computers_accessories,2017-04,2017-Q2,credit_card,75.0,11.14,86.14,12
+09868b0eb512bfbbe98900f16d79d055,1,SP,sao paulo,books_general_interest,2017-03,2017-Q1,boleto,115.0,14.98,129.98,8
+0998d3f4248f4c162beb9c06e2f87480,3,SP,sao bernardo do campo,housewares,2017-08,2017-Q3,boleto,30.9,9.27,40.17,5
+0998d3f4248f4c162beb9c06e2f87480,2,SP,sao bernardo do campo,housewares,2017-08,2017-Q3,boleto,30.9,9.27,40.17,5
+0998d3f4248f4c162beb9c06e2f87480,1,SP,sao bernardo do campo,housewares,2017-08,2017-Q3,boleto,30.9,9.27,40.17,5
+0999bc97673a2bbf7a81731329196b2d,1,SP,jacarei,food,2018-04,2018-Q2,boleto,27.9,7.87,35.77,4
+099d60cb800db65a72d355528bb7f41e,1,SP,sao paulo,luggage_accessories,2018-05,2018-Q2,credit_card,219.9,104.73,324.63,7
+09ab8a3234b24017600673c296756fdf,1,PE,recife,health_beauty,2018-01,2018-Q1,credit_card,284.0,39.54,323.54,13
+09ae00385becd9090c7e85eb465605e0,1,MG,caratinga,computers_accessories,2018-03,2018-Q1,boleto,149.9,39.1,189.0,12
+09b38400b1601bc9dea9de02c710857f,1,MG,ouro preto,furniture_decor,2017-01,2017-Q1,boleto,45.9,14.52,60.42,10
+09b584a0cd8717a01d318729fa61a867,2,SP,sao paulo,computers_accessories,2017-08,2017-Q3,boleto,40.9,3.95,44.85,4
+09b584a0cd8717a01d318729fa61a867,1,SP,sao paulo,computers_accessories,2017-08,2017-Q3,boleto,49.9,19.74,69.64,4
+09bb35a3939c3181b4a5619cb3918976,1,SP,sao paulo,fashion_bags_accessories,2017-11,2017-Q4,credit_card,99.0,17.94,116.94,15
+09bcbc199f0fa4268cc0122304696ea4,1,RS,porto alegre,bed_bath_table,2017-11,2017-Q4,credit_card,79.9,16.32,96.22,25
+09bfed54145e573d48e1685dcf11fb6c,1,RJ,rio de janeiro,computers_accessories,2018-04,2018-Q2,boleto,95.0,22.38,117.38,21
+09c06d47b8b58dbabf753646fe5b89ab,1,CE,fortaleza,health_beauty,2018-04,2018-Q2,credit_card,330.0,19.53,349.53,79
+09c103240d66c0e0d945071a9518d6ee,1,SP,taubate,luggage_accessories,2017-02,2017-Q1,credit_card,109.9,14.94,124.84,12
+09c530d73b3f36bbcd4d3b2268abfe12,1,MG,ouro preto,garden_tools,2018-03,2018-Q1,credit_card,126.0,27.61,153.61,8
+09dd119f5cafd6888b0e67ebcff86a45,1,RJ,rio de janeiro,sports_leisure,2017-11,2017-Q4,credit_card,36.99,14.1,51.09,26
+09dd83f72b2516179cd46b81121fad23,1,SE,aracaju,consoles_games,2016-10,2016-Q4,boleto,58.0,21.99,79.99,49
+09e0e42eda6d72e0bd2a2e232d1c78b2,1,SP,itaporanga,sports_leisure,2018-06,2018-Q2,credit_card,86.99,14.19,101.18,2
+09e6dfb3a40d9c2e75458a76ff06e2d5,1,SP,sao caetano do sul,toys,2017-02,2017-Q1,credit_card,34.9,10.96,45.86,5
+09e78337fade609c785bdc87f287a535,1,MG,varginha,fashion_bags_accessories,2018-03,2018-Q1,credit_card,34.3,18.23,52.53,7
+09e90e3936db197d43b9bde1291c307d,1,SP,ilhabela,bed_bath_table,2018-08,2018-Q3,boleto,72.9,14.09,86.99,7
+09ec3f2a1a1ec11f2245a4538a00eae3,1,SP,sao paulo,office_furniture,2017-06,2017-Q2,credit_card,119.99,8.09,128.08,9
+0a001a3fae4c5478fd40c669ab7c7f48,1,MG,belo horizonte,housewares,2018-05,2018-Q2,credit_card,44.9,19.32,64.22,9
+0a029b521ffceb219d63dce7e02403bc,1,MT,sinop,watches_gifts,2017-11,2017-Q4,credit_card,188.0,17.76,205.76,29
+0a03b50bb658dc86547261ba8cd5676e,1,MT,caceres,computers_accessories,2017-10,2017-Q4,credit_card,169.99,27.73,197.72,14
+0a0d25405f3880fbd46619f0852c250d,1,SP,aruja,stationery,2018-07,2018-Q3,credit_card,39.0,13.35,52.35,8
+0a131976e98291762104959158e2bdc6,1,PI,teresina,consoles_games,2018-07,2018-Q3,credit_card,599.0,66.44,665.44,22
+0a13aec53ae766fb150be89f7c93a73f,1,SC,curitibanos,electronics,2017-10,2017-Q4,credit_card,19.9,15.1,35.0,10
+0a1d3041cccb0462981aec3f0b1ad106,1,RJ,rio de janeiro,sports_leisure,2018-08,2018-Q3,credit_card,49.9,15.45,65.35,7
+0a1e9a535a370a7613939cdf2196c089,1,MG,tocantins,garden_tools,2018-05,2018-Q2,boleto,12.49,13.47,25.96,7
+0a1f877f7653fce5563de42726f033ca,1,MG,tuparece,telephony,2018-05,2018-Q2,credit_card,13.5,18.23,31.73,13
+0a275b76a325d0ea648f62a087597d85,1,SP,sao paulo,costruction_tools_garden,2017-08,2017-Q3,credit_card,194.9,13.7,208.6,12
+0a2d80bb09b766e032d077eb834788e4,1,MG,belo horizonte,health_beauty,2017-10,2017-Q4,credit_card,8.65,14.1,22.75,10
+0a2de98201596f294c0d11b01a0100a7,1,SP,itapecerica da serra,watches_gifts,2018-05,2018-Q2,credit_card,299.0,19.97,318.97,18
+0a2ea907b178650afcfcab07e55b70f6,1,RS,porto alegre,garden_tools,2018-04,2018-Q2,boleto,53.9,21.35,75.25,9
+0a327f9c209a8317bacc1f86dda65f52,1,SP,sao paulo,baby,2018-07,2018-Q3,credit_card,49.9,8.51,58.41,2
+0a3bc687e8cb91f08d67838494a0e396,1,MS,maracaju,toys,2018-03,2018-Q1,credit_card,59.9,23.0,82.9,26
+0a3bd18b5c5d505aedd969dbba6ff069,1,SP,sao paulo,office_furniture,2018-08,2018-Q3,credit_card,279.9,33.75,313.65,10
+0a3de305844d2e1bf9a608e702ccd373,1,MT,araputanga,fashion_shoes,2017-11,2017-Q4,credit_card,157.9,20.35,178.25,12
+0a4480a7856cae897440eb7229b25252,1,SP,sao roque,bed_bath_table,2018-07,2018-Q3,credit_card,105.99,13.4,119.39,3
+0a457a7e838f772d804eebe8d6261ed0,1,SP,sao paulo,computers_accessories,2018-08,2018-Q3,boleto,74.99,8.69,83.68,2
+0a499296998c5b2e877297984bdf657c,1,RJ,sao goncalo,health_beauty,2017-03,2017-Q1,credit_card,15.75,14.52,30.27,22
+0a584a18a05ee90c0e3793bb14a9ad3a,1,SP,hortolandia,health_beauty,2018-06,2018-Q2,credit_card,14.99,7.87,22.86,6
+0a586d5cf2a2538846e577316dab5443,1,RS,porto alegre,sports_leisure,2017-04,2017-Q2,boleto,69.9,11.88,81.78,9
+0a6667b832116a7484ae779b7b0b91c0,1,SP,mogi das cruzes,books_technical,2017-09,2017-Q3,boleto,145.35,9.83,155.18,3
+0a671290b0be76ffb379a3c0031d2f44,1,BA,salvador,sports_leisure,2018-04,2018-Q2,credit_card,319.49,25.89,345.38,27
+0a6b605082c96184ffbfcee379404d6e,1,DF,brasilia,perfumery,2017-06,2017-Q2,voucher,56.99,14.15,71.14,11
+0a7224dae678203f5b1a0715b55ed4d0,1,ES,sao domingos do norte,telephony,2017-08,2017-Q3,boleto,140.0,26.26,166.26,30
+0a72bb193c65199cdd69574aac533a83,1,SC,sao francisco do sul,musical_instruments,2018-05,2018-Q2,boleto,75.0,19.5,94.5,18
+0a72bb193c65199cdd69574aac533a83,2,SC,sao francisco do sul,musical_instruments,2018-05,2018-Q2,boleto,75.0,19.5,94.5,18
+0a750178e6d58c01a64d8d939cdca0c0,1,RJ,rio de janeiro,baby,2017-12,2017-Q4,credit_card,27.9,15.1,43.0,18
+0a7ef385ee9080d0edef043521ec3114,1,PR,umuarama,watches_gifts,2018-08,2018-Q3,credit_card,78.0,18.65,96.65,11
+0a7f55f1119615e9adba581bc94ee02c,1,PR,fazenda rio grande,electronics,2018-06,2018-Q2,credit_card,9.0,15.23,24.23,9
+0a814d38aa19654a3f35654847ba74b1,1,SP,jandira,office_furniture,2018-05,2018-Q2,boleto,156.94,27.95,184.89,21
+0a84b71d2fd93eeae49d3149a3e08003,1,RJ,rio de janeiro,furniture_decor,2017-11,2017-Q4,credit_card,149.98,25.89,175.87,42
+0a8f1a36db93c2d10a0ff456e5550ae8,1,SP,sao paulo,housewares,2018-05,2018-Q2,credit_card,129.0,26.98,155.98,16
+0a95a336d341691ae0e6359713af3cd3,1,SP,sao paulo,toys,2018-01,2018-Q1,credit_card,289.9,15.78,305.68,9
+0a9814deb494ce0733321ca35f215a22,1,RJ,paraty,health_beauty,2018-05,2018-Q2,boleto,110.32,18.65,128.97,11
+0a9ce4ac2d44f45f52feb4747f238d5d,1,MT,cuiaba,toys,2018-05,2018-Q2,credit_card,78.9,31.2,110.1,10
+0aad58aeffa6b60c76d25a4bcda14815,1,PR,curitiba,toys,2017-10,2017-Q4,credit_card,99.99,16.95,116.94,11
+0ab63e307694f40a88a0ecd358c0939d,1,SP,sao bernardo do campo,sports_leisure,2018-04,2018-Q2,boleto,148.0,15.13,163.13,10
+0ab82628350881eff00a09a3a0c73970,1,RJ,rio de janeiro,housewares,2018-02,2018-Q1,credit_card,72.9,16.76,89.66,14
+0ac372f92fbec55ca27ef4fa99a6a13a,1,RJ,rio de janeiro,electronics,2018-01,2018-Q1,credit_card,9.0,14.1,23.1,13
+0ac83eb5438f811c9d825c0a059a0f28,1,RS,caxias do sul,health_beauty,2018-02,2018-Q1,boleto,150.0,15.8,165.8,29
+0acb20fb04c5f71d38da116f7b92ab63,1,SP,irapuru,baby,2018-03,2018-Q1,credit_card,169.9,21.61,191.51,3
+0ad0daff42cf44b50d0bac4c64722e4f,1,MG,botelhos,health_beauty,2017-04,2017-Q2,credit_card,99.9,16.56,116.46,12
+0ad0daff42cf44b50d0bac4c64722e4f,2,MG,botelhos,health_beauty,2017-04,2017-Q2,credit_card,286.35,16.56,302.91,12
+0ad87ef89708a3c8f63a0016074b24f4,1,RS,gravatai,perfumery,2017-02,2017-Q1,boleto,99.9,18.13,118.03,18
+0adc694b12e2711cde18a5d31576bef2,1,MG,belo horizonte,electronics,2018-01,2018-Q1,credit_card,24.89,14.1,38.99,29
+0ae6247166276150abcb71aaa91b0498,1,CE,pindoretama,garden_tools,2017-05,2017-Q2,boleto,37.55,25.63,63.18,15
+0aecc6c0c2b3598d9cd3119e0a58dc1b,1,RJ,marica,sports_leisure,2018-05,2018-Q2,credit_card,149.9,46.34,196.24,8
+0af1da637acdb5fdd0d77bd209530157,1,TO,ananas,sports_leisure,2017-06,2017-Q2,credit_card,96.8,25.96,122.76,14
+0af4a846cbf75b456c934b786d683618,1,MA,nova olinda do maranhao,computers,2017-08,2017-Q3,boleto,1200.0,40.85,1240.85,13
+0afa4eb653f04cb1809253eb3b1f9768,2,PB,joao pessoa,sports_leisure,2018-02,2018-Q1,credit_card,139.9,27.83,167.73,15
+0afa4eb653f04cb1809253eb3b1f9768,1,PB,joao pessoa,sports_leisure,2018-02,2018-Q1,credit_card,139.9,27.83,167.73,15
+0b0334d5ad01e008caafb19973bf1acb,1,RJ,rio de janeiro,fashion_bags_accessories,2018-04,2018-Q2,credit_card,59.99,19.39,79.38,12
+0b0334d5ad01e008caafb19973bf1acb,2,RJ,rio de janeiro,fashion_bags_accessories,2018-04,2018-Q2,credit_card,59.99,19.39,79.38,12
+0b0334d5ad01e008caafb19973bf1acb,3,RJ,rio de janeiro,fashion_bags_accessories,2018-04,2018-Q2,credit_card,59.99,19.39,79.38,12
+0b0b271dbd163df371ef9fa4ff573490,1,BA,ipiau,toys,2017-08,2017-Q3,credit_card,89.0,19.86,108.86,13
+0b0d8e5883c78ff45f2f1b7c511151db,1,ES,aracruz,baby,2017-11,2017-Q4,boleto,39.9,26.89,66.79,19
+0b0f3c7a9bcb6ad1fccab28f9240da6f,1,SP,sao paulo,computers_accessories,2018-07,2018-Q3,credit_card,64.99,31.48,96.47,2
+0b1225af9b8d9ead4bac8d07f4da8130,1,DF,brasilia,housewares,2018-06,2018-Q2,credit_card,44.4,15.41,59.81,4
+0b1651a280049a50402bc56d50785c3c,1,RS,alvorada,books_general_interest,2017-09,2017-Q3,boleto,43.3,15.11,58.41,18
+0b192907ec8563bda5210247497aa9af,1,SP,lorena,watches_gifts,2017-10,2017-Q4,credit_card,55.0,11.89,66.89,10
+0b2861128d87d7a2b9c85eb25a514d0b,1,RJ,rio de janeiro,health_beauty,2018-06,2018-Q2,credit_card,402.35,20.92,423.27,6
+0b3506e1bbe1a7086dc5f9f41c594b8e,1,CE,fortaleza,bed_bath_table,2018-08,2018-Q3,boleto,114.9,47.46,162.36,8
+0b375c9434c495b5759da891d8b26bf4,1,RS,porto alegre,computers_accessories,2017-09,2017-Q3,credit_card,105.0,14.94,119.94,1
+0b39d78b430d574a6eafefe82c11b4a3,1,RJ,rio de janeiro,construction_tools_safety,2018-03,2018-Q1,credit_card,9.9,15.1,25.0,32
+0b3b5e521f3ad8a57d4c4bcdc034446c,1,SP,jaguariuna,bed_bath_table,2017-03,2017-Q1,credit_card,279.99,19.25,299.24,9
+0b40648d6c533ac73822cb32caf5cfa3,1,AL,maceio,luggage_accessories,2017-08,2017-Q3,credit_card,114.9,21.6,136.5,30
+0b4129a3415a486e4965d618f9b5debf,1,DF,brasilia,watches_gifts,2017-11,2017-Q4,credit_card,98.9,27.21,126.11,15
+0b42c660077b29a5c0b8476149a037ce,1,MG,belo horizonte,toys,2017-12,2017-Q4,credit_card,27.0,16.11,43.11,18
+0b50bea7ba1e8ba7a21b01b7c9d1350b,1,RN,serra de sao bento,computers_accessories,2017-10,2017-Q4,credit_card,31.9,42.38,74.28,14
+0b5680deaa067376ba987f02b755e8bd,1,SC,rio do sul,health_beauty,2018-08,2018-Q3,credit_card,57.6,26.7,84.3,5
+0b573ab05f5976a357a60e0d981b4327,1,SP,sao paulo,telephony,2018-03,2018-Q1,boleto,42.0,7.87,49.87,6
+0b5b77a10f85ebcb19877591a0550895,1,RS,santo angelo,unknown,2017-11,2017-Q4,boleto,34.3,15.1,49.4,21
+0b5de0076d26726a10d457e57b93ff25,1,SP,mairinque,bed_bath_table,2018-06,2018-Q2,credit_card,43.0,13.88,56.88,12
+0b710815eacb6ac13165d4cf70dbd5cf,1,RJ,rio de janeiro,housewares,2017-02,2017-Q1,credit_card,49.0,18.63,67.63,6
+0b71862ee9cbb65cc3da31466a6c2990,1,SP,sao paulo,telephony,2018-02,2018-Q1,credit_card,29.98,7.78,37.76,7
+0b7260709eb6a2884329b5ec9ef2b2a6,1,SP,sao paulo,health_beauty,2018-05,2018-Q2,credit_card,24.9,7.39,32.29,2
+0b8265df142be25383b96d66f4150f0b,1,SP,sao paulo,bed_bath_table,2018-05,2018-Q2,credit_card,24.9,8.64,33.54,3
+0b82a32f3caec8e9157049e294486ade,1,GO,ipora,watches_gifts,2018-02,2018-Q1,credit_card,54.99,16.82,71.81,14
+0b82a32f3caec8e9157049e294486ade,2,GO,ipora,watches_gifts,2018-02,2018-Q1,credit_card,54.99,16.82,71.81,14
+0b87d8d6c28694778a03498aefa389c9,1,BA,jacuipe,telephony,2017-04,2017-Q2,credit_card,13.98,20.8,34.78,35
+0b87d9e59c7c19b041fe36e77aa33a42,1,MG,sete lagoas,health_beauty,2018-05,2018-Q2,credit_card,53.79,10.83,64.62,6
+0b8e4fe7f85610340424b314dc68c366,1,GO,hidrolandia,health_beauty,2018-08,2018-Q3,boleto,58.99,15.51,74.5,11
+0b93ff37e8344c6013bad16484c7fbe4,1,SC,sao joao batista,stationery,2018-07,2018-Q3,credit_card,998.9,222.38,1221.28,16
+0b941db180b52d77ad40655b465e6632,1,SP,jardinopolis,pet_shop,2018-01,2018-Q1,credit_card,179.0,18.0,197.0,3
+0b9585496a9549d76a405252c9a5a027,1,SP,itapevi,telephony,2018-03,2018-Q1,credit_card,29.98,10.55,40.53,8
+0b9585496a9549d76a405252c9a5a027,2,SP,itapevi,electronics,2018-03,2018-Q1,credit_card,5.99,10.55,16.54,8
+0b9e555377748cc93362b079f2653a42,1,RS,porto alegre,electronics,2017-12,2017-Q4,credit_card,18.9,15.1,34.0,11
+0ba1123843391ede0901811438202c24,1,SP,jundiai,watches_gifts,2018-04,2018-Q2,credit_card,49.0,7.39,56.39,3
+0baa56401ae212e308d73cba2911ae20,1,SP,cruzeiro,computers_accessories,2018-03,2018-Q1,credit_card,29.9,13.71,43.61,9
+0baa56401ae212e308d73cba2911ae20,2,SP,cruzeiro,computers_accessories,2018-03,2018-Q1,credit_card,29.9,13.71,43.61,9
+0bb9de1ada893b1bb35472e2bc19cdd4,1,RJ,barra mansa,health_beauty,2017-07,2017-Q3,credit_card,49.9,12.35,62.25,2
+0bbd832750aad342a252f529cb93d020,1,SP,sao paulo,electronics,2018-03,2018-Q1,credit_card,12.9,7.39,20.29,13
+0bc71f9d1d261859e298454e14b3775d,1,GO,porangatu,telephony,2017-05,2017-Q2,boleto,11.99,15.1,27.09,18
+0bc97d91a9a3a1923234614958556071,1,RO,candeias do jamari,furniture_decor,2017-09,2017-Q3,credit_card,279.0,59.74,338.74,25
+0bcaf262925111aa4be36f35bcb92fdd,1,RJ,rio de janeiro,small_appliances,2018-04,2018-Q2,voucher,138.9,15.85,154.75,26
+0bcb914e60bb0de6160699483722bc0d,1,SC,timbo,telephony,2018-05,2018-Q2,credit_card,42.0,12.76,54.76,15
+0bcbcc3e0a09b3f6a9495de35f452616,1,RJ,duque de caxias,bed_bath_table,2018-06,2018-Q2,credit_card,77.99,21.85,99.84,10
+0bcbcc3e0a09b3f6a9495de35f452616,2,RJ,duque de caxias,bed_bath_table,2018-06,2018-Q2,credit_card,77.99,21.85,99.84,10
+0bcc4cc85c24f23e22013fd22f99728f,1,SP,floreal,housewares,2017-12,2017-Q4,credit_card,177.99,17.01,195.0,15
+0bcde0684eba5746bbb90d6d9089570a,1,SC,jaragua do sul,sports_leisure,2017-11,2017-Q4,credit_card,138.5,16.73,155.23,12
+0bd15125e46474dc9318288ae0ea528e,1,SC,florianopolis,garden_tools,2018-01,2018-Q1,credit_card,49.9,17.6,67.5,30
+0bd46f135d0346fb97b4901188374829,1,RJ,sao goncalo,telephony,2017-10,2017-Q4,credit_card,329.22,19.58,348.8,7
+0be098c4a208559b0e6c96c3254481a7,1,SP,campinas,consoles_games,2018-06,2018-Q2,credit_card,298.5,17.19,315.69,6
+0be284f82e07ecf4a437f85b82ba09cf,1,SP,diadema,housewares,2018-06,2018-Q2,boleto,99.97,15.8,115.77,5
+0be31296e8456f2017743c363de5a1da,1,SP,leme,computers,2017-09,2017-Q3,credit_card,1300.0,51.51,1351.51,9
+0be5e6659fb39043971e20321fd45edb,1,SP,sao paulo,watches_gifts,2017-08,2017-Q3,credit_card,29.0,7.78,36.78,2
+0bec9641279215e466966512f6b444cb,1,SP,sorocaba,telephony,2017-10,2017-Q4,voucher,329.22,36.1,365.32,16
+0bf1392e4d1b5bb968191f48c30e5628,1,SP,alvares florence,housewares,2017-11,2017-Q4,credit_card,115.96,13.83,129.79,19
+0bf5f8d1827bd25b377ffbe375420463,1,CE,taperuaba,drinks,2018-01,2018-Q1,voucher,55.49,26.93,82.42,13
+0bfa29f2e2ca95b17ab75e7ecf1f9df8,1,BA,itapetinga,unknown,2017-05,2017-Q2,credit_card,124.8,20.11,144.91,20
+0bfc01cee9ffff85b714520ca97f4b21,1,GO,jatai,sports_leisure,2018-07,2018-Q3,credit_card,69.0,13.96,82.96,6
+0bff41f23a1260a23cfe070af558eef7,1,PR,guarapuava,small_appliances,2017-10,2017-Q4,credit_card,40.0,17.6,57.6,19
+0c077fbe69b84abe12774536d0904060,1,SP,itapecerica da serra,garden_tools,2018-06,2018-Q2,credit_card,49.9,20.99,70.89,6
+0c0c2969d3adf4fffa3753dcc37f135d,1,SP,pindamonhangaba,auto,2018-08,2018-Q3,credit_card,26.99,18.29,45.28,6
+0c1131dcb8c6ec0c895af6aea3e70983,1,CE,fortaleza,office_furniture,2018-03,2018-Q1,credit_card,169.99,48.11,218.1,51
+0c2c3c3a68e0c7184832879c6fe55a94,1,MG,belo horizonte,electronics,2017-07,2017-Q3,credit_card,16.9,16.79,33.69,11
+0c2cbbfae44e4f2bd7c747a2c2b05bbe,1,SP,braganca paulista,auto,2018-07,2018-Q3,credit_card,29.9,7.47,37.37,2
+0c2cc9644e4c9bb77092c7971cc436bc,1,DF,brasilia,health_beauty,2017-08,2017-Q3,credit_card,69.0,15.24,84.24,15
+0c2cc9644e4c9bb77092c7971cc436bc,2,DF,brasilia,health_beauty,2017-08,2017-Q3,credit_card,69.0,15.24,84.24,15
+0c41735db7b9b04cffb97ff1309cbee4,1,GO,aparecida de goiania,housewares,2018-06,2018-Q2,boleto,39.0,22.99,61.99,15
+0c47aeb0b91c17647935a2b53c38d083,1,SP,osasco,watches_gifts,2018-08,2018-Q3,credit_card,219.0,10.28,229.28,2
+0c484845a32b2d44b9857ab5c1956b99,1,RJ,rio de janeiro,home_appliances,2018-04,2018-Q2,credit_card,184.65,16.17,200.82,4
+0c51cc0743219907058b0a266949d0a9,1,SP,sao bernardo do campo,fashion_shoes,2017-06,2017-Q2,credit_card,35.9,37.85,73.75,12
+0c5229491f40a024f07dacd49b445b64,1,RS,porto alegre,home_appliances,2017-08,2017-Q3,credit_card,184.8,16.04,200.84,11
+0c5ba56a140a9fea3b9815c2a191c47b,1,SP,sao paulo,toys,2018-04,2018-Q2,credit_card,44.9,7.39,52.29,4
+0c5c644d05d605a6778e47d43a1185d2,1,RJ,rio de janeiro,furniture_decor,2017-04,2017-Q2,credit_card,349.9,17.21,367.11,17
+0c5f42741cb893d18fdbdce191decef5,1,PR,jaguariaiva,garden_tools,2018-06,2018-Q2,credit_card,119.0,20.02,139.02,6
+0c63a4c9a17deeff24d65bec51f3a5ec,1,MG,bambui,fashion_bags_accessories,2017-09,2017-Q3,credit_card,27.5,15.1,42.6,6
+0c63eb238a8ea5d783171577db5d7f70,1,MG,ponto do marambaia,electronics,2018-01,2018-Q1,boleto,13.7,15.1,28.8,15
+0c65b1e5ce7f6d1bcc961e3a2d740d3b,1,SP,guarulhos,sports_leisure,2017-11,2017-Q4,boleto,79.0,11.76,90.76,6
+0c65b54ed2c147ffd0092eb2308ee63d,1,SP,sao paulo,drinks,2017-03,2017-Q1,credit_card,14.99,15.56,30.55,12
+0c65b54ed2c147ffd0092eb2308ee63d,2,SP,sao paulo,drinks,2017-03,2017-Q1,credit_card,14.99,15.56,30.55,12
+0c68e2888d3fde2067bee5cc1c638f09,1,SP,sao paulo,office_furniture,2017-10,2017-Q4,boleto,269.9,33.49,303.39,4
+0c73b283fdefcef04be55400a4f6ccd1,1,BA,salvador,watches_gifts,2018-08,2018-Q3,boleto,45.0,17.25,62.25,9
+0c8058646f24f81b942fe644c199e978,1,SP,sao paulo,small_appliances,2018-06,2018-Q2,credit_card,109.0,42.84,151.84,6
+0c8afaedb1f20b1655f3ff0d84b4424c,1,GO,castelandia,auto,2017-06,2017-Q2,credit_card,172.0,27.52,199.52,17
+0c8d39b03d0d4918d66be0eae8f57a58,1,MG,sao goncalo do rio abaixo,auto,2018-03,2018-Q1,credit_card,108.9,23.34,132.24,9
+0c921abc41428f29f1b5d4c52714fe44,1,RS,rio grande,computers_accessories,2018-03,2018-Q1,credit_card,24.9,18.23,43.13,34
+0c9f41e58fc40c21ef9150e610aa6691,1,SC,florianopolis,food,2018-08,2018-Q3,credit_card,81.9,15.67,97.57,10
+0ca4b3b797fddd6288abcd726e5669e3,1,RJ,rio de janeiro,pet_shop,2018-08,2018-Q3,credit_card,36.99,23.06,60.05,8
+0cb25b24a27e27dd18273360995e99f4,1,SP,sao paulo,sports_leisure,2018-07,2018-Q3,credit_card,19.9,7.4,27.3,2
+0cb316841c24af560f6af0e3fb36137a,1,MT,cuiaba,garden_tools,2017-01,2017-Q1,credit_card,144.99,26.95,171.94,17
+0cb316841c24af560f6af0e3fb36137a,2,MT,cuiaba,garden_tools,2017-01,2017-Q1,credit_card,144.99,26.95,171.94,17
+0cb32545f515420d9f3cba2c55ae3c4f,2,SC,criciuma,bed_bath_table,2017-11,2017-Q4,credit_card,145.0,17.4,162.4,14
+0cb32545f515420d9f3cba2c55ae3c4f,1,SC,criciuma,bed_bath_table,2017-11,2017-Q4,credit_card,110.0,17.39,127.39,14
+0cb709ce376d73c096eac3e210ebd5d6,2,SP,santo andre,furniture_decor,2018-05,2018-Q2,credit_card,39.9,8.88,48.78,8
+0cb709ce376d73c096eac3e210ebd5d6,1,SP,santo andre,furniture_decor,2018-05,2018-Q2,credit_card,39.9,8.88,48.78,8
+0cbe02c76316799a31b1de5bed001c5d,1,PE,recife,fixed_telephony,2017-07,2017-Q3,credit_card,19.99,17.63,37.62,22
+0cc4a0e7b03976348e97bf0721a96376,1,RS,caxias do sul,watches_gifts,2017-12,2017-Q4,boleto,219.9,18.79,238.69,19
+0cc4f59df564ec8dd6539dfdd8b29472,1,SP,sao paulo,small_appliances,2018-03,2018-Q1,credit_card,599.0,17.8,616.8,1
+0cc893e70885ba7fc151e85141326ef5,3,SP,sao paulo,housewares,2018-08,2018-Q3,boleto,34.9,18.01,52.91,3
+0cc893e70885ba7fc151e85141326ef5,2,SP,sao paulo,housewares,2018-08,2018-Q3,boleto,34.9,18.01,52.91,3
+0cc893e70885ba7fc151e85141326ef5,1,SP,sao paulo,housewares,2018-08,2018-Q3,boleto,34.9,18.01,52.91,3
+0cc9d4d8d1534bc29d091be67ffabdab,1,MG,itamogi,garden_tools,2017-04,2017-Q2,credit_card,99.9,18.98,118.88,12
+0cce12b5e68a55914cd38b40985f7262,1,RJ,rio de janeiro,books_general_interest,2018-01,2018-Q1,boleto,44.9,16.11,61.01,20
+0cd41d4323d14560d7b92ef270ec6a2a,1,RS,sao borja,bed_bath_table,2018-04,2018-Q2,credit_card,109.0,18.64,127.64,12
+0cdc602941468800cf63d3385e750f8e,1,SP,ribeirao preto,bed_bath_table,2017-02,2017-Q1,credit_card,99.9,15.98,115.88,7
+0cdc74fe3f18369cdc397f87a9c4a737,1,DF,brasilia,audio,2018-06,2018-Q2,credit_card,14.9,15.23,30.13,14
+0ce8dd4235e50ae2f8beff18c2ae0c26,2,MG,sacramento,bed_bath_table,2017-06,2017-Q2,boleto,89.9,14.36,104.26,11
+0ce8dd4235e50ae2f8beff18c2ae0c26,1,MG,sacramento,bed_bath_table,2017-06,2017-Q2,boleto,89.9,14.36,104.26,11
+0cedce314f08f29c07de4eff348e16bc,1,PE,recife,sports_leisure,2018-05,2018-Q2,credit_card,249.9,33.67,283.57,13
+0cee2d1291e4f4af44e64ffa455e15de,1,SP,pindamonhangaba,telephony,2018-01,2018-Q1,boleto,45.0,8.27,53.27,10
+0cf2af331f55382bd5698864658e73f0,1,BA,porto seguro,auto,2017-05,2017-Q2,boleto,49.99,22.28,72.27,19
+0cf6d9903d24cb0d6ef8817a9612fbfd,2,SP,sao paulo,watches_gifts,2018-05,2018-Q2,boleto,105.0,10.8,115.8,13
+0cf6d9903d24cb0d6ef8817a9612fbfd,4,SP,sao paulo,watches_gifts,2018-05,2018-Q2,boleto,105.0,10.8,115.8,13
+0cf6d9903d24cb0d6ef8817a9612fbfd,5,SP,sao paulo,watches_gifts,2018-05,2018-Q2,boleto,105.0,10.8,115.8,13
+0cf6d9903d24cb0d6ef8817a9612fbfd,1,SP,sao paulo,watches_gifts,2018-05,2018-Q2,boleto,105.0,10.8,115.8,13
+0cf6d9903d24cb0d6ef8817a9612fbfd,3,SP,sao paulo,watches_gifts,2018-05,2018-Q2,boleto,105.0,10.8,115.8,13
+0d0134057a1e1269759c85b8a1696966,1,MG,belo horizonte,bed_bath_table,2017-10,2017-Q4,credit_card,48.99,14.1,63.09,8
+0d07bd4924272608e7804bd91993ba33,1,ES,joao neiva,auto,2018-07,2018-Q3,credit_card,58.9,23.21,82.11,8
+0d0b7c65e71700ed5fe8ae8d2baac37b,2,SC,palhoca,perfumery,2018-02,2018-Q1,credit_card,39.0,0.97,39.97,15
+0d0b7c65e71700ed5fe8ae8d2baac37b,3,SC,palhoca,perfumery,2018-02,2018-Q1,credit_card,53.9,3.89,57.79,15
+0d0b7c65e71700ed5fe8ae8d2baac37b,1,SC,palhoca,health_beauty,2018-02,2018-Q1,credit_card,114.0,38.92,152.92,15
+0d103d6504de00ed0c99969517a9ad52,1,RJ,rio de janeiro,electronics,2018-01,2018-Q1,boleto,229.0,22.44,251.44,70
+0d140a890cdc7ac00c5540b11c5ee93c,1,SP,sao paulo,toys,2017-10,2017-Q4,boleto,99.98,9.51,109.49,3
+0d15b014007c98a152fbb3b032a7521a,1,PE,petrolina,computers_accessories,2017-11,2017-Q4,boleto,79.99,27.1,107.09,45
+0d2046f9274a9bbfe1ab9488931befbe,1,RJ,rio de janeiro,health_beauty,2018-05,2018-Q2,credit_card,97.9,18.57,116.47,6
+0d2d1445891e7aba669fa2069d695601,1,SC,caibi,toys,2017-10,2017-Q4,boleto,38.25,13.5,51.75,7
+0d34e6a3adf3e9167496b8fa889d5ccc,1,RS,porto alegre,electronics,2017-09,2017-Q3,boleto,39.9,15.1,55.0,13
+0d4429188b4311015ad2b6b091cc5f9c,1,SP,sao paulo,books_technical,2018-01,2018-Q1,credit_card,29.45,8.72,38.17,2
+0d4a43cf7b7994e0a782864d075dc842,1,SP,valinhos,consoles_games,2018-05,2018-Q2,credit_card,29.99,7.39,37.38,2
+0d68ee25f75190aba2b49bf9f25f8f6a,1,SC,florianopolis,health_beauty,2018-08,2018-Q3,credit_card,122.99,30.11,153.1,13
+0d7183df2ed05cf8f239c29d295b0d34,1,CE,russas,toys,2017-03,2017-Q1,credit_card,169.9,110.78,280.68,20
+0d78ff8b7d8f2a3590a2e4745240f97b,1,SP,guarulhos,sports_leisure,2018-01,2018-Q1,credit_card,389.0,29.17,418.17,18
+0d800c3800fa49e84cbcbd26b1dcd510,1,DF,brasilia,sports_leisure,2018-01,2018-Q1,credit_card,229.99,17.86,247.85,8
+0d80d0e27b1dc1e7eab3528b17464069,1,SP,sao bernardo do campo,electronics,2018-08,2018-Q3,debit_card,237.0,9.82,246.82,7
+0d82956d17aa687909a59706168bfe98,1,SP,lencois paulista,sports_leisure,2018-01,2018-Q1,voucher,69.9,15.24,85.14,14
+0d8b3fb610ae4ac24891052ed60e8a2a,1,MT,cuiaba,garden_tools,2018-05,2018-Q2,boleto,53.9,0.0,53.9,12
+0d8b3fb610ae4ac24891052ed60e8a2a,2,MT,cuiaba,garden_tools,2018-05,2018-Q2,boleto,53.9,0.0,53.9,12
+0d8c1bd2c188fdd39a427dbdfab75396,1,RJ,rio de janeiro,computers_accessories,2017-05,2017-Q2,boleto,31.9,14.1,46.0,14
+0da06a931a4d76045f42c40211501383,1,SP,santo andre,garden_tools,2017-11,2017-Q4,boleto,59.9,13.44,73.34,18
+0da26371f58ab8e89157a901ef0cf390,1,SP,osasco,bed_bath_table,2017-08,2017-Q3,credit_card,157.0,14.49,171.49,10
+0dad7d1ff2920dfb357bfda892dca601,1,SP,marilia,bed_bath_table,2017-08,2017-Q3,credit_card,49.95,11.85,61.8,7
+0db053a048333680c09114ac4f231a79,1,RJ,nova iguacu,construction_tools_construction,2018-02,2018-Q1,credit_card,99.9,17.14,117.04,51
+0db1291d4169060a3cd5b83f61c2904a,1,SP,sao paulo,bed_bath_table,2018-02,2018-Q1,credit_card,129.9,12.11,142.01,4
+0db67754b16d1c810f66a42f0f726359,1,SC,palhoca,fashion_shoes,2018-04,2018-Q2,credit_card,180.9,18.85,199.75,16
+0dd13170e2f12871b1e007e5fcf6e944,1,ES,serra,pet_shop,2018-02,2018-Q1,credit_card,99.9,21.19,121.09,29
+0dd96ab2fca2927658c83b7e2e954ec9,1,RJ,rio de janeiro,sports_leisure,2017-07,2017-Q3,credit_card,39.9,14.1,54.0,13
+0de15ac1caf4268ed3340cf0473c1d16,1,RS,caxias do sul,fashion_bags_accessories,2017-09,2017-Q3,credit_card,493.0,18.2,511.2,9
+0de497b1f069927c15c241a833bb67d0,1,SP,sao paulo,unknown,2017-07,2017-Q3,credit_card,320.0,19.49,339.49,15
+0de5dbc9f3226761687d84b54057efba,1,BA,teixeira de freitas,furniture_decor,2017-08,2017-Q3,credit_card,35.99,37.9,73.89,19
+0de88914980b96be31b33a407f19ccfb,1,RJ,rio de janeiro,electronics,2017-12,2017-Q4,credit_card,18.9,16.79,35.69,9
+0ded624c5ee2b7b281cb9495e5eeb502,1,SP,tupa,housewares,2017-11,2017-Q4,credit_card,24.9,11.85,36.75,11
+0df120be8a76db470b19ce0fbcf170da,1,MG,uberlandia,home_appliances,2017-11,2017-Q4,credit_card,63.14,16.2,79.34,10
+0df2e7ba716c3f48ee4a3081092e2c19,1,RJ,santo antonio de padua,stationery,2018-02,2018-Q1,credit_card,49.0,15.1,64.1,41
+0df3ae9792cce9ed0f0c9b95be40b8ef,1,SP,santa adelia,telephony,2018-02,2018-Q1,credit_card,17.9,11.85,29.75,22
+0df706c2c6b700754129d98ffef2b669,1,PE,garanhuns,sports_leisure,2017-05,2017-Q2,credit_card,113.0,29.19,142.19,29
+0dfa57672b4853ecb26cd28c31a79e54,1,SP,barueri,bed_bath_table,2018-08,2018-Q3,debit_card,58.67,8.57,67.24,9
+0e0441786430b7cfcd0d91f822ea4c99,1,SP,sao jose dos campos,pet_shop,2018-02,2018-Q1,credit_card,105.0,16.49,121.49,24
+0e0d0113e6a6e1dee034ffae4c3fd225,1,SP,santos,consoles_games,2017-03,2017-Q1,credit_card,139.0,15.14,154.14,8
+0e0fa429a12bc8105554270a3a52ce97,1,GO,goiania,sports_leisure,2018-07,2018-Q3,voucher,69.99,15.59,85.58,8
+0e1670a6f68c72266681ed85b4e4f73a,1,DF,brasilia,computers_accessories,2018-08,2018-Q3,credit_card,44.99,15.42,60.41,6
+0e1ab5408ec0c9ece6adcbb661b3a901,1,SP,pederneiras,furniture_decor,2018-08,2018-Q3,credit_card,189.0,53.67,242.67,10
+0e23af08f3f379f749739b61bad2cf29,1,SP,sao paulo,baby,2018-01,2018-Q1,credit_card,49.9,8.72,58.62,11
+0e2fe4a9435f66fade2904a904a0adaa,1,RS,rio grande,cool_stuff,2017-03,2017-Q1,credit_card,42.9,15.56,58.46,9
+0e308535f2149cdf7ea180fa7495d659,1,RJ,vassouras,health_beauty,2017-10,2017-Q4,credit_card,295.0,14.07,309.07,13
+0e36a0363ee90aef2a9aed38aa46a2a2,1,RO,cacoal,construction_tools_safety,2018-05,2018-Q2,credit_card,339.9,62.44,402.34,18
+0e3e431534069e8ac235c637dfb199d8,1,PI,teresina,sports_leisure,2018-04,2018-Q2,boleto,149.0,27.59,176.59,25
+0e3e9ace0a88a5472a5fa59b8909a8e4,1,BA,salvador,bed_bath_table,2017-05,2017-Q2,credit_card,89.9,17.07,106.97,10
+0e4160cbbf3110c620fe17602e306360,1,BA,ubaira,health_beauty,2017-05,2017-Q2,credit_card,29.0,20.8,49.8,19
+0e4672661531addf3fa0f55961e55242,1,PB,pombal,health_beauty,2017-06,2017-Q2,boleto,990.0,314.02,1304.02,33
+0e4ec64e6128e64544f0c316b5f5657a,1,SP,itaquaquecetuba,health_beauty,2017-11,2017-Q4,credit_card,58.99,11.73,70.72,7
+0e520b5aa77bac2965d232c9a023229d,1,RJ,rio de janeiro,furniture_decor,2018-08,2018-Q3,debit_card,269.0,19.68,288.68,4
+0e559702749c8ecac2272fa97d1624dd,1,PR,guarapuava,garden_tools,2017-07,2017-Q3,credit_card,120.0,38.36,158.36,15
+0e55af861e63530c56528012f41b7c6d,1,PR,guarapuava,sports_leisure,2017-05,2017-Q2,credit_card,65.0,15.2,80.2,11
+0e5c7d003ff6919e7633939b2cb151fd,1,GO,firminopolis,bed_bath_table,2018-02,2018-Q1,credit_card,86.9,21.1,108.0,15
+0e5f3862d95c44aabc9b2a0f703f9f75,1,MG,sao gotardo,watches_gifts,2018-02,2018-Q1,voucher,209.0,16.21,225.21,12
+0e5f77f8bef9424afd3d6e904e873275,1,GO,goiania,art,2018-05,2018-Q2,credit_card,99.99,23.28,123.27,9
+0e62b7f0d74e42edd997cf3dfaac54c2,1,PE,recife,computers_accessories,2018-01,2018-Q1,boleto,949.9,104.73,1054.63,15
+0e6d9d386c1cd507df2b07bac0e8b4c8,1,DF,brasilia,health_beauty,2018-02,2018-Q1,credit_card,779.89,20.22,800.11,18
+0e76c1f1cc3a0d46923197991617cef8,1,RJ,rio de janeiro,sports_leisure,2017-11,2017-Q4,credit_card,45.9,14.1,60.0,32
+0e784a85d6f7aa0ffe9a41d81f5a4ecf,1,SP,taboao da serra,auto,2018-07,2018-Q3,boleto,27.9,7.46,35.36,3
+0e78cb0dc0e9e34f24bab8c86de949f1,1,MG,sao sebastiao do paraiso,sports_leisure,2018-07,2018-Q3,credit_card,167.68,20.36,188.04,4
+0e7ce85328efacb39ce2cb345850b969,2,RJ,porciuncula,computers_accessories,2017-06,2017-Q2,credit_card,97.9,17.13,115.03,12
+0e7ce85328efacb39ce2cb345850b969,1,RJ,porciuncula,computers_accessories,2017-06,2017-Q2,credit_card,97.9,17.13,115.03,12
+0e7e973a8d82ae12e070d767abed8960,1,SP,santo andre,toys,2018-03,2018-Q1,credit_card,12.9,7.39,20.29,4
+0e8aa0173b5775ba597a40ca69fd22fb,1,RJ,rio de janeiro,health_beauty,2018-03,2018-Q1,credit_card,23.99,15.23,39.22,21
+0e947809a364825d9cd3af9fe3197074,1,SP,nova odessa,perfumery,2018-07,2018-Q3,credit_card,104.9,19.64,124.54,8
+0e9a5de04c76a97588efe7f216942de2,1,SP,fernando prestes,small_appliances,2018-07,2018-Q3,boleto,189.9,14.91,204.81,7
+0ea0b98a6722a5624e92e4fac9970b45,1,SC,blumenau,construction_tools_construction,2018-07,2018-Q3,debit_card,127.26,27.19,154.45,4
+0ea322b0cc5c5a359a4b83e2cae08390,1,SP,aruja,telephony,2017-04,2017-Q2,credit_card,18.99,10.96,29.95,6
+0eb4cf49eff3cd15badb759ac543cd2a,1,PR,curitiba,food,2018-07,2018-Q3,credit_card,27.9,18.3,46.2,4
+0eb8235cb26938d1c5c534cb0fe0d254,1,PR,curitiba,sports_leisure,2017-09,2017-Q3,boleto,104.0,9.29,113.29,4
+0eb90012b8c41dfd386552415c3b1760,1,RS,arroio grande,telephony,2018-05,2018-Q2,credit_card,13.77,16.41,30.18,16
+0ebfe9a26193534976676159811310dd,2,RS,porto alegre,housewares,2017-08,2017-Q3,credit_card,59.9,16.67,76.57,10
+0ebfe9a26193534976676159811310dd,1,RS,porto alegre,housewares,2017-08,2017-Q3,credit_card,59.9,16.67,76.57,10
+0ec1e92bb5190cb24b2b414151894032,1,MG,montes claros,health_beauty,2018-06,2018-Q2,credit_card,199.9,24.2,224.1,9
+0ec7299d65db721d9a6b5c95c2ff494a,1,PA,belem,cine_photo,2018-05,2018-Q2,credit_card,49.8,19.04,68.84,28
+0ec9178c102513dbaf788344446a3305,1,RS,ronda alta,telephony,2018-05,2018-Q2,boleto,364.98,20.43,385.41,43
+0ecbb908b4b062b189e1723ef9a836e2,1,SP,francisco morato,electronics,2017-05,2017-Q2,credit_card,272.25,15.51,287.76,16
+0ecd7312b4a222a3a86590e46f1c2b90,1,SP,poa,office_furniture,2017-07,2017-Q3,credit_card,119.99,23.42,143.41,10
+0ecd7312b4a222a3a86590e46f1c2b90,2,SP,poa,office_furniture,2017-07,2017-Q3,credit_card,119.99,23.42,143.41,10
+0ed2425a77fed414a8d12ca5f1804670,1,RJ,rio de janeiro,toys,2018-05,2018-Q2,credit_card,59.99,23.35,83.34,20
+0ede3ed4237f1c32b4ccd29e759d0a00,1,SP,sao paulo,health_beauty,2018-03,2018-Q1,credit_card,49.99,7.78,57.77,4
+0edf80f575c9d85881267c428cbbd208,1,SP,sao paulo,furniture_decor,2018-06,2018-Q2,credit_card,54.9,13.04,67.94,3
+0ee0bf166bf18f991a111ecfe817c951,1,SP,campinas,toys,2017-03,2017-Q1,credit_card,739.9,21.92,761.82,9
+0ee315717889c709f2cd864a34eb3ded,1,SP,louveira,garden_tools,2018-01,2018-Q1,boleto,49.9,13.37,63.27,19
+0ee83875134e649fc7cc3b867c337bee,1,RJ,niteroi,sports_leisure,2018-03,2018-Q1,boleto,59.9,19.39,79.29,34
+0ee8c7c12be480dcd65c633d4a1c5ae0,1,MG,contagem,perfumery,2017-06,2017-Q2,credit_card,167.92,15.93,183.85,11
+0ee97b38c4a4fd3b8d3c243e60b4cd44,1,SP,sao paulo,health_beauty,2018-08,2018-Q3,credit_card,330.0,10.47,340.47,3
+0eef863b28bcb921049770353295046f,1,RS,rio grande,stationery,2018-02,2018-Q1,boleto,84.9,17.84,102.74,15
+0ef3d3e097e4e819e47197ee3389a3a1,1,CE,sao goncalo do amarante,bed_bath_table,2018-02,2018-Q1,credit_card,56.99,26.94,83.93,35
+0ef8970186aa8eab14d04be4eda9407a,1,SP,emilianopolis,bed_bath_table,2018-03,2018-Q1,credit_card,49.95,13.71,63.66,14
+0f0da37d4b99bfd602829ae5992b2d57,1,MG,belo horizonte,garden_tools,2017-05,2017-Q2,credit_card,89.0,30.46,119.46,11
+0f13cc32312efa26fb2a0f9176f070d2,1,SP,sao paulo,housewares,2017-11,2017-Q4,credit_card,49.77,12.69,62.46,11
+0f18445c75633a4beb91e985a0907b8c,1,SP,bebedouro,sports_leisure,2018-07,2018-Q3,credit_card,39.24,14.59,53.83,18
+0f187bdbef138399bae3eeee9ec1d48e,1,SP,sao paulo,furniture_decor,2018-05,2018-Q2,credit_card,59.9,8.29,68.19,4
+0f1a1c17b6ff23cc7274179c76e2af82,1,SP,sao paulo,bed_bath_table,2018-02,2018-Q1,credit_card,189.0,10.14,199.14,7
+0f1c3e42f560452d091c6906f9accb48,1,CE,fortaleza,unknown,2018-03,2018-Q1,credit_card,159.77,21.17,180.94,15
+0f1e7bf8658039bb445eae8393801c9c,1,PA,santarem,electronics,2018-01,2018-Q1,credit_card,13.65,25.63,39.28,15
+0f266223a9b8d9e61f09b6e50bf8a757,1,SC,porto uniao,toys,2017-07,2017-Q3,credit_card,49.9,15.1,65.0,8
+0f2eddab2cf0edb934c4086172712081,1,PR,londrina,consoles_games,2018-08,2018-Q3,credit_card,79.0,13.89,92.89,9
+0f343854453911b5614ee51d9532c619,1,MS,dourados,toys,2018-01,2018-Q1,boleto,129.8,70.13,199.93,8
+0f38d084fc118c0c7b912809d879b45b,1,MG,araguari,watches_gifts,2017-04,2017-Q2,credit_card,199.9,15.57,215.47,10
+0f4100ceeb7e6c856edfbb660c06757d,1,SP,lourdes,small_appliances,2017-09,2017-Q3,credit_card,103.8,13.75,117.55,9
+0f44fd64ee902f504aefed510fbcb8e7,1,PR,sao mateus do sul,furniture_decor,2018-08,2018-Q3,credit_card,49.0,13.68,62.68,10
+0f463923e58ae2578bc70e3083b98e93,1,GO,formosa,perfumery,2017-03,2017-Q1,credit_card,198.9,18.82,217.72,7
+0f57f8c8546ce0d3837910801250d944,1,SP,indaiatuba,cool_stuff,2017-08,2017-Q3,credit_card,99.99,11.9,111.89,6
+0f63563be96b463e62d59a8d51ef5d3d,1,SP,cunha,telephony,2018-07,2018-Q3,credit_card,189.9,14.91,204.81,6
+0f6c56738e9a7a30c78b735a231d3f56,1,RJ,rio de janeiro,construction_tools_construction,2018-08,2018-Q3,credit_card,148.0,22.64,170.64,4
+0f6c56738e9a7a30c78b735a231d3f56,2,RJ,rio de janeiro,toys,2018-08,2018-Q3,credit_card,156.9,22.64,179.54,4
+0f6d4797b3933b25519398b754dfe58c,1,DF,brasilia,computers_accessories,2018-07,2018-Q3,credit_card,99.0,15.79,114.79,7
+0f735e8998215a13c4ba2784eb49fc62,1,SP,sao paulo,toys,2018-01,2018-Q1,credit_card,149.99,15.81,165.8,4
+0f75f2844ce21ea30f36b770fe2459c3,1,MG,barbacena,electronics,2018-07,2018-Q3,credit_card,18.9,22.06,40.96,7
+0f76c26d0a331ffc4c0c5fd114cc3623,1,MG,fervedouro,bed_bath_table,2018-05,2018-Q2,credit_card,89.9,23.21,113.11,23
+0f88fcbdd500681c7245bab9a68eea90,1,BA,campo alegre de lourdes,cool_stuff,2017-04,2017-Q2,boleto,99.99,24.9,124.89,18
+0f8c8ddea2408a5ea9637d98f1c4377d,1,RN,natal,sports_leisure,2017-08,2017-Q3,debit_card,84.9,10.01,94.91,6
+0f91c3ff994b282ce8c7fed21df7c678,1,SP,barueri,books_technical,2017-11,2017-Q4,boleto,44.9,9.4,54.3,6
+0f95a7e23723d5388a494f2d812a8332,1,RS,porto alegre,stationery,2018-04,2018-Q2,credit_card,19.9,15.23,35.13,11
+0f96e9894259aa8c07c655cabec46c2c,1,SP,ibirarema,telephony,2017-05,2017-Q2,credit_card,17.0,11.85,28.85,6
+0f9751081b734220a998be212c391523,1,TO,gurupi,auto,2017-09,2017-Q3,credit_card,199.9,33.85,233.75,14
+0f9a932982d1a4ee6f2b4d9a874a5fd0,1,SP,mogi mirim,bed_bath_table,2018-06,2018-Q2,credit_card,29.99,13.33,43.32,5
+0f9a932982d1a4ee6f2b4d9a874a5fd0,2,SP,mogi mirim,bed_bath_table,2018-06,2018-Q2,credit_card,29.99,13.33,43.32,5
+0f9c4649f5424745dd8ecf5147c6e00c,1,MG,liberdade,computers_accessories,2018-04,2018-Q2,credit_card,38.9,13.47,52.37,6
+0f9dcd718955037bf65c97edcee390ff,1,MG,belo horizonte,bed_bath_table,2018-06,2018-Q2,credit_card,49.9,22.28,72.18,7
+0f9e79a42b9e6e14a8d7f913b4da0239,1,PR,paranagua,furniture_decor,2018-03,2018-Q1,credit_card,31.8,48.88,80.68,32
+0faa73d77b7f91828bd92315a94d6ef4,1,RJ,rio de janeiro,watches_gifts,2017-02,2017-Q1,credit_card,311.94,17.39,329.33,6
+0fabec205828671bd770bcde304a41b3,1,RS,pelotas,health_beauty,2018-03,2018-Q1,credit_card,16.0,18.23,34.23,12
+0fafef9491abc81f2975be1c75036a86,1,SP,sao bernardo do campo,garden_tools,2018-02,2018-Q1,credit_card,49.9,13.37,63.27,28
+0fb130991a0a1c824371ba3df52881f3,1,SP,ribeirao pires,toys,2017-05,2017-Q2,credit_card,129.9,13.25,143.15,4
+0fbcdf8a6cf235b555a916e0ade5ef07,1,SP,sao paulo,unknown,2018-02,2018-Q1,boleto,69.77,7.78,77.55,6
+0fbee579bda94d24feb8e609b8cab185,1,PE,itapissuma,watches_gifts,2018-05,2018-Q2,credit_card,165.0,19.84,184.84,20
+0fbefb255e8b51bd1a45f97a0700532b,1,SC,florianopolis,computers_accessories,2018-02,2018-Q1,credit_card,79.99,20.05,100.04,21
+0fc1636daf8efc7bd56e6da2ca229656,1,PR,pinhais,watches_gifts,2018-05,2018-Q2,credit_card,249.0,16.62,265.62,6
+0fc34e566d3273325c404c113f4a8b2a,1,GO,goiania,sports_leisure,2017-11,2017-Q4,credit_card,189.0,16.07,205.07,29
+0fc5deb2df203e00080d925c2c8d1dfd,1,SP,sao paulo,furniture_living_room,2018-07,2018-Q3,credit_card,179.9,23.01,202.91,7
+0fc71b3c90422c26bdc5df9d7417b505,1,SP,taboao da serra,perfumery,2017-11,2017-Q4,credit_card,145.0,15.77,160.77,11
+0fcf164859b203af4b0811ccf70d1454,1,ES,vitoria,watches_gifts,2018-03,2018-Q1,boleto,274.9,19.8,294.7,33
+0fdb6f73fab7005c84d4a43d8a93682b,1,ES,sao mateus,auto,2018-06,2018-Q2,debit_card,15.9,18.23,34.13,16
+0fdc6ce12cb319cb9c173af525080d3f,1,ES,colatina,auto,2017-05,2017-Q2,voucher,238.9,35.03,273.93,10
+0fe7baa563ee6fb8c28c9ae1468c7d43,1,SP,sao paulo,fashion_bags_accessories,2017-11,2017-Q4,credit_card,49.0,7.78,56.78,3
+0fe8aad910ff05e73b0ddb0a89e61b21,1,PR,londrina,toys,2018-07,2018-Q3,boleto,39.0,18.37,57.37,5
+0fe9c7ad9288ff24bb738af81a27ef4d,1,SP,sao paulo,bed_bath_table,2017-07,2017-Q3,credit_card,34.9,9.34,44.24,6
+0fee1078d20817986a6a94360d415a37,1,MG,santos dumont,housewares,2018-03,2018-Q1,credit_card,21.0,19.32,40.32,28
+0ff4f3385afd05bfdf9a3c39fb32766b,1,SP,sao sebastiao,fashion_male_clothing,2017-11,2017-Q4,credit_card,24.9,11.85,36.75,14
+0ffcc7c4e90436e138f698340e3d0e25,1,SP,taubate,stationery,2017-11,2017-Q4,credit_card,59.0,11.91,70.91,34
+100782076fba4576e769cf3d0a6aafd7,1,MG,santa luzia,computers_accessories,2018-02,2018-Q1,boleto,56.0,16.15,72.15,10
+100a49c427277ff7294eee9c133f718d,1,SP,ribeirao pires,luggage_accessories,2017-08,2017-Q3,credit_card,48.9,13.37,62.27,7
+100db0fb5000a9f02f0d3ee2470c85c1,1,SP,monte mor,garden_tools,2018-03,2018-Q1,credit_card,53.9,13.46,67.36,22
+100db0fb5000a9f02f0d3ee2470c85c1,2,SP,monte mor,garden_tools,2018-03,2018-Q1,credit_card,53.9,13.46,67.36,22
+100ed138d169a3f969afa5449750db73,1,SP,santos,watches_gifts,2018-05,2018-Q2,credit_card,118.0,13.27,131.27,11
+1011743f27a84fef8503f748cb1d951e,1,SP,santo antonio de posse,pet_shop,2018-07,2018-Q3,credit_card,129.97,8.17,138.14,3
+10182342fa0f202363ba83f9a4fad999,1,SP,guariba,health_beauty,2018-01,2018-Q1,credit_card,73.97,12.86,86.83,9
+101827c549fffc0725534eb293f31af1,1,SP,ribeirao preto,toys,2018-03,2018-Q1,credit_card,217.9,18.44,236.34,15
+10224c72b9364fe2d0608e92ae535f88,1,RJ,paracambi,furniture_decor,2018-03,2018-Q1,credit_card,59.9,18.3,78.2,39
+102a6b13aa973c8c169ba1d62ffa4cce,1,RJ,duque de caxias,electronics,2018-06,2018-Q2,boleto,15.0,15.23,30.23,13
+103298c1f34006ce17094246325d0322,1,RS,sao gabriel,bed_bath_table,2018-06,2018-Q2,boleto,17.9,18.23,36.13,16
+103407760762721e1dbb7247b5f7c331,1,RJ,duque de caxias,bed_bath_table,2018-08,2018-Q3,credit_card,29.99,18.31,48.3,8
+10428e01b7a60dc58baff4e4cf11a64c,1,BA,barreiras,computers_accessories,2017-05,2017-Q2,boleto,132.01,42.95,174.96,20
+10482cea058f80e06b62b933eba72928,1,SP,jundiai,furniture_decor,2018-02,2018-Q1,credit_card,99.9,16.46,116.36,20
+10498ac6120c866ce631762f4e5dc422,1,MG,contagem,furniture_decor,2018-05,2018-Q2,credit_card,90.0,16.6,106.6,28
+104cba315a10ebccef0e851792083040,1,RJ,rio de janeiro,electronics,2017-03,2017-Q1,credit_card,79.0,20.67,99.67,11
+1056d9c713cf16970b44a1994cbdebb3,1,SC,curitibanos,market_place,2017-02,2017-Q1,credit_card,76.9,18.82,95.72,7
+105c03baa047b0d003f78f9566ee0984,1,SP,itu,watches_gifts,2017-12,2017-Q4,credit_card,49.0,7.78,56.78,5
+10631633611fba698054772b43dc118c,2,MG,pouso alegre,housewares,2017-06,2017-Q2,credit_card,109.9,16.4,126.3,15
+10631633611fba698054772b43dc118c,1,MG,pouso alegre,housewares,2017-06,2017-Q2,credit_card,109.9,16.4,126.3,15
+10670df5f8bf4bf17a02524ee39b5b0b,1,DF,brasilia,sports_leisure,2018-06,2018-Q2,credit_card,106.0,37.43,143.43,11
+106dccd8cf01a9d15921ba6b3028a09d,1,SP,sao paulo,auto,2017-10,2017-Q4,credit_card,49.9,7.78,57.68,1
+1073c39f7b5d5091bb6dfd342d1f4be0,1,RJ,rio de janeiro,sports_leisure,2018-03,2018-Q1,credit_card,119.9,24.22,144.12,18
+107478e48c13dc0b39a379510464cd9d,1,SP,ribeira,health_beauty,2018-04,2018-Q2,credit_card,71.3,12.94,84.24,6
+107de3a1a918ea939b7c03c588ad1e49,1,PA,belem,watches_gifts,2018-01,2018-Q1,credit_card,229.0,30.0,259.0,14
+1084873135af1b72eb54613119a6604f,1,SP,sao paulo,auto,2018-05,2018-Q2,credit_card,179.49,9.02,188.51,5
+108c3238d247dead3fd7423cf8990c5b,1,SC,capinzal,health_beauty,2018-08,2018-Q3,credit_card,12.0,18.23,30.23,9
+10910627bade59f9426abd86cf292846,1,SP,sao paulo,health_beauty,2018-05,2018-Q2,credit_card,24.9,7.39,32.29,2
+1092bd1c4047de3d8b0445f8539f4dc6,1,RS,tramandai,bed_bath_table,2018-01,2018-Q1,credit_card,69.9,16.25,86.15,11
+109310b984ccf0b1ad10fab91f3e606e,1,PR,campo largo,furniture_decor,2018-05,2018-Q2,credit_card,226.97,67.26,294.23,6
+10946918b6dfb9d446d7fd1a39a45055,1,BA,biritinga,auto,2018-05,2018-Q2,credit_card,120.0,27.57,147.57,13
+10990e23642104aa4b9308fbf816611b,1,SP,sao paulo,fashion_underwear_beach,2017-02,2017-Q1,boleto,51.0,8.73,59.73,5
+10a0be3ae9093afbffac333cf6670922,1,SP,guarulhos,bed_bath_table,2017-06,2017-Q2,credit_card,89.9,13.65,103.55,8
+10a59a093f3cdb6180f929e3e5637728,1,SP,sao paulo,health_beauty,2018-06,2018-Q2,credit_card,59.99,11.44,71.43,4
+10b2031a821c35b0cf0c9ff505eaa456,1,RJ,nova iguacu,electronics,2018-02,2018-Q1,credit_card,179.9,33.65,213.55,18
+10b64ed7e88bc66762c2637eb63e05b5,1,SP,sao paulo,computers_accessories,2017-12,2017-Q4,credit_card,49.9,15.1,65.0,8
+10bedcbb416f0f53e5791b3f61807625,1,SP,avare,bed_bath_table,2017-07,2017-Q3,credit_card,89.9,12.13,102.03,14
+10c41c0172ecd7694a6aa595629ce73d,1,RJ,santo antonio de padua,electronics,2018-02,2018-Q1,debit_card,15.0,15.1,30.1,26
+10c64a2e69f00b07c2fdc81d3e62951e,1,RJ,paracambi,watches_gifts,2018-04,2018-Q2,credit_card,279.0,19.83,298.83,6
+10c7b16de7ade26ab82b8d6a42017e1e,1,MS,dourados,cool_stuff,2017-11,2017-Q4,credit_card,149.99,18.62,168.61,23
+10c8dc196ef9940faeef9fb9e6790abd,1,MG,joao pinheiro,bed_bath_table,2017-04,2017-Q2,credit_card,89.9,14.8,104.7,11
+10d1972b20dac93fd5808fa6de667a42,1,SP,indaiatuba,bed_bath_table,2018-02,2018-Q1,credit_card,43.8,11.73,55.53,5
+10d68bf5b2b29ed413ad7b19c7c601de,1,RJ,rio de janeiro,furniture_living_room,2018-08,2018-Q3,credit_card,74.99,17.16,92.15,8
+10e133f423bb02952878401b944fa13f,1,RJ,rio de janeiro,toys,2017-11,2017-Q4,credit_card,309.9,13.62,323.52,8
+10ef04a6021b2bac686ed668485c8c80,1,DF,brasilia,office_furniture,2018-01,2018-Q1,credit_card,192.99,56.63,249.62,50
+10fbf4deeecbf5381ea7de8d87603c0f,1,PR,curitiba,office_furniture,2018-04,2018-Q2,credit_card,186.99,66.98,253.97,18
+10fe810a22f64e933bcaa6fe6fccda13,1,RJ,angra dos reis,sports_leisure,2017-12,2017-Q4,credit_card,1399.99,74.43,1474.42,12
+1103b5da42ef752c4264d8e1b942aa3f,1,SP,sao paulo,luggage_accessories,2017-06,2017-Q2,boleto,89.9,32.86,122.76,6
+1106fe72d8d349daa85a1183335bdda4,1,SP,indaiatuba,perfumery,2017-12,2017-Q4,credit_card,259.9,10.75,270.65,20
+110ac0768c3e3a78e2937b1cb1ea3395,1,RJ,rio de janeiro,electronics,2017-06,2017-Q2,credit_card,25.5,15.1,40.6,5
+110f190bf49ab04f3ead4f860570e902,1,SP,sao jose dos campos,computers_accessories,2017-10,2017-Q4,credit_card,130.0,12.11,142.11,3
+1116b4c0d6e3854854c9967dd1453113,1,SP,sao jose dos campos,stationery,2018-07,2018-Q3,credit_card,79.0,22.37,101.37,7
+11177b43d0995dfa2114ceefa2c0cc16,1,PR,ponta grossa,health_beauty,2017-11,2017-Q4,boleto,160.0,15.87,175.87,34
+111dc64700f0263f8001c38215036c92,1,SP,sao paulo,computers_accessories,2018-06,2018-Q2,credit_card,22.32,15.26,37.58,9
+1121eace8f44a76b9fea9b1d67d87aef,1,SP,praia grande,sports_leisure,2018-08,2018-Q3,credit_card,387.9,13.74,401.64,3
+1123c02a909fe1c0f87f086bb60dcc55,1,SP,indaiatuba,small_appliances_home_oven_and_coffee,2018-01,2018-Q1,credit_card,369.99,15.14,385.13,6
+1125c81efc6a16e16349a678434feac0,1,GO,montividiu do norte,telephony,2018-01,2018-Q1,boleto,17.99,15.1,33.09,18
+1126e8ce51fcc395870c8fabcf7de709,1,SP,sao paulo,furniture_decor,2018-08,2018-Q3,boleto,42.99,11.32,54.31,7
+112a61419198a7ce9f0a908898e8507c,1,PR,guamiranga,housewares,2018-04,2018-Q2,boleto,214.0,70.89,284.89,8
+112ba690c4750a816a8862fefc3855b5,1,SP,sao paulo,bed_bath_table,2017-04,2017-Q2,credit_card,165.86,14.93,180.79,11
+112d51fc31fb26262d2b28130947b467,1,SP,sao paulo,watches_gifts,2018-08,2018-Q3,credit_card,212.0,14.14,226.14,12
+112f6cd3047e7f158607233e26206398,1,SP,itaquaquecetuba,kitchen_dining_laundry_garden_furniture,2018-01,2018-Q1,boleto,74.9,44.99,119.89,9
+1131444207572a61609f9be4f5308af3,1,RS,porto alegre,computers_accessories,2017-10,2017-Q4,credit_card,193.8,17.12,210.92,10
+11355704acdff0fa62bd66796b8dcc88,1,BA,salvador,bed_bath_table,2018-04,2018-Q2,credit_card,49.99,23.28,73.27,20
+114b047e7bac7728e93bdf39f7031875,1,RS,porto alegre,art,2018-06,2018-Q2,credit_card,99.9,23.28,123.18,18
+114b220ff080617e99d21cb8549b7433,1,SP,ubatuba,construction_tools_construction,2018-06,2018-Q2,credit_card,55.0,13.05,68.05,7
+114c9407eb2b873d07c1b3bf91e35a9c,1,BA,guanambi,furniture_decor,2017-09,2017-Q3,credit_card,109.0,36.08,145.08,34
+114e12eca60507f3e3153182f258684d,1,GO,caldas novas,furniture_living_room,2017-08,2017-Q3,boleto,115.97,45.27,161.24,14
+114fade4f3b82f8b065771e1b3c0ae14,1,RJ,rio de janeiro,housewares,2018-01,2018-Q1,credit_card,140.0,14.73,154.73,18
+11572de9a5e342dcd81a2843b998d4d6,1,SP,ribeirao preto,watches_gifts,2018-08,2018-Q3,credit_card,39.0,12.93,51.93,3
+115a21a6b20efa52b4f92b81bfe0ef62,1,MG,goiabeira,garden_tools,2017-11,2017-Q4,credit_card,179.99,26.88,206.87,18
+115cf7c242febcbed832ad6d631db40e,1,SP,atibaia,housewares,2017-05,2017-Q2,boleto,46.2,9.74,55.94,5
+115ddcd2b83359bb06dd6dde700fb33d,1,SC,sao jose,watches_gifts,2018-05,2018-Q2,credit_card,118.0,22.54,140.54,18
+115faf732ae2a6adbc96dc35069621e5,1,SP,piracicaba,baby,2018-08,2018-Q3,debit_card,14.99,7.39,22.38,3
+1161944e39519870ff70405caa44acce,1,MG,bugre,air_conditioning,2017-02,2017-Q1,credit_card,187.9,21.4,209.3,21
+116665b63c365f63f79ab891a4a88cfd,1,PE,toritama,perfumery,2018-03,2018-Q1,credit_card,97.99,36.01,134.0,18
+116debdd5705aaa51630c3e292565d06,2,PA,belem,housewares,2017-08,2017-Q3,credit_card,24.99,18.89,43.88,12
+116debdd5705aaa51630c3e292565d06,1,PA,belem,housewares,2017-08,2017-Q3,credit_card,24.99,18.89,43.88,12
+11769750147cf0a49a396b01ca004300,1,CE,fortaleza,office_furniture,2017-02,2017-Q1,boleto,176.96,50.0,226.96,23
+117ce86d1ddbcdf65da3ff7fe763ed09,1,CE,barreira,computers_accessories,2017-06,2017-Q2,credit_card,123.89,18.12,142.01,6
+118045506e1c1dda060171af43fe11b4,3,BA,irece,furniture_decor,2018-03,2018-Q1,credit_card,45.0,27.08,72.08,34
+118045506e1c1dda060171af43fe11b4,4,BA,irece,furniture_decor,2018-03,2018-Q1,credit_card,45.0,27.08,72.08,34
+118045506e1c1dda060171af43fe11b4,5,BA,irece,furniture_decor,2018-03,2018-Q1,credit_card,45.0,27.08,72.08,34
+118045506e1c1dda060171af43fe11b4,2,BA,irece,furniture_decor,2018-03,2018-Q1,credit_card,45.0,27.08,72.08,34
+118045506e1c1dda060171af43fe11b4,1,BA,irece,furniture_decor,2018-03,2018-Q1,credit_card,45.0,27.08,72.08,34
+1181af08903c7e8cc1cd6cd5df586dd6,2,SP,sao paulo,sports_leisure,2018-06,2018-Q2,credit_card,159.9,19.48,179.38,2
+1181af08903c7e8cc1cd6cd5df586dd6,3,SP,sao paulo,sports_leisure,2018-06,2018-Q2,credit_card,104.7,9.74,114.44,2
+1181af08903c7e8cc1cd6cd5df586dd6,1,SP,sao paulo,sports_leisure,2018-06,2018-Q2,credit_card,159.9,19.48,179.38,2
+1181b3a643dfdf013bd399adcc3bed11,1,RJ,marica,housewares,2018-05,2018-Q2,boleto,189.0,27.4,216.4,19
+118490e73f5c7791e37c2f75d0338da5,1,RJ,rio de janeiro,cool_stuff,2018-03,2018-Q1,credit_card,299.99,9.12,309.11,3
+119060af27b04f5fae8b2b0e27eef7f9,1,RJ,marica,computers_accessories,2018-06,2018-Q2,credit_card,67.99,16.67,84.66,3
+1192d161975e75d0b5c3a018937df110,1,SC,otacilio costa,computers_accessories,2017-10,2017-Q4,boleto,159.9,15.87,175.77,20
+119d2d80c921d5b4806a1b19b4e8c531,1,PR,maringa,furniture_decor,2016-10,2016-Q4,credit_card,249.0,16.95,265.95,7
+119f1430154997cf2ea4e905667408d1,1,SC,florianopolis,furniture_living_room,2018-05,2018-Q2,credit_card,89.0,18.2,107.2,8
+11a6ea18f3646c6e6dcbadbd0207b35d,1,GO,jatai,auto,2017-01,2017-Q1,credit_card,117.3,18.0,135.3,11
+11a767668748212864dd19e283d26b1f,1,SP,borborema,cool_stuff,2018-01,2018-Q1,boleto,99.99,13.72,113.71,10
+11a79baec5be1310ebcd7c9f2d0ab7c1,1,SP,sao paulo,pet_shop,2018-05,2018-Q2,credit_card,205.0,9.79,214.79,3
+11aab800a7e398a77f8f1a28a74092ea,1,GO,formosa,agro_industry_and_commerce,2018-07,2018-Q3,boleto,384.9,20.79,405.69,20
+11afac295480894b1dcdf9cf95815731,1,RJ,mage,books_general_interest,2017-02,2017-Q1,credit_card,109.9,13.35,123.25,5
+11b1da117d12c1e9ebd9f86f6e5cb4ae,1,MG,bom despacho,toys,2017-11,2017-Q4,credit_card,49.99,16.79,66.78,6
+11b99e821d37f36ac4b10aff65eee3d6,1,SP,sao paulo,auto,2018-06,2018-Q2,credit_card,58.5,12.85,71.35,6
+11bfb5214a47c5a12e3dab8cac01c304,2,RJ,rio de janeiro,computers_accessories,2018-02,2018-Q1,debit_card,23.48,6.36,29.84,26
+11bfb5214a47c5a12e3dab8cac01c304,3,RJ,rio de janeiro,computers_accessories,2018-02,2018-Q1,debit_card,23.48,20.93,44.41,26
+11bfb5214a47c5a12e3dab8cac01c304,4,RJ,rio de janeiro,computers_accessories,2018-02,2018-Q1,debit_card,23.48,6.36,29.84,26
+11bfb5214a47c5a12e3dab8cac01c304,1,RJ,rio de janeiro,computers_accessories,2018-02,2018-Q1,debit_card,23.48,20.93,44.41,26
+11bfb5214a47c5a12e3dab8cac01c304,5,RJ,rio de janeiro,computers_accessories,2018-02,2018-Q1,debit_card,23.48,20.93,44.41,26
+11c8a3b7adc8c5c3f5ae4f0257c5e953,1,SP,sao paulo,baby,2017-10,2017-Q4,credit_card,43.99,9.34,53.33,3
+11d410c3e9ae90f2956cf43741d93347,1,MG,belo horizonte,baby,2018-01,2018-Q1,credit_card,59.99,17.67,77.66,6
+11d583b90a9032858521c21a83ae2128,1,CE,pires ferreira,telephony,2017-04,2017-Q2,credit_card,18.95,24.84,43.79,26
+11d6810af0b0d8982e3d67b4dae4374a,1,RJ,rio de janeiro,sports_leisure,2017-04,2017-Q2,credit_card,34.6,14.52,49.12,6
+11e51f7edf6a8325f56641580dc64547,1,PR,palotina,unknown,2017-06,2017-Q2,credit_card,343.0,19.65,362.65,7
+11ea58a620fd9de597a9f914ee52d9c9,1,PE,recife,computers_accessories,2018-06,2018-Q2,credit_card,77.0,23.04,100.04,9
+11ecb8ddc28c95c21a3ef305377a477c,1,RJ,rio de janeiro,furniture_decor,2018-04,2018-Q2,credit_card,149.0,23.62,172.62,19
+11edf2e8e2e689ab25e609f6a45b5b7a,1,MG,itajuba,bed_bath_table,2017-06,2017-Q2,credit_card,119.9,18.09,137.99,16
+11fb3a6f90bfba7e4b6717e62fe6cbc1,1,SP,jacarei,cool_stuff,2018-08,2018-Q3,credit_card,129.9,9.66,139.56,8
+1204cdb049baac2f6aad4233ce740cd8,1,SP,sao jose dos campos,housewares,2017-10,2017-Q4,credit_card,69.9,23.11,93.01,3
+12052ac6aa067434388199224c0f11bc,1,BA,uibai,auto,2018-07,2018-Q3,credit_card,89.99,27.58,117.57,9
+120b19c8ebbbe34df59e157f3dd1f0c9,1,MG,pouso alegre,sports_leisure,2018-08,2018-Q3,boleto,28.9,23.35,52.25,12
+121272279b30a29c68123cd40843a040,1,ES,vitoria,bed_bath_table,2018-08,2018-Q3,boleto,79.9,23.36,103.26,6
+1217de8bb29e23b3b4ca52c564fb143a,1,SP,guarulhos,garden_tools,2017-05,2017-Q2,credit_card,69.9,15.7,85.6,16
+122804b6e70597eca700595473d8297b,1,SP,santos,health_beauty,2017-07,2017-Q3,credit_card,54.9,15.13,70.03,9
+122a971a12f2ddab39ade1e58c08cbda,1,SP,itaquaquecetuba,furniture_decor,2018-05,2018-Q2,credit_card,149.96,19.13,169.09,19
+122c0857cda2681ca041cded5e95741a,3,SP,carapicuiba,furniture_decor,2017-06,2017-Q2,boleto,8.9,11.85,20.75,10
+122c0857cda2681ca041cded5e95741a,1,SP,carapicuiba,furniture_decor,2017-06,2017-Q2,boleto,8.9,11.85,20.75,10
+122c0857cda2681ca041cded5e95741a,5,SP,carapicuiba,furniture_decor,2017-06,2017-Q2,boleto,8.9,11.85,20.75,10
+122c0857cda2681ca041cded5e95741a,4,SP,carapicuiba,furniture_decor,2017-06,2017-Q2,boleto,8.9,11.85,20.75,10
+122c0857cda2681ca041cded5e95741a,2,SP,carapicuiba,furniture_decor,2017-06,2017-Q2,boleto,8.9,11.85,20.75,10
+122db42cf230e496258825c75d544c15,1,SP,sao paulo,health_beauty,2018-06,2018-Q2,credit_card,320.0,34.26,354.26,11
+1235febb7f139ccf94d83ff97ae8e889,1,RJ,rio de janeiro,watches_gifts,2018-05,2018-Q2,credit_card,115.0,0.0,115.0,12
+12404c66f4ea97b16664395ecbf61889,1,SP,francisco morato,garden_tools,2017-11,2017-Q4,credit_card,49.0,13.44,62.44,10
+12415173366718477ff1dfac106f018b,1,SP,sao paulo,bed_bath_table,2018-03,2018-Q1,credit_card,22.0,12.79,34.79,8
+1248580ae351357ac7a36fc314df5268,1,PE,jaboatao dos guararapes,construction_tools_construction,2018-07,2018-Q3,credit_card,319.99,24.52,344.51,7
+124e62fecaaf83248e7f9a84c441f7d4,1,RJ,teresopolis,small_appliances,2018-04,2018-Q2,boleto,32.0,18.23,50.23,30
+125e0c61fdbfc589f33683322310b7a9,2,RJ,rio de janeiro,cool_stuff,2018-03,2018-Q1,boleto,28.99,15.23,44.22,13
+125e0c61fdbfc589f33683322310b7a9,3,RJ,rio de janeiro,cool_stuff,2018-03,2018-Q1,boleto,28.99,15.23,44.22,13
+125e0c61fdbfc589f33683322310b7a9,1,RJ,rio de janeiro,cool_stuff,2018-03,2018-Q1,boleto,28.99,15.23,44.22,13
+125e0c61fdbfc589f33683322310b7a9,4,RJ,rio de janeiro,cool_stuff,2018-03,2018-Q1,boleto,28.99,15.23,44.22,13
+126e645df0c526ccbc4b5561c91feb56,1,SC,palmitos,computers_accessories,2017-08,2017-Q3,credit_card,149.0,15.79,164.79,6
+126f2d9c30f82426d0016b3a970c6fd1,1,SP,aruja,stationery,2018-05,2018-Q2,credit_card,140.9,14.11,155.01,5
+12734d5805fd317dc486f3630fd82bcb,1,RS,santa cruz do sul,toys,2017-06,2017-Q2,boleto,113.9,18.05,131.95,14
+127db093fee728a76262a027b66556aa,1,SP,campinas,office_furniture,2017-05,2017-Q2,credit_card,124.99,18.59,143.58,13
+12841a11f62453c88f68ee1f7cb45c47,1,SP,sao carlos,sports_leisure,2017-12,2017-Q4,credit_card,53.9,11.88,65.78,13
+1286029258c6e6c886f266c096f92db5,1,SP,sao jose dos campos,stationery,2018-04,2018-Q2,credit_card,7.9,8.29,16.19,2
+1286029258c6e6c886f266c096f92db5,2,SP,sao jose dos campos,stationery,2018-04,2018-Q2,credit_card,7.9,8.29,16.19,2
+128b0ea85d39d2b96310b64dd5c8f096,1,SP,sao caetano do sul,toys,2017-11,2017-Q4,credit_card,29.9,7.78,37.68,3
+1299a512fc464f808332d44a0e73f367,1,SP,guarulhos,office_furniture,2017-03,2017-Q1,credit_card,99.96,21.01,120.97,13
+12a1bc73d4736fdb9a60a8c58d9628b7,1,ES,cariacica,housewares,2017-08,2017-Q3,credit_card,169.9,20.68,190.58,21
+12a354dc524e4fbe8b97dc45cf53a504,1,SP,sao paulo,auto,2017-10,2017-Q4,credit_card,7.99,8.72,16.71,7
+12a545f53715575246beec2da90d6de4,1,ES,venda nova do imigrante,pet_shop,2017-12,2017-Q4,credit_card,56.0,15.14,71.14,19
+12ab31863d076fffc0578c5556082865,2,RS,ijui,furniture_decor,2018-01,2018-Q1,credit_card,175.8,18.48,194.28,10
+12ab31863d076fffc0578c5556082865,1,RS,ijui,furniture_decor,2018-01,2018-Q1,credit_card,175.8,18.48,194.28,10
+12b9b63b911cf0a24b137a184c48e4ee,1,PR,colombo,furniture_decor,2017-03,2017-Q1,credit_card,99.85,17.16,117.01,14
+12b9b63b911cf0a24b137a184c48e4ee,2,PR,colombo,furniture_decor,2017-03,2017-Q1,credit_card,139.9,22.88,162.78,14
+12bac66f44df6a103bb5b982c45f5617,1,SP,jaguariuna,books_general_interest,2018-05,2018-Q2,credit_card,8.9,7.87,16.77,5
+12bbc0dc31b5644e4cb803879306f081,1,SP,santa cruz do rio pardo,stationery,2018-06,2018-Q2,boleto,23.9,12.79,36.69,11
+12c086e6bfc59c3a3ec7e77d5d1a6b17,1,SP,sao paulo,home_construction,2018-05,2018-Q2,credit_card,34.9,7.87,42.77,4
+12c4109395e2d739b7b358d3968c0e29,1,SP,sao vicente,telephony,2018-05,2018-Q2,credit_card,13.77,7.39,21.16,7
+12d833b5570676e6df1febcd8fe007b6,1,RJ,niteroi,housewares,2018-05,2018-Q2,credit_card,379.9,154.56,534.46,7
+12d8f84b2205c7654fdf6768718d243d,1,PR,curitiba,computers_accessories,2018-06,2018-Q2,credit_card,60.9,13.77,74.67,12
+12dd6fe47b1a7c9e5742662223880dcc,1,RN,carnaubais,health_beauty,2018-01,2018-Q1,credit_card,284.0,39.54,323.54,14
+12e336061c0f1f6d33710d969ba62bec,1,SP,campinas,perfumery,2018-01,2018-Q1,credit_card,39.9,15.79,55.69,32
+12e4a8a3ce5999f5d237b1e27b06c60c,2,PR,foz do iguacu,computers_accessories,2018-08,2018-Q3,credit_card,169.9,19.29,189.19,15
+12e4a8a3ce5999f5d237b1e27b06c60c,1,PR,foz do iguacu,computers_accessories,2018-08,2018-Q3,credit_card,169.9,19.29,189.19,15
+12ed975e5a3e3025ddfa0eb174f739e2,1,SP,taboao da serra,construction_tools_construction,2018-04,2018-Q2,credit_card,19.99,7.39,27.38,2
+12ef95248b875f8d5b8816bd3f281cd1,1,SP,ribeirao preto,baby,2018-06,2018-Q2,credit_card,189.9,19.63,209.53,9
+1300da43ff811b40b28c5c7b8128bf40,1,DF,brasilia,bed_bath_table,2018-03,2018-Q1,credit_card,39.0,19.32,58.32,10
+13022256b6b5b8535e57b1877c0812ee,1,SP,sao paulo,furniture_decor,2017-12,2017-Q4,credit_card,34.99,24.66,59.65,9
+130661e5b5e7e4e1948747351cbf14a7,1,SP,sao paulo,electronics,2018-03,2018-Q1,credit_card,23.7,8.29,31.99,4
+1310586c8caa5a7d84ef95db79b1e054,1,RJ,niteroi,bed_bath_table,2017-03,2017-Q1,boleto,163.99,22.62,186.61,11
+131bcb82ecd96d251fa7eb8bb1f1baca,1,RJ,rio de janeiro,health_beauty,2017-09,2017-Q3,credit_card,358.99,16.26,375.25,23
+1323c3d7f54506c2aeab7f1ce9668caa,1,SP,ibitinga,stationery,2018-03,2018-Q1,boleto,7.9,12.79,20.69,6
+132ca56f1aac17fe178eacedb5a81e6e,1,SC,guabiruba,auto,2018-03,2018-Q1,boleto,69.99,15.24,85.23,25
+13367e74393271c3cc6d4e43540ef547,1,SP,ubatuba,housewares,2017-12,2017-Q4,credit_card,36.75,12.69,49.44,4
+1339b6c9436a2ac70c404ab3b35deac7,1,SP,sao paulo,air_conditioning,2018-08,2018-Q3,credit_card,189.9,21.97,211.87,6
+13416403fd4f1a64aebdecd3f21c4764,1,SP,avare,health_beauty,2018-04,2018-Q2,credit_card,149.0,13.48,162.48,7
+134dd47f025f4b13cd82ce9e771800bb,1,RS,anta gorda,furniture_decor,2017-03,2017-Q1,credit_card,109.9,23.13,133.03,11
+13506ea47f50a6c01fa3dce68138ee1f,1,AL,maceio,garden_tools,2017-08,2017-Q3,credit_card,59.9,37.97,97.87,18
+1354de899c7420bbaa9d9484c79c862c,1,RJ,macae,computers_accessories,2018-01,2018-Q1,credit_card,179.99,40.59,220.58,48
+13571ddc96bacd5acda85d1a87625bf7,1,PR,nova londrina,sports_leisure,2018-04,2018-Q2,boleto,25.0,19.32,44.32,11
+13580847458b662c5919901d5d9eae94,1,MG,uberlandia,sports_leisure,2018-01,2018-Q1,credit_card,148.9,23.91,172.81,15
+13664715b6167dfab3eba4d88b3d2c32,1,SP,sao paulo,auto,2017-12,2017-Q4,credit_card,114.38,15.55,129.93,7
+136e42854980018398bfe35a8eecf470,1,RJ,rio de janeiro,perfumery,2017-09,2017-Q3,credit_card,163.99,18.72,182.71,12
+1370fae9b19ee5e01a2d609eb18b7c8a,1,BA,serra do ramalho,auto,2017-11,2017-Q4,credit_card,117.3,28.2,145.5,21
+1375e960b8d45028154f93a737eee0b3,1,PR,curitiba,health_beauty,2018-02,2018-Q1,boleto,61.8,16.68,78.48,7
+1377241a1bc26c8414cbcdd017870afb,1,SP,barretos,cool_stuff,2017-11,2017-Q4,credit_card,166.99,16.8,183.79,11
+1378f9601350615613cc8832d6789c5d,1,RS,santa rosa,toys,2017-09,2017-Q3,credit_card,106.9,18.0,124.9,12
+13834646826ae873256bfc9e6d22a019,1,GO,goiania,computers_accessories,2018-03,2018-Q1,credit_card,105.0,16.7,121.7,7
+138849fd84dff2fb4ca70a0a34c4aa1c,1,SP,carapicuiba,construction_tools_construction,2018-02,2018-Q1,boleto,39.47,13.37,52.84,13
+138db286991b7cc18370680e5f5154da,1,PE,recife,fashion_bags_accessories,2017-09,2017-Q3,credit_card,30.0,25.63,55.63,13
+138db286991b7cc18370680e5f5154da,2,PE,recife,fashion_bags_accessories,2017-09,2017-Q3,credit_card,39.99,25.63,65.62,13
+138f041df3644d9ad82f50c67b7bb304,1,PR,dois vizinhos,auto,2018-07,2018-Q3,credit_card,116.36,18.92,135.28,10
+13917780488fcc5fa2f9fa3c45549c80,1,SP,poa,health_beauty,2018-08,2018-Q3,credit_card,33.99,11.26,45.25,7
+1397417a57ad1bbfe8d639df8cdee908,1,RJ,rio de janeiro,furniture_decor,2018-07,2018-Q3,credit_card,17.75,35.09,52.84,7
+1397417a57ad1bbfe8d639df8cdee908,2,RJ,rio de janeiro,watches_gifts,2018-07,2018-Q3,credit_card,119.0,2.11,121.11,7
+139be8870b91e71fd70bb366305c8cde,1,SP,itapolis,pet_shop,2017-05,2017-Q2,credit_card,120.0,13.18,133.18,9
+13a6b84d8ffc29e4607ddcb4170cd8a4,1,SP,lins,baby,2017-11,2017-Q4,credit_card,159.9,27.44,187.34,35
+13a945cf4dff971e45059d790da4daf4,1,RJ,niteroi,construction_tools_construction,2018-02,2018-Q1,credit_card,94.0,17.1,111.1,33
+13ab17b37091a5b804cd161a52292c05,1,SP,sao paulo,electronics,2018-01,2018-Q1,credit_card,11.55,7.78,19.33,6
+13b405c01103fcb4ab199d6a8f7825ef,1,SP,sao bernardo do campo,unknown,2018-01,2018-Q1,credit_card,150.0,8.3,158.3,17
+13b825fdc28948500cfc7a03eb975fbc,1,SP,boa esperanca do sul,auto,2018-02,2018-Q1,credit_card,31.0,11.85,42.85,8
+13ba09b4ffd7128425cc35a9c382245f,1,MG,joao monlevade,housewares,2017-05,2017-Q2,credit_card,169.99,27.73,197.72,11
+13bc7bea9d1bce4d95bb4917ed0f94ce,1,SP,campinas,fashion_bags_accessories,2017-12,2017-Q4,debit_card,27.3,8.27,35.57,17
+13bd28c9fb3f72368af23530f1231cb2,1,SP,sao paulo,furniture_decor,2018-06,2018-Q2,credit_card,75.9,15.6,91.5,8
+13bd28c9fb3f72368af23530f1231cb2,2,SP,sao paulo,furniture_decor,2018-06,2018-Q2,credit_card,75.9,15.6,91.5,8
+13c352b184f81a5ef34fe2d204c2a968,1,RJ,rio de janeiro,toys,2018-06,2018-Q2,credit_card,34.99,15.35,50.34,13
+13c43b9af95067fe5366ed2f57afcf77,1,DF,brasilia,toys,2018-02,2018-Q1,credit_card,49.99,15.11,65.1,11
+13c63bb3df78e4c49ffe2d2c3afcc654,1,SP,mogi das cruzes,sports_leisure,2017-08,2017-Q3,boleto,69.49,9.27,78.76,4
+13cef9e0a4505f2d911e9c4465b5eb22,1,SP,presidente epitacio,telephony,2018-08,2018-Q3,boleto,34.99,12.91,47.9,7
+13cf8836b6a3654748e09e70c6ab4f4d,1,MG,ituiutaba,watches_gifts,2018-02,2018-Q1,credit_card,78.0,15.3,93.3,14
+13d38ae5c379157b139b2bef4a906c7a,1,SP,sao paulo,bed_bath_table,2018-05,2018-Q2,boleto,94.9,26.74,121.64,12
+13d5066bb747cafa23f1bb6d1838eee4,1,SP,itapolis,toys,2018-03,2018-Q1,voucher,79.9,13.0,92.9,18
+13d840efe9026dc20ab05e59663dff7f,1,SP,birigui,fashion_bags_accessories,2017-11,2017-Q4,credit_card,49.0,11.85,60.85,20
+13dc168f94bccaa04fa06a6ba89e212c,1,RS,porto alegre,furniture_decor,2018-05,2018-Q2,boleto,118.0,18.41,136.41,20
+13e182176ed27f0b257e846501ee38ca,1,MG,machado,perfumery,2017-11,2017-Q4,boleto,143.0,38.55,181.55,16
+13e6d8c97847f1b195474fab7dd73bde,1,SP,marilia,housewares,2018-05,2018-Q2,credit_card,100.0,34.79,134.79,16
+13f33384dcc1bd99cabcc96a491fe5e3,1,RJ,rio de janeiro,toys,2018-03,2018-Q1,credit_card,89.9,26.71,116.61,7
+13f4bad08354705fbeb23f41f08c31c4,1,RS,sao leopoldo,health_beauty,2017-09,2017-Q3,credit_card,364.99,18.8,383.79,11
+13f71b34070e465311be5e70a4b726ca,1,SP,guarulhos,stationery,2018-06,2018-Q2,boleto,8.7,7.39,16.09,5
+14129c568e62c007ad8d334de62aca31,1,DF,brasilia,auto,2017-11,2017-Q4,boleto,114.0,38.35,152.35,8
+14142e4c26cd190475c63c3dc773bf6c,1,MG,itajuba,auto,2018-02,2018-Q1,voucher,99.0,13.03,112.03,14
+141ca33a492a1e577828c4986e4775b2,1,MG,bicas,perfumery,2017-09,2017-Q3,credit_card,56.99,15.15,72.14,9
+141ca33a492a1e577828c4986e4775b2,2,MG,bicas,perfumery,2017-09,2017-Q3,credit_card,56.99,15.15,72.14,9
+141dd52930458fa0f2a97285d13639e6,1,RJ,rio de janeiro,cool_stuff,2017-08,2017-Q3,boleto,76.98,13.37,90.35,7
+141dd52930458fa0f2a97285d13639e6,2,RJ,rio de janeiro,cool_stuff,2017-08,2017-Q3,boleto,76.98,13.37,90.35,7
+141f547cc0f5d65f5eb35f3bcc632818,1,SP,santo andre,health_beauty,2018-08,2018-Q3,boleto,32.0,7.48,39.48,6
+1429ead4eddb0eb9b28d692f0fbb7692,1,MG,belo horizonte,cool_stuff,2018-04,2018-Q2,credit_card,315.0,24.79,339.79,11
+14443bc93c37173e661ffab44978e546,1,SP,jaguariuna,housewares,2018-03,2018-Q1,boleto,179.0,19.94,198.94,15
+1451f4e1d7e9367d2fe5173de35b9656,1,RJ,volta redonda,consoles_games,2017-04,2017-Q2,credit_card,689.89,21.67,711.56,23
+1461dd5a43608d03158f13131d6fa3a8,1,PR,londrina,home_construction,2018-01,2018-Q1,credit_card,78.0,15.3,93.3,14
+14653f2c907e27b1222157246d382c28,1,SP,laranjal paulista,health_beauty,2017-09,2017-Q3,boleto,33.49,11.85,45.34,8
+14666138d6ac727f90a5f2775b282d07,1,BA,salvador,audio,2018-08,2018-Q3,credit_card,129.0,22.83,151.83,11
+14699aa32ce85735f3b0ce2ffe417d17,1,SP,sao paulo,watches_gifts,2018-01,2018-Q1,boleto,55.0,7.78,62.78,11
+146bc27ff71043a6ace37bd4dec7b754,1,SP,sao paulo,toys,2017-08,2017-Q3,credit_card,54.9,12.72,67.62,5
+146f83fbe74a8608adecd4b19c1597fb,2,SP,santa barbara d'oeste,health_beauty,2018-03,2018-Q1,boleto,47.65,7.39,55.04,6
+146f83fbe74a8608adecd4b19c1597fb,1,SP,santa barbara d'oeste,health_beauty,2018-03,2018-Q1,boleto,47.65,7.39,55.04,6
+1473b56d2b79b9044a78f3aa69469a69,1,MG,formiga,toys,2017-11,2017-Q4,credit_card,99.9,12.83,112.73,6
+14763e794086449f6d5cb89097b2afd3,1,BA,salvador,baby,2017-08,2017-Q3,credit_card,149.9,16.49,166.39,14
+147858a6d815c446dfb3d11e20019757,1,DF,brasilia,watches_gifts,2018-05,2018-Q2,credit_card,99.0,15.57,114.57,4
+14819d9c6768f38817898f5c7ad3a8c1,1,RS,porto alegre,computers_accessories,2017-11,2017-Q4,boleto,19.9,16.11,36.01,13
+14819d9c6768f38817898f5c7ad3a8c1,2,RS,porto alegre,computers_accessories,2017-11,2017-Q4,boleto,19.9,16.11,36.01,13
+14849d6088ff7e250be24f360af91c07,1,SP,itapetininga,health_beauty,2018-08,2018-Q3,credit_card,19.0,17.26,36.26,8
+14896b78d03e4c9b80d6b32f73b2fb0d,1,MG,aguas formosas,health_beauty,2018-08,2018-Q3,boleto,98.0,15.76,113.76,6
+148b8fe4a8be036e41ab3bfe75e5a592,1,SC,blumenau,bed_bath_table,2018-02,2018-Q1,boleto,138.0,15.47,153.47,7
+14986dd5b5dc6b4203bda6666311e4d0,1,RJ,macae,health_beauty,2018-08,2018-Q3,credit_card,155.0,14.3,169.3,3
+149bca3daf097d7695389efb9b491653,1,SP,sao paulo,health_beauty,2018-08,2018-Q3,voucher,55.0,11.41,66.41,10
+14a206c35ee9f241453e58a9b26bdc76,1,SP,sao paulo,auto,2018-03,2018-Q1,credit_card,179.49,9.02,188.51,6
+14a51ed90079fbc00365d6848d837ff3,1,RJ,rio de janeiro,bed_bath_table,2018-05,2018-Q2,boleto,139.9,27.06,166.96,22
+14a660c68eba46744faaf9b97ee7bfbc,1,SC,arvoredo,fashion_bags_accessories,2017-11,2017-Q4,boleto,34.3,15.1,49.4,25
+14a92ecd0503cd0c9f6cfb0aea76dfa7,1,SP,sao paulo,health_beauty,2017-06,2017-Q2,credit_card,19.99,7.78,27.77,5
+14bdad39d75d79fe79a30ed0cefa2794,1,MG,visconde do rio branco,musical_instruments,2017-11,2017-Q4,boleto,79.9,17.81,97.71,12
+14c7b3e2e0b5fd7ca0c342658c37347b,1,MG,itabira,housewares,2018-02,2018-Q1,credit_card,52.11,15.11,67.22,7
+14c83cf4b7ec24cf5e5adc2b8917eeb7,1,PA,castanhal,housewares,2018-06,2018-Q2,credit_card,79.9,42.84,122.74,12
+14c9f30dcfd7bff68d5663ce8626cc19,1,AP,santana,health_beauty,2017-07,2017-Q3,credit_card,259.9,32.49,292.39,17
+14d35062b86c2e1f69376af68e9e2a1e,1,MS,campo grande,bed_bath_table,2017-12,2017-Q4,boleto,89.9,17.88,107.78,22
+14dca2543b44a6699edcca2bd49b261a,1,PR,maringa,watches_gifts,2018-07,2018-Q3,credit_card,178.99,19.35,198.34,10
+14de412ae0efc05d642771ab3bff5da6,1,SP,sao paulo,bed_bath_table,2018-04,2018-Q2,credit_card,155.99,17.91,173.9,2
+14ed10674adcf55aeb8ff2f20c66006e,1,SE,propria,industry_commerce_and_business,2018-03,2018-Q1,credit_card,138.0,70.96,208.96,9
+14ed86978b67164350d3dbe3d4f13ec3,1,SP,sao paulo,computers_accessories,2017-08,2017-Q3,boleto,49.95,8.27,58.22,4
+14f31f8bfd37cf6b1fa6a4aa6e94e930,2,SP,sao paulo,furniture_decor,2018-02,2018-Q1,credit_card,69.9,13.08,82.98,6
+14f31f8bfd37cf6b1fa6a4aa6e94e930,1,SP,sao paulo,furniture_decor,2018-02,2018-Q1,credit_card,69.9,13.08,82.98,6
+15006f85b1559aaab8fc9798055d0e94,1,SP,sao bernardo do campo,bed_bath_table,2017-10,2017-Q4,credit_card,56.99,12.74,69.73,4
+15044169648e6a6e9b1ffe21405b6391,2,RJ,rio de janeiro,office_furniture,2017-11,2017-Q4,boleto,149.94,36.71,186.65,29
+15044169648e6a6e9b1ffe21405b6391,1,RJ,rio de janeiro,office_furniture,2017-11,2017-Q4,boleto,149.94,36.71,186.65,29
+150d57489c190648d7496031f9d449d3,1,RJ,niteroi,computers_accessories,2017-08,2017-Q3,credit_card,69.0,14.23,83.23,5
+150f2572fbbbe11b5b9532523f76b0c5,1,SE,tobias barreto,telephony,2018-07,2018-Q3,credit_card,170.0,20.38,190.38,15
+150f52d53dc64bc95bac1d22d50fdcb5,1,SP,cerquilho,books_technical,2018-05,2018-Q2,credit_card,57.89,10.29,68.18,17
+151dd2f1d99d17f6c210997e09d67506,1,SP,sao paulo,food_drink,2018-02,2018-Q1,credit_card,40.8,15.11,55.91,15
+15208e51dd3f6ccdf33a94148faea052,1,SP,sao paulo,bed_bath_table,2017-12,2017-Q4,credit_card,54.9,12.23,67.13,6
+15209a5ea170d24d393e34f8bd52dbaf,1,SP,sao paulo,construction_tools_safety,2018-06,2018-Q2,voucher,99.0,8.46,107.46,7
+1521c6bb7b1028154c8c67cf80fa809f,1,DF,brasilia,unknown,2017-04,2017-Q2,credit_card,29.0,16.05,45.05,16
+152b2e1ff936a6b9f522132cf806f2e2,1,MG,araguari,fashion_bags_accessories,2018-03,2018-Q1,credit_card,369.0,24.29,393.29,9
+152d0ef67ad3c06d9bafca4dc8ab8f80,1,RJ,rio de janeiro,garden_tools,2018-05,2018-Q2,credit_card,110.0,47.67,157.67,14
+1536920a9b41c8aa4e1dd7b59edf7847,2,DF,brasilia,bed_bath_table,2017-02,2017-Q1,boleto,26.0,16.05,42.05,19
+1536920a9b41c8aa4e1dd7b59edf7847,1,DF,brasilia,bed_bath_table,2017-02,2017-Q1,boleto,26.0,16.05,42.05,19
+1537883594710d72e0f3e96f796fcd27,1,DF,brasilia,fashion_bags_accessories,2018-01,2018-Q1,credit_card,20.3,15.1,35.4,17
+15389fc860a5a2db39fd86b758b8e9ba,1,RS,santa cruz do sul,auto,2018-07,2018-Q3,credit_card,24.8,18.27,43.07,7
+153a0c506e50c26d2279e2ba4187f892,2,SP,pitangueiras,computers_accessories,2018-01,2018-Q1,credit_card,39.0,21.54,60.54,4
+153a0c506e50c26d2279e2ba4187f892,1,SP,pitangueiras,watches_gifts,2018-01,2018-Q1,credit_card,48.0,2.15,50.15,4
+153a3985482d189af613f19120de205f,1,MG,oliveira,pet_shop,2018-08,2018-Q3,credit_card,69.9,14.79,84.69,5
+153b80864a22f0638fef4339488a2cf3,2,PR,siqueira campos,computers_accessories,2017-11,2017-Q4,credit_card,189.0,21.68,210.68,13
+153b80864a22f0638fef4339488a2cf3,1,PR,siqueira campos,computers_accessories,2017-11,2017-Q4,credit_card,189.0,21.68,210.68,13
+153c105b5a1425ffa8a444fdc98f1436,1,MG,belo horizonte,perfumery,2018-01,2018-Q1,credit_card,276.0,18.37,294.37,10
+154029fef0e3e2f72ef09775cc9d1af1,1,RJ,rio de janeiro,fashion_bags_accessories,2018-05,2018-Q2,credit_card,49.0,15.23,64.23,16
+1544c3a5e5f00c3c65b8a7d5b83d7b04,1,SP,praia grande,auto,2017-11,2017-Q4,credit_card,70.0,23.36,93.36,8
+1551a397c99806c946fb1b1e7c729d8d,1,SC,itajai,housewares,2018-07,2018-Q3,credit_card,159.49,19.35,178.84,4
+156168da8a5dcb5224afcebe8b0a9c88,1,SP,sao paulo,consoles_games,2017-12,2017-Q4,credit_card,49.9,7.78,57.68,3
+15623f35d6d5eaa2fcd185a613927e86,1,MT,cuiaba,industry_commerce_and_business,2018-04,2018-Q2,boleto,104.0,27.8,131.8,22
+1565f22aa9452ff278638e87cc895678,1,SP,sao bernardo do campo,perfumery,2018-05,2018-Q2,boleto,15.5,12.79,28.29,6
+15666ae129eff99b7d7405a5023b0d3a,2,MG,barbacena,bed_bath_table,2018-08,2018-Q3,boleto,55.0,23.19,78.19,10
+15666ae129eff99b7d7405a5023b0d3a,1,MG,barbacena,bed_bath_table,2018-08,2018-Q3,boleto,55.0,23.19,78.19,10
+156d8a00b4b8bb9ef74ca1e450035eb8,1,SP,maua,health_beauty,2017-12,2017-Q4,credit_card,67.0,11.73,78.73,6
+1573c1514d9e6b02151d3f7a1e9b0b20,1,SP,mogi das cruzes,bed_bath_table,2018-02,2018-Q1,debit_card,74.0,13.08,87.08,6
+1573c1514d9e6b02151d3f7a1e9b0b20,2,SP,mogi das cruzes,bed_bath_table,2018-02,2018-Q1,debit_card,74.0,13.08,87.08,6
+157527bd197cc424626aa0f831302229,1,RS,porto alegre,watches_gifts,2018-05,2018-Q2,credit_card,145.0,18.89,163.89,21
+1577a74e526c643276397c8e3069b37a,1,RJ,resende,fashion_bags_accessories,2018-08,2018-Q3,credit_card,30.0,18.31,48.31,8
+157d64d36f001ed71b81dc87e46a0809,1,RJ,rio de janeiro,cool_stuff,2017-08,2017-Q3,credit_card,39.9,7.94,47.84,11
+15812af232ebe0d344d123c18fde51eb,1,MG,betim,telephony,2017-02,2017-Q1,boleto,12.97,14.52,27.49,12
+15835fb051f32800c847b351f2a31f9b,1,RJ,rio de janeiro,furniture_decor,2017-02,2017-Q1,credit_card,69.9,16.74,86.64,8
+158a3c94f1c31ab6a1e4b818c150ef70,1,SP,diadema,housewares,2018-01,2018-Q1,credit_card,49.9,9.27,59.17,3
+159da9914b51de617fe80162939965c5,1,SP,franca,auto,2018-07,2018-Q3,debit_card,27.9,12.86,40.76,9
+15a1cd1da2bcaccc711512ecb5701c5d,1,SP,sao paulo,unknown,2018-03,2018-Q1,boleto,25.84,18.77,44.61,13
+15a1cd1da2bcaccc711512ecb5701c5d,2,SP,sao paulo,housewares,2018-03,2018-Q1,boleto,17.8,18.77,36.57,13
+15b491e3b8cc65b5a45e2b1bebd89042,1,SP,sao paulo,sports_leisure,2018-07,2018-Q3,boleto,23.99,7.43,31.42,8
+15b556128c60e476389b2957ed666cbe,1,GO,goiania,housewares,2018-06,2018-Q2,credit_card,29.9,19.4,49.3,12
+15bbb8e1670937e6b9bdf611948c3bf9,1,SP,sao paulo,computers_accessories,2018-04,2018-Q2,credit_card,135.0,14.72,149.72,11
+15c371c7aa7f65f363f03818e30090ad,1,RS,porto alegre,cool_stuff,2017-11,2017-Q4,credit_card,259.6,21.31,280.91,34
+15c678abbfb30046bbc527e08721f88a,1,MG,uberaba,toys,2017-04,2017-Q2,credit_card,479.99,64.0,543.99,9
+15c8bb2579fbbb27773fefddd07e4111,3,MT,sinop,furniture_decor,2017-09,2017-Q3,credit_card,38.4,17.92,56.32,16
+15c8bb2579fbbb27773fefddd07e4111,1,MT,sinop,furniture_decor,2017-09,2017-Q3,credit_card,38.4,17.92,56.32,16
+15c8bb2579fbbb27773fefddd07e4111,2,MT,sinop,furniture_decor,2017-09,2017-Q3,credit_card,38.4,17.92,56.32,16
+15c8f741c0b7deafafea8af0f7bb6852,1,SP,avare,furniture_decor,2018-04,2018-Q2,credit_card,250.0,37.77,287.77,7
+15d086bbbae9b9e4b50c916c919479ed,1,SP,capivari,stationery,2018-07,2018-Q3,boleto,49.99,23.5,73.49,13
+15d395f46b73fbfdda22882b62ba4a4c,1,SP,sao paulo,health_beauty,2018-05,2018-Q2,boleto,55.0,11.15,66.15,7
+15e85e81d299aec57b1bbdba38422dff,1,SP,sao paulo,cool_stuff,2017-08,2017-Q3,credit_card,139.9,9.79,149.69,1
+15ef84e2fdba1fb2783ed97832b66820,1,SP,sao paulo,consoles_games,2017-04,2017-Q2,credit_card,32.29,8.72,41.01,5
+15ef84e2fdba1fb2783ed97832b66820,2,SP,sao paulo,consoles_games,2017-04,2017-Q2,credit_card,32.29,8.72,41.01,5
+15f87e8764a5e47beae5ebd7eb815397,1,SP,sao paulo,toys,2018-02,2018-Q1,boleto,49.9,7.78,57.68,5
+15faad2f4dd5cdf1bceb9b8fac8f137a,1,RJ,itaocara,watches_gifts,2018-05,2018-Q2,credit_card,183.0,19.16,202.16,23
+15fb8208682172544e82b96aeb5229fa,1,SP,sao paulo,furniture_decor,2018-03,2018-Q1,credit_card,69.9,12.43,82.33,6
+15fc22aad8d1b227891ce61eff4128cd,1,RJ,rio de janeiro,furniture_decor,2017-08,2017-Q3,credit_card,160.0,14.87,174.87,15
+1600bd49133bb733879bc4e6457945e4,1,SP,sao paulo,perfumery,2018-06,2018-Q2,credit_card,32.9,8.47,41.37,2
+160359b793fcaa5f17e5a5f20c491a75,1,PR,colombo,sports_leisure,2018-02,2018-Q1,boleto,89.0,15.37,104.37,25
+160eaa51781cedcf20a9a20bc9138a8d,1,ES,guarapari,health_beauty,2018-03,2018-Q1,credit_card,284.0,24.57,308.57,4
+161a55eab21951950a31e5106a7026f4,1,RJ,rio de janeiro,furniture_decor,2018-03,2018-Q1,boleto,35.0,15.18,50.18,9
+161a55eab21951950a31e5106a7026f4,2,RJ,rio de janeiro,furniture_decor,2018-03,2018-Q1,boleto,35.0,15.18,50.18,9
+161a705881b7953621b8fac63051ee95,1,SP,dracena,watches_gifts,2017-09,2017-Q3,boleto,49.0,11.85,60.85,7
+161bd443fa0e2430261331e72cd6e166,1,SP,sao paulo,furniture_decor,2018-03,2018-Q1,credit_card,34.99,8.64,43.63,4
+161dba2d39ca4ba1fd1a5f8024de7da4,1,SP,santo andre,bed_bath_table,2017-04,2017-Q2,credit_card,89.9,18.91,108.81,11
+161dded9453a3c4d5b6fd484128249a3,1,AC,rio branco,sports_leisure,2018-07,2018-Q3,credit_card,173.67,39.66,213.33,14
+161e8319860a634de1d366b52f246f8e,1,SP,sao paulo,perfumery,2018-06,2018-Q2,voucher,70.9,17.43,88.33,8
+162475e808583e34c8306484480badb8,1,MG,paraisopolis,auto,2018-05,2018-Q2,credit_card,569.0,103.37,672.37,12
+16292a9c0445a1d618c28b154f1a6fbe,1,PE,recife,construction_tools_construction,2018-05,2018-Q2,credit_card,109.99,27.32,137.31,22
+162dfc51ca1b437a56f199501bc7fbda,1,SP,sao paulo,garden_tools,2018-04,2018-Q2,boleto,53.9,13.46,67.36,20
+16335761ea48f493e1fb30770e982a36,1,MG,contagem,computers_accessories,2018-04,2018-Q2,credit_card,62.0,15.31,77.31,14
+1634d04100d187e0f985f2eb2909cba1,1,RJ,rio de janeiro,health_beauty,2017-11,2017-Q4,credit_card,89.99,15.39,105.38,10
+1636b85eb28fe7afdeedc55ec96536cd,1,RJ,resende,furniture_decor,2018-07,2018-Q3,boleto,96.0,26.97,122.97,8
+163cbb0efa54de4c35c11766fedead72,1,RJ,rio de janeiro,auto,2017-11,2017-Q4,boleto,27.99,14.1,42.09,11
+164edfe5bd700da6195bc453f107dc17,1,SP,sao caetano do sul,auto,2018-03,2018-Q1,credit_card,179.49,9.02,188.51,5
+164f22d152f646ca5ebb5a2049e3adfd,1,MG,arceburgo,toys,2017-08,2017-Q3,credit_card,135.0,18.2,153.2,11
+164f9ed9263550111efa1a5518d97dfb,1,SP,sao paulo,watches_gifts,2017-08,2017-Q3,credit_card,69.0,7.78,76.78,2
+164f9ed9263550111efa1a5518d97dfb,2,SP,sao paulo,watches_gifts,2017-08,2017-Q3,credit_card,39.0,7.78,46.78,2
+1651e8159581ae560e31bcd322831f89,1,SP,sao caetano do sul,telephony,2017-05,2017-Q2,credit_card,49.0,9.27,58.27,12
+1655b4671d5cb121e9e7d9fff9a44084,1,GO,goiania,watches_gifts,2017-12,2017-Q4,boleto,149.0,15.79,164.79,15
+16587ab039631e704fecc41c056967a5,1,SP,santo andre,health_beauty,2018-03,2018-Q1,voucher,315.99,14.65,330.64,16
+166ff8289e3c5748d7aab1c820f43731,1,MA,sao luis,health_beauty,2018-08,2018-Q3,boleto,83.88,23.31,107.19,16
+1679d1eb7779b27771375628ff2f95f7,1,SP,diadema,telephony,2017-11,2017-Q4,credit_card,24.99,7.78,32.77,6
+167f04d11667c6073896de381fe051f5,1,SP,campos do jordao,bed_bath_table,2018-06,2018-Q2,credit_card,129.0,18.78,147.78,12
+16816559da5727e021514080413bf96d,1,SC,joinville,health_beauty,2018-03,2018-Q1,credit_card,59.99,23.0,82.99,24
+16859c16cad5082b592ab0ecc7234a71,1,RJ,rio de janeiro,housewares,2017-03,2017-Q1,credit_card,34.9,14.52,49.42,4
+168bda17add369de7d250129f41c6fb2,1,SP,bertioga,furniture_decor,2018-02,2018-Q1,credit_card,99.9,38.54,138.44,12
+168bda17add369de7d250129f41c6fb2,2,SP,bertioga,furniture_decor,2018-02,2018-Q1,credit_card,99.9,38.54,138.44,12
+168bda17add369de7d250129f41c6fb2,3,SP,bertioga,furniture_decor,2018-02,2018-Q1,credit_card,99.9,38.54,138.44,12
+16988d29fc53e813b156b33c0eb39b1d,1,SP,sao paulo,perfumery,2018-08,2018-Q3,credit_card,15.5,7.39,22.89,5
+169dbd59d432dd792647dc89ba948d40,1,RJ,rio de janeiro,toys,2018-03,2018-Q1,credit_card,89.9,20.36,110.26,31
+169f444739d294d19e4103e460d963d4,2,BA,senhor do bonfim,watches_gifts,2018-01,2018-Q1,credit_card,29.0,16.79,45.79,9
+169f444739d294d19e4103e460d963d4,1,BA,senhor do bonfim,watches_gifts,2018-01,2018-Q1,credit_card,29.0,16.79,45.79,9
+16a7204d840d81ed38a60b9539607280,1,BA,salvador,furniture_decor,2018-02,2018-Q1,credit_card,229.0,53.98,282.98,43
+16b2fea16c665281ed07933ee9b9f095,1,BA,salvador,bed_bath_table,2018-05,2018-Q2,voucher,69.0,22.19,91.19,10
+16c52c86f53dc9687fa8523fb92b7121,1,SP,guarulhos,kitchen_dining_laundry_garden_furniture,2018-08,2018-Q3,boleto,56.9,11.42,68.32,2
+16c8f9fcd71cc027920cc259a7b1b604,1,SP,sao paulo,telephony,2017-10,2017-Q4,credit_card,49.99,11.85,61.84,7
+16c94c833d565079bc2b35b78a99b3e7,1,MG,itabira,computers_accessories,2017-03,2017-Q1,credit_card,149.99,16.75,166.74,14
+16c9ef138b75b95f8fd7969d2a2900ca,1,SP,sao paulo,bed_bath_table,2017-09,2017-Q3,boleto,95.03,13.69,108.72,13
+16cc0fe71527d13426bdbe29205b2053,1,SP,sao paulo,air_conditioning,2017-08,2017-Q3,credit_card,89.0,12.12,101.12,3
+16de740155e4e909578bd90826a632c1,1,SP,aracatuba,sports_leisure,2018-08,2018-Q3,credit_card,100.49,14.28,114.77,5
+16e233a1bc2e990959d5d28a9f4dab53,1,MT,jauru,housewares,2018-04,2018-Q2,credit_card,54.9,27.11,82.01,15
+16e59b28d489ea6bc1f2f9a7057740d4,1,PR,perola independente,sports_leisure,2018-06,2018-Q2,boleto,84.9,19.56,104.46,24
+16e6906345975bd3b9888970d2f2c7b1,1,MG,belo horizonte,health_beauty,2018-08,2018-Q3,credit_card,109.0,15.83,124.83,6
+16efc11ccab2e8a17656020f80cd39e3,1,RJ,sao goncalo,home_appliances,2017-12,2017-Q4,boleto,209.0,46.93,255.93,66
+16f1d9edf9452dd60d94733527624571,1,SP,sorocaba,pet_shop,2018-07,2018-Q3,credit_card,119.6,39.44,159.04,15
+16f2b04292cfdf925c7d231f98812249,1,SP,gastao vidigal,computers_accessories,2017-09,2017-Q3,credit_card,149.99,40.38,190.37,9
+16f981e32cf73c22679a3b0b76d97223,1,SP,sao paulo,baby,2018-03,2018-Q1,credit_card,24.99,10.09,35.08,3
+16fa5b14f9aa3823b135706bfea357c9,1,SP,piracaia,furniture_decor,2018-01,2018-Q1,credit_card,139.94,38.73,178.67,22
+16fd9bbafac5533abf2bd1b5bec61ec4,1,MG,pescador,telephony,2017-04,2017-Q2,boleto,29.9,14.52,44.42,25
+1705468d3470bcd4def52e6e8fa2cd92,1,SP,viradouro,telephony,2018-05,2018-Q2,credit_card,29.99,12.79,42.78,6
+171494d5a0a3d21f98268f2aa9314a18,1,SP,porto feliz,toys,2017-12,2017-Q4,credit_card,119.99,13.86,133.85,12
+171d3263754e4e5227db940932f6a97f,1,SP,sao paulo,housewares,2018-04,2018-Q2,credit_card,19.0,7.49,26.49,26
+171fd36e6d28aaa958e043b897006f1d,1,SP,sao paulo,health_beauty,2018-05,2018-Q2,credit_card,224.0,9.33,233.33,3
+17200822bf0cbc26df339538be1384d5,1,SP,sao paulo,health_beauty,2018-04,2018-Q2,credit_card,92.49,8.41,100.9,2
+1721eb90ee8c1fb7d6c2f81e8acd2a22,1,SP,sao paulo,bed_bath_table,2017-07,2017-Q3,credit_card,113.99,16.43,130.42,7
+172482155d13fc27c9ee15df2cc7913b,1,MG,contagem,furniture_decor,2018-01,2018-Q1,credit_card,38.4,15.11,53.51,8
+172c16ad22d7fe8a23ac0873047d8f16,1,SP,sao jose do rio preto,health_beauty,2018-04,2018-Q2,credit_card,90.0,27.36,117.36,10
+172eb17b2fa12d49f274ad27404ad1b9,1,GO,goiania,computers_accessories,2018-02,2018-Q1,credit_card,49.0,15.1,64.1,15
+172f9fee6f5a8b311968d1c27b336438,1,SP,vinhedo,books_general_interest,2018-07,2018-Q3,boleto,39.99,8.44,48.43,8
+1734eb8be40c91938e56f9d245b636a5,1,TO,tocantinopolis,health_beauty,2017-04,2017-Q2,credit_card,370.0,24.52,394.52,45
+1734ed627ecb469f8a302694d9481eb4,1,SP,sao paulo,baby,2017-12,2017-Q4,boleto,64.89,13.47,78.36,15
+173c3636f03f699cb30e222a549969e1,1,SP,sao paulo,pet_shop,2017-06,2017-Q2,credit_card,59.9,13.44,73.34,4
+173ff4269077b5594182d14a5f7f4978,1,SE,aracaju,computers_accessories,2017-09,2017-Q3,credit_card,229.9,35.41,265.31,18
+174b5b1a0a2498b8e2ba177359ff75ce,1,SP,sao bernardo do campo,housewares,2018-08,2018-Q3,credit_card,32.0,8.97,40.97,1
+174e79bb542ecdb5565ec80e1c2d1faf,1,SP,rio das pedras,sports_leisure,2017-10,2017-Q4,credit_card,218.0,14.55,232.55,5
+17510720f670481600a76f4d188d7b5b,1,PR,paranagua,electronics,2018-01,2018-Q1,credit_card,14.99,15.1,30.09,9
+1751f4e14a08d5188324c3a04175f76f,2,RJ,rio de janeiro,sports_leisure,2018-07,2018-Q3,credit_card,31.9,25.46,57.36,8
+1751f4e14a08d5188324c3a04175f76f,1,RJ,rio de janeiro,watches_gifts,2018-07,2018-Q3,credit_card,49.0,12.13,61.13,8
+1756895428025c2821aed95304b24fab,1,RS,novo hamburgo,computers_accessories,2018-01,2018-Q1,boleto,159.99,16.88,176.87,14
+175dce49b5ee048156291ea4dadd9f57,1,SP,casa branca,electronics,2017-03,2017-Q1,boleto,15.9,11.74,27.64,6
+17660939d5287b04a8f9ecb64c178966,1,RS,campinas do sul,furniture_decor,2018-04,2018-Q2,credit_card,150.0,34.59,184.59,7
+17741d347806fbe91c72a69918b484ca,1,RS,sao leopoldo,toys,2017-09,2017-Q3,boleto,38.89,17.6,56.49,24
+177536550949ab384987dfa5e898b1cc,1,RN,natal,watches_gifts,2017-05,2017-Q2,credit_card,145.0,26.04,171.04,12
+1776f9cc0f976e7aa0e8372a5325c41a,1,SP,campinas,bed_bath_table,2018-08,2018-Q3,credit_card,69.0,13.14,82.14,1
+17774450f243f686546b04633a04dbdb,1,SP,campinas,computers,2017-12,2017-Q4,credit_card,599.0,67.68,666.68,37
+1777a8edd4a86d8162c65687bce598b4,1,RS,porto alegre,housewares,2017-07,2017-Q3,credit_card,39.9,19.84,59.74,17
+1777a8edd4a86d8162c65687bce598b4,2,RS,porto alegre,housewares,2017-07,2017-Q3,credit_card,39.9,19.84,59.74,17
+177eb8fe1abffb7ffb6fb1d470077469,1,SP,sao paulo,furniture_decor,2018-04,2018-Q2,credit_card,139.94,30.1,170.04,12
+178a419a329f2b4bf50a68f7357f8fce,1,DF,brasilia,consoles_games,2017-11,2017-Q4,credit_card,24.5,15.1,39.6,15
+178f859d222729f650b08c3c8417f9bb,2,MG,pouso alegre,garden_tools,2018-05,2018-Q2,credit_card,10.99,12.79,23.78,3
+178f859d222729f650b08c3c8417f9bb,1,MG,pouso alegre,garden_tools,2018-05,2018-Q2,credit_card,10.99,12.79,23.78,3
+1790c6f253dae58fa859ae0c94bbffad,1,SP,sao paulo,housewares,2018-01,2018-Q1,credit_card,29.9,8.72,38.62,10
+17977c94608050b43e782e6f72874c0e,1,SP,campinas,cool_stuff,2017-07,2017-Q3,credit_card,329.2,18.06,347.26,18
+179b8db66f5362945c237b68bc358a77,1,SC,blumenau,bed_bath_table,2017-01,2017-Q1,credit_card,79.99,18.0,97.99,14
+17a020262f659ee7b1103f36824ee2f6,1,MG,sao joao del rei,sports_leisure,2018-07,2018-Q3,credit_card,69.9,26.79,96.69,7
+17a0d6c98b2dc14bfc378f1ebe19b11b,1,SP,santo andre,health_beauty,2018-03,2018-Q1,credit_card,29.9,7.71,37.61,6
+17a57b9f3ed8c82e3714464f9fdab931,1,RJ,nova iguacu,furniture_bedroom,2018-04,2018-Q2,credit_card,219.0,45.3,264.3,10
+17aad90f86c9f274f38e50e3cd4632d2,1,SE,nossa senhora do socorro,food,2017-12,2017-Q4,credit_card,18.45,18.89,37.34,25
+17aee91466443df022e04e60326597b7,1,RJ,rio de janeiro,toys,2017-12,2017-Q4,credit_card,299.99,11.11,311.1,4
+17afe0bafc1638d46b55c1d56b393015,1,SP,sao paulo,consoles_games,2017-10,2017-Q4,boleto,19.9,11.85,31.75,15
+17afedb7e5fad837f54bacf5c66c99f8,1,SP,caieiras,auto,2017-10,2017-Q4,credit_card,54.9,16.01,70.91,9
+17b8a04ba7a415fb05b7f8cf67b27255,1,RJ,rio de janeiro,art,2018-05,2018-Q2,credit_card,57.0,22.98,79.98,9
+17bc0acf9f5ac57fc41fb222543c3c46,1,SP,santo andre,sports_leisure,2017-03,2017-Q1,credit_card,9.9,10.96,20.86,11
+17bc0acf9f5ac57fc41fb222543c3c46,3,SP,santo andre,sports_leisure,2017-03,2017-Q1,credit_card,9.9,10.96,20.86,11
+17bc0acf9f5ac57fc41fb222543c3c46,2,SP,santo andre,sports_leisure,2017-03,2017-Q1,credit_card,9.9,10.96,20.86,11
+17c27a26080bebdb67c4807b9b51b8ff,1,RN,macau,food_drink,2017-10,2017-Q4,credit_card,69.99,34.29,104.28,17
+17c552e9739b1fd0c1385b93eeb07953,1,MG,nanuque,health_beauty,2017-09,2017-Q3,boleto,117.79,17.26,135.05,8
+17c70949f9ee364f767f1f54395597c9,1,GO,goiatuba,sports_leisure,2017-07,2017-Q3,boleto,36.9,16.11,53.01,9
+17c7d18b95217b2fbbc15a88ef4f564f,1,RJ,rio de janeiro,stationery,2018-05,2018-Q2,credit_card,139.0,17.68,156.68,14
+17ca01c238bad17cd6c09179888b6d7f,1,SP,sao paulo,furniture_decor,2018-07,2018-Q3,credit_card,150.0,16.35,166.35,3
+17ca01c238bad17cd6c09179888b6d7f,2,SP,sao paulo,furniture_decor,2018-07,2018-Q3,credit_card,150.0,16.35,166.35,3
+17ca01c238bad17cd6c09179888b6d7f,3,SP,sao paulo,furniture_decor,2018-07,2018-Q3,credit_card,150.0,16.35,166.35,3
+17ca01c238bad17cd6c09179888b6d7f,5,SP,sao paulo,furniture_decor,2018-07,2018-Q3,credit_card,150.0,16.35,166.35,3
+17ca01c238bad17cd6c09179888b6d7f,4,SP,sao paulo,furniture_decor,2018-07,2018-Q3,credit_card,150.0,16.35,166.35,3
+17ca01c238bad17cd6c09179888b6d7f,6,SP,sao paulo,furniture_decor,2018-07,2018-Q3,credit_card,150.0,16.35,166.35,3
+17cdb2d46a5fddefa7bab0474418cc26,1,MG,conselheiro pena,fashion_bags_accessories,2018-08,2018-Q3,boleto,66.9,18.57,85.47,6
+17ce4ce87048e4d27da01a07f97dafca,1,RS,bage,bed_bath_table,2018-02,2018-Q1,credit_card,64.8,16.21,81.01,51
+17e474ff1065f1a6ae77b42169d8c451,2,SC,sao bento do sul,stationery,2017-09,2017-Q3,boleto,69.9,0.04,69.94,10
+17e474ff1065f1a6ae77b42169d8c451,1,SC,sao bento do sul,stationery,2017-09,2017-Q3,boleto,69.0,35.42,104.42,10
+17e73283864f2c7bbdb6856a2b7bc13e,1,PR,curitiba,housewares,2018-06,2018-Q2,credit_card,128.9,67.21,196.11,9
+17ee1f77fa871fa2d26b8095816fc2eb,1,SP,sao jose dos campos,cool_stuff,2017-09,2017-Q3,credit_card,95.99,17.92,113.91,12
+17eebf32ee6d0d9dae95956506edbe25,1,SP,itu,watches_gifts,2018-04,2018-Q2,credit_card,29.0,7.39,36.39,5
+17f12788b667e6b9af13a3f11ae1db08,2,SP,sao paulo,pet_shop,2018-06,2018-Q2,credit_card,168.49,16.06,184.55,12
+17f12788b667e6b9af13a3f11ae1db08,1,SP,sao paulo,pet_shop,2018-06,2018-Q2,credit_card,168.49,16.06,184.55,12
+17f1909bbd1c04e12d122bfb43ea383d,1,RJ,rio de janeiro,telephony,2018-01,2018-Q1,credit_card,107.9,18.33,126.23,18
+17f2262c8b3797eadd32de22437bffa4,1,GO,goiania,construction_tools_safety,2017-11,2017-Q4,credit_card,130.9,15.67,146.57,23
+17f6b36b21f52d18d86ad4b667495d03,1,PR,mangueirinha,auto,2017-10,2017-Q4,credit_card,139.0,27.29,166.29,18
+17f7971d77f3b781ed3a2846c5d41946,1,RJ,rio de janeiro,stationery,2018-04,2018-Q2,boleto,34.9,16.32,51.22,19
+1801c6babedcb89ced12ae5f6352f787,1,CE,fortaleza,small_appliances,2017-03,2017-Q1,boleto,328.0,36.75,364.75,13
+180935cf02d9456075076eeaa57cdb70,1,MA,sao luis,computers_accessories,2018-01,2018-Q1,credit_card,799.6,52.13,851.73,33
+180956bcbdf2ff42e547ec8dec11ed1f,4,MA,barra do corda,sports_leisure,2018-01,2018-Q1,credit_card,169.9,34.44,204.34,15
+180956bcbdf2ff42e547ec8dec11ed1f,1,MA,barra do corda,sports_leisure,2018-01,2018-Q1,credit_card,174.51,34.44,208.95,15
+180956bcbdf2ff42e547ec8dec11ed1f,2,MA,barra do corda,sports_leisure,2018-01,2018-Q1,credit_card,69.9,68.88,138.78,15
+180956bcbdf2ff42e547ec8dec11ed1f,3,MA,barra do corda,sports_leisure,2018-01,2018-Q1,credit_card,69.9,68.88,138.78,15
+1810618b56a9acf3df4d8a4945bd909e,1,PR,curitiba,housewares,2017-07,2017-Q3,credit_card,109.9,20.26,130.16,6
+18131b2990b1052f6a818f25ee7c332b,1,SP,santo antonio do aracangua,telephony,2018-08,2018-Q3,credit_card,1099.0,18.99,1117.99,8
+1816598bbdabc09eaf2174d9e02e0606,1,SC,gaspar,stationery,2018-01,2018-Q1,credit_card,69.99,27.03,97.02,23
+1816604dbb7f5d2f152dec74b3379aa2,1,RS,porto alegre,garden_tools,2017-07,2017-Q3,credit_card,59.9,17.67,77.57,15
+181728774174bd10684323a6cd0759b1,1,SP,marilia,stationery,2018-01,2018-Q1,boleto,89.0,13.64,102.64,15
+181a57ecc4c8bfa112c048f609e257bf,1,SC,santo amaro da imperatriz,construction_tools_safety,2017-12,2017-Q4,credit_card,379.94,16.41,396.35,5
+181f3a2409fbfd9640a4e017c3b9971f,1,SP,santo andre,auto,2018-07,2018-Q3,credit_card,19.99,7.88,27.87,2
+18248821ee955752db5292194e4b6970,1,PA,redencao,furniture_decor,2017-03,2017-Q1,credit_card,89.9,38.2,128.1,23
+1826d2a2eb6ba6e3e4da3ffd1293ba5b,1,PR,foz do iguacu,housewares,2018-04,2018-Q2,voucher,197.9,34.93,232.83,13
+182fa9505d1a70df89f74950a4e9369c,1,SC,joinville,watches_gifts,2018-03,2018-Q1,voucher,550.0,21.73,571.73,15
+183672206ac52b475b8446069f70e2f1,1,SP,campinas,watches_gifts,2017-11,2017-Q4,credit_card,179.0,12.75,191.75,11
+184097b43d72bf0d851d9b82e3164c6b,1,SP,sao paulo,telephony,2018-01,2018-Q1,credit_card,49.0,9.27,58.27,3
+184223a0c4c2ed91aaa25b6b7752ad02,1,SP,atibaia,cool_stuff,2018-04,2018-Q2,credit_card,22.8,7.39,30.19,3
+1844430a4130a112771839a244829457,1,SP,sao paulo,housewares,2017-10,2017-Q4,credit_card,59.9,14.13,74.03,17
+18479ed06f428cd8d50702b4decdae1b,1,SP,bauru,furniture_decor,2018-08,2018-Q3,boleto,129.9,19.99,149.89,12
+18498dfc9ebdeca5bcf52d70409adb15,1,SP,cerqueira cesar,computers_accessories,2018-01,2018-Q1,boleto,49.0,12.69,61.69,9
+184c74e2eb22414e43a9a3164b1f4573,1,SP,aracatuba,computers_accessories,2017-11,2017-Q4,boleto,269.9,14.91,284.81,12
+184f17bb701af22b8e00f5830af704dc,1,SP,sao bernardo do campo,fashion_shoes,2017-05,2017-Q2,credit_card,29.9,14.1,44.0,11
+1854fd6df68c9fb96e79379e229929dc,1,SP,piracicaba,baby,2017-11,2017-Q4,boleto,175.99,26.51,202.5,12
+185f9c92a4ee09b897dd441dd4c45a71,1,MG,santa maria do suacui,health_beauty,2017-12,2017-Q4,credit_card,159.9,18.37,178.27,25
+186479344a69b9f7b3135a60364d4243,1,GO,anapolis,sports_leisure,2017-06,2017-Q2,credit_card,65.0,34.25,99.25,16
+18651239aa9e038a2e9e9f69557175f9,1,SP,osasco,stationery,2018-02,2018-Q1,boleto,34.9,9.34,44.24,4
+1869017c844a8734ceb468c7da13a88e,1,RS,gravatai,watches_gifts,2017-02,2017-Q1,credit_card,1221.03,25.39,1246.42,7
+186d853ccb29e4bc2470952ec61dbb39,1,SP,campinas,housewares,2018-07,2018-Q3,boleto,79.0,14.85,93.85,7
+186e57039f508947e4bdc91cf933b1bf,2,RS,santa maria,garden_tools,2017-10,2017-Q4,credit_card,59.9,17.67,77.57,10
+186e57039f508947e4bdc91cf933b1bf,1,RS,santa maria,garden_tools,2017-10,2017-Q4,credit_card,59.9,17.67,77.57,10
+186f1e57fee9e20849f58439056655a8,1,SP,salto,health_beauty,2018-08,2018-Q3,voucher,10.0,7.39,17.39,4
+187c20e7849e29f8582a8945283a6f01,1,RJ,rio de janeiro,auto,2018-06,2018-Q2,voucher,199.9,27.7,227.6,19
+18837d7b525922b9023193325e574a6c,1,PR,ponta grossa,cool_stuff,2018-01,2018-Q1,credit_card,144.99,18.26,163.25,10
+1887b26eba419ce20f6fe34a6f88e80a,1,MG,itajuba,luggage_accessories,2017-04,2017-Q2,credit_card,209.9,21.55,231.45,11
+188dd1b2a12d06a4d0ba5ca87ff47efa,3,SP,itanhaem,baby,2018-05,2018-Q2,credit_card,17.8,12.79,30.59,13
+188dd1b2a12d06a4d0ba5ca87ff47efa,1,SP,itanhaem,baby,2018-05,2018-Q2,credit_card,17.8,12.79,30.59,13
+188dd1b2a12d06a4d0ba5ca87ff47efa,2,SP,itanhaem,baby,2018-05,2018-Q2,credit_card,17.8,12.79,30.59,13
+188dd1b2a12d06a4d0ba5ca87ff47efa,4,SP,itanhaem,baby,2018-05,2018-Q2,credit_card,17.8,12.79,30.59,13
+18995b654ef8f346243a4a9e0b278164,1,SP,sao paulo,luggage_accessories,2018-07,2018-Q3,credit_card,115.99,22.11,138.1,4
+189e8f0e3028e1de97281fd91d4318fe,2,MG,belo horizonte,garden_tools,2017-04,2017-Q2,credit_card,34.9,14.52,49.42,8
+189e8f0e3028e1de97281fd91d4318fe,1,MG,belo horizonte,garden_tools,2017-04,2017-Q2,credit_card,34.9,14.52,49.42,8
+189ede25eb8522abcbd3592d08811f85,1,ES,vila velha,office_furniture,2017-08,2017-Q3,boleto,219.99,60.09,280.08,18
+189f4fd5230d4cb9093778f1fe5545dd,1,SP,monte alto,home_construction,2018-07,2018-Q3,credit_card,79.9,14.14,94.04,17
+18a1c68dfdce96e96b0faf031deb6b67,1,RS,viamao,furniture_decor,2017-11,2017-Q4,credit_card,59.9,15.18,75.08,18
+18a4fa1a7c0e324a18cc81cdf6bc577a,1,SP,sao paulo,computers_accessories,2017-07,2017-Q3,boleto,69.0,12.82,81.82,6
+18a9ccf08fbcc3c0bf4ad9ceb583f2b6,1,RS,bento goncalves,toys,2017-07,2017-Q3,credit_card,79.9,17.81,97.71,9
+18af086e1527bd81145db05cf74a0188,1,PR,cascavel,fashion_shoes,2017-04,2017-Q2,credit_card,29.9,10.96,40.86,9
+18b5c5e3d06b8ffb3935759ce29393f3,1,SC,florianopolis,bed_bath_table,2017-05,2017-Q2,credit_card,167.99,26.02,194.01,18
+18cc8479fa2db4a1166ab0d28ff2f54b,1,DF,brasilia,furniture_decor,2017-03,2017-Q1,credit_card,45.9,17.19,63.09,12
+18cdeae7a1be6702546e3d83e5186748,1,RS,caxias do sul,bed_bath_table,2017-03,2017-Q1,credit_card,99.99,17.54,117.53,17
+18d86dc05e56e4fe15bf2d5570ba8c4c,1,SP,franco da rocha,small_appliances,2018-01,2018-Q1,credit_card,119.9,17.55,137.45,2
+18dc026cdb7d39abde1489c336528961,1,PA,belem,watches_gifts,2018-06,2018-Q2,boleto,105.0,29.99,134.99,13
+18dd3f41a84cc95b6106008449cba262,1,MT,agua boa,health_beauty,2017-08,2017-Q3,boleto,84.99,17.03,102.02,26
+18ea31163ebdbdd5972db7345aca7ae5,1,CE,fortaleza,electronics,2018-02,2018-Q1,boleto,12.25,17.63,29.88,41
+18ed4e5757d8a37fcb75325f41d7165b,1,RS,tres cachoeiras,bed_bath_table,2017-06,2017-Q2,boleto,83.36,16.34,99.7,24
+18ef2a64141eab548a2c46df2545b1ee,1,GO,mineiros,market_place,2017-02,2017-Q1,boleto,10.0,17.78,27.78,12
+18eff6d147d508df0b175851df5ab20f,1,GO,trindade,furniture_bedroom,2018-07,2018-Q3,credit_card,159.0,59.62,218.62,14
+18fa032cf65a1c5c2820d16276b4741a,1,DF,brasilia,watches_gifts,2017-10,2017-Q4,credit_card,349.9,16.2,366.1,10
+18fc9f8587ebe1c7f604cb74c9364dfa,3,SP,sao paulo,perfumery,2018-05,2018-Q2,credit_card,6.9,7.39,14.29,1
+18fc9f8587ebe1c7f604cb74c9364dfa,2,SP,sao paulo,perfumery,2018-05,2018-Q2,credit_card,6.9,7.39,14.29,1
+18fc9f8587ebe1c7f604cb74c9364dfa,1,SP,sao paulo,perfumery,2018-05,2018-Q2,credit_card,6.9,7.39,14.29,1
+18fda8c87fb70dfe4ab751acd63e39ff,2,BA,salvador,health_beauty,2018-02,2018-Q1,boleto,109.9,52.87,162.77,15
+18fda8c87fb70dfe4ab751acd63e39ff,1,BA,salvador,health_beauty,2018-02,2018-Q1,boleto,59.9,0.13,60.03,15
+18fee750a18a26c003132114d28aacac,1,GO,acreuna,industry_commerce_and_business,2018-03,2018-Q1,credit_card,61.45,22.14,83.59,7
+18ffbbb8c91cb6fbacf944eea0d51552,1,TO,tocantinopolis,watches_gifts,2017-12,2017-Q4,credit_card,168.9,26.46,195.36,24
+19003d20e39028b9587c8b6b5b26170e,1,SP,santos,garden_tools,2017-12,2017-Q4,boleto,74.9,25.04,99.94,3
+19018a1b097164d2fadb3018902f3221,1,PE,caruaru,fashion_bags_accessories,2018-07,2018-Q3,voucher,129.9,51.63,181.53,9
+19071fa97256edc89512749be1569e7e,1,CE,fortaleza,baby,2018-04,2018-Q2,credit_card,120.0,32.76,152.76,19
+1907abda7b8d9460f40f04928a4f1721,1,MG,belo horizonte,auto,2017-03,2017-Q1,credit_card,92.1,22.11,114.21,8
+191019adbccb0d2a1f8bf25e117c9252,1,RJ,rio de janeiro,sports_leisure,2017-07,2017-Q3,boleto,119.9,155.82,275.72,11
+1919a9eacb9ae555e3125f1ce713fe1a,1,SP,mogi das cruzes,watches_gifts,2017-10,2017-Q4,debit_card,55.0,7.78,62.78,4
+191a0013ee3ec32e27da5f85cf028081,1,RJ,macae,housewares,2018-03,2018-Q1,credit_card,120.0,34.38,154.38,7
+191fad9a46d531249b20f63ff199efe2,1,PR,curitiba,books_general_interest,2018-07,2018-Q3,credit_card,334.9,25.14,360.04,4
+192082962267d28289dfce5229891db6,1,SP,sao paulo,health_beauty,2018-01,2018-Q1,credit_card,64.49,9.94,74.43,3
+19259f0b5b74280e512323b689882554,1,RJ,rio de janeiro,bed_bath_table,2017-10,2017-Q4,credit_card,39.9,16.11,56.01,14
+1930384017f3832931c87efb27d455f7,1,SP,sao paulo,baby,2017-04,2017-Q2,credit_card,79.9,11.17,91.07,11
+1946c4925cef4f63c6d90302b3d8caf4,1,SP,sao paulo,health_beauty,2017-07,2017-Q3,credit_card,18.99,7.78,26.77,11
+194722a4c1cad67f5b368dce6edcc88a,1,SP,maua,cool_stuff,2018-03,2018-Q1,credit_card,69.9,8.29,78.19,9
+194a9f43598155086b091e0c827ad480,1,ES,vila valerio,bed_bath_table,2017-02,2017-Q1,credit_card,99.9,18.98,118.88,60
+195f299b40b4d78afa81a4109b618c02,1,SP,sao paulo,bed_bath_table,2017-11,2017-Q4,credit_card,55.6,12.73,68.33,19
+1962912d9cd5fccb64ac53c3811a2ce1,1,SP,sao bernardo do campo,perfumery,2017-10,2017-Q4,credit_card,19.9,7.78,27.68,3
+196b28752aee8590f3ae915f8592b4f9,1,SP,sao paulo,health_beauty,2018-08,2018-Q3,credit_card,330.0,10.47,340.47,8
+1970c6df1f91ef915179e223145ccd45,1,GO,itumbiara,sports_leisure,2018-05,2018-Q2,credit_card,179.99,14.38,194.37,8
+1970f2fb4b83ff962a75b064abc37f4c,1,SP,limeira,watches_gifts,2016-10,2016-Q4,boleto,633.0,20.39,653.39,22
+19721d59a9764437477eff0730b48665,1,RS,taquari,sports_leisure,2018-03,2018-Q1,credit_card,185.0,20.26,205.26,14
+1976e889aa37b60cfcaad40513117846,1,SP,santo andre,health_beauty,2018-04,2018-Q2,credit_card,29.9,7.71,37.61,5
+197979ae89666596c6a65ba20fb220ce,1,SP,campinas,bed_bath_table,2017-09,2017-Q3,credit_card,9.9,7.78,17.68,5
+197be0df90e5b459a14669e32c8ce1ff,1,RJ,santo antonio de padua,toys,2017-12,2017-Q4,credit_card,99.99,14.29,114.28,5
+197edbaa61a8a349f382553fd2180ee1,1,RS,novo hamburgo,consoles_games,2018-07,2018-Q3,credit_card,296.5,9.66,306.16,9
+19862cd4c12c9f52dce9cdb8df1af979,1,SP,sao paulo,electronics,2018-05,2018-Q2,credit_card,103.9,11.35,115.25,4
+1991b586044e1a42934aa179003b8f2f,1,MG,corinto,electronics,2018-02,2018-Q1,credit_card,669.99,19.44,689.43,11
+19953aecc4be89d937f5f0ef2b46ff53,1,RJ,rio de janeiro,bed_bath_table,2017-06,2017-Q2,credit_card,117.99,21.32,139.31,12
+19980416131f571e346fcfc260fe97fa,1,SC,concordia,garden_tools,2017-08,2017-Q3,credit_card,165.0,17.8,182.8,3
+199c3d5d5456786637603c3975e504f3,1,SP,jundiai,health_beauty,2018-02,2018-Q1,credit_card,157.49,12.31,169.8,3
+19a0bf5e25218efc09e3b4e6b9f55c0f,1,RJ,rio das flores,sports_leisure,2017-04,2017-Q2,credit_card,119.99,17.58,137.57,24
+19a63221f98db001dbb52ad0d4990d75,1,SP,sao paulo,sports_leisure,2017-07,2017-Q3,credit_card,23.1,15.1,38.2,10
+19ac9c16a1ba1aad8f39aee10e7daef2,1,MG,belo horizonte,garden_tools,2018-04,2018-Q2,credit_card,53.9,22.96,76.86,10
+19ad2d72d688eca2dc11bf19bc9ffcf2,1,SC,sao jose,housewares,2018-02,2018-Q1,credit_card,34.9,16.79,51.69,11
+19aeea45917083f03541b7d11afc8e2b,1,MG,itajuba,housewares,2018-06,2018-Q2,credit_card,109.9,22.7,132.6,11
+19b0850bcc97d9186957e4dd2c36ac40,1,SP,guarulhos,food,2018-05,2018-Q2,credit_card,27.9,7.87,35.77,2
+19b37f1efa2ddaf265496e78e245c19a,1,SP,sao paulo,health_beauty,2018-08,2018-Q3,credit_card,41.0,8.45,49.45,11
+19b6861ce084842fb4ec0cafc59deebe,1,PE,siriji,telephony,2018-05,2018-Q2,credit_card,39.99,37.04,77.03,3
+19ba831bc3128a65996fed4c4c4823ee,2,PR,manoel ribas,pet_shop,2017-10,2017-Q4,boleto,95.0,37.51,132.51,18
+19ba831bc3128a65996fed4c4c4823ee,1,PR,manoel ribas,pet_shop,2017-10,2017-Q4,boleto,25.0,2.81,27.81,18
+19bff24eb480b8d6bd8973c7deb1e116,1,SP,campinas,electronics,2018-04,2018-Q2,credit_card,329.0,22.35,351.35,7
+19c0bfcd4496e4f2c70c779226c8605b,1,SP,bauru,stationery,2018-05,2018-Q2,credit_card,45.0,13.71,58.71,11
+19c12787aa9334d1ccac97bfab56e576,1,MG,belo horizonte,housewares,2018-08,2018-Q3,boleto,59.99,21.72,81.71,16
+19c52b120a24c6403bcd081593a2019c,1,SP,itatiba,sports_leisure,2017-05,2017-Q2,credit_card,50.0,12.69,62.69,8
+19c6408c8c146a18e4fa634340aa5685,1,RJ,rio de janeiro,housewares,2018-08,2018-Q3,credit_card,64.9,11.71,76.61,7
+19cfcf45fc399af9d3e9d1d98638997b,1,SP,dracena,furniture_decor,2017-12,2017-Q4,credit_card,99.9,21.19,121.09,10
+19dfd69e0181a3b819c8de433823ee61,2,DF,brasilia,housewares,2018-05,2018-Q2,credit_card,139.0,29.23,168.23,6
+19dfd69e0181a3b819c8de433823ee61,1,DF,brasilia,housewares,2018-05,2018-Q2,credit_card,139.0,29.23,168.23,6
+19e50267c874c90f2a5a2bc9c2719e2b,1,SP,porto ferreira,auto,2018-05,2018-Q2,boleto,59.9,20.84,80.74,18
+19f4c2e829ebee01e0d2a9ea2168929d,1,RS,marau,health_beauty,2017-06,2017-Q2,boleto,89.99,15.38,105.37,12
+19fe6cd13dca5943f17abd2c37c46abd,1,SP,poa,health_beauty,2017-09,2017-Q3,boleto,89.99,7.88,97.87,5
+19feb5627c41ea1b36a8e50a469b3644,1,MG,caratinga,furniture_decor,2016-10,2016-Q4,credit_card,193.8,18.52,212.32,13
+1a0977847a5ddeebdf419ddd4a94402c,1,RS,porto alegre,bed_bath_table,2017-04,2017-Q2,credit_card,17.9,16.05,33.95,12
+1a12ff18e927a4575421cefc8e9c907c,1,RJ,rio de janeiro,furniture_decor,2017-04,2017-Q2,credit_card,69.9,14.66,84.56,10
+1a1b532e9fc48a702923b8ef014735e9,1,RJ,rio de janeiro,watches_gifts,2018-07,2018-Q3,credit_card,129.99,9.25,139.24,4
+1a1ee1d6d418b44f10671d87bd127b80,1,PE,sao benedito do sul,fixed_telephony,2017-04,2017-Q2,credit_card,39.99,24.84,64.83,20
+1a20763865fc18cbb4d82cffcf893f31,1,SP,aracatuba,housewares,2018-02,2018-Q1,credit_card,85.71,13.62,99.33,9
+1a2f4aabfa214fe68709e19867d2456e,1,SC,palhoca,auto,2017-12,2017-Q4,credit_card,15.0,14.1,29.1,12
+1a3e254f72fc156c53e8a57d3129c7ca,1,MA,sao luis,small_appliances,2018-04,2018-Q2,credit_card,69.9,24.62,94.52,20
+1a402828d6f17017c6b85b1f90dea327,1,RJ,rio de janeiro,sports_leisure,2017-10,2017-Q4,credit_card,39.99,16.79,56.78,15
+1a43ac74c38ccf5ab21ec955f1765708,1,SP,paulinia,housewares,2018-02,2018-Q1,boleto,14.22,7.78,22.0,14
+1a45b4961c8eecf15a433bb91990618d,1,SP,caieiras,bed_bath_table,2018-01,2018-Q1,boleto,19.9,11.85,31.75,7
+1a46043f18f483b119bbeebb563aa77a,1,PR,francisco beltrao,housewares,2017-12,2017-Q4,voucher,25.0,15.1,40.1,10
+1a463c49e93ce429845e1d959122285d,1,MS,dourados,furniture_decor,2018-02,2018-Q1,credit_card,19.9,16.79,36.69,18
+1a494062b68a8ed99ba9171cb9c9aef5,1,SC,sao jose,furniture_decor,2017-05,2017-Q2,voucher,41.9,15.1,57.0,9
+1a49eefb9e76ce92c81ef0dde4a431ff,1,RJ,volta redonda,computers_accessories,2018-03,2018-Q1,credit_card,127.9,18.78,146.68,30
+1a4f26ea67b1c9f4013809ba466e84e7,1,SP,jundiai,computers_accessories,2018-01,2018-Q1,credit_card,45.6,15.1,60.7,16
+1a529550bb541c8c6d58b9a83d089824,1,RS,ibiruba,housewares,2017-07,2017-Q3,credit_card,349.97,14.58,364.55,4
+1a57108394169c0b47d8f876acc9ba2d,1,BA,feira de santana,housewares,2018-05,2018-Q2,credit_card,41.69,23.28,64.97,9
+1a57108394169c0b47d8f876acc9ba2d,2,BA,feira de santana,housewares,2018-05,2018-Q2,credit_card,41.69,23.28,64.97,9
+1a597bd140cc8bacc4af88ba909da8d7,1,PE,recife,garden_tools,2018-01,2018-Q1,boleto,38.99,17.95,56.94,11
+1a5a0d89a41e32c3a309e6ba2ad29847,1,PE,jaboatao dos guararapes,auto,2018-03,2018-Q1,boleto,130.0,27.35,157.35,21
+1a5c3dad7f8ccf75ce213a3726a25af2,1,PA,parauapebas,computers_accessories,2017-10,2017-Q4,boleto,149.91,59.49,209.4,28
+1a5d26539a8b09797d607fea0d449412,1,SP,carapicuiba,auto,2018-07,2018-Q3,credit_card,129.49,13.21,142.7,2
+1a5eb6a556b01596eb34c82baa91e160,1,SC,florianopolis,auto,2018-06,2018-Q2,credit_card,499.0,21.29,520.29,11
+1a62946a1ba2a18532e900bc385e972f,1,RS,passo fundo,consoles_games,2017-10,2017-Q4,boleto,19.9,15.1,35.0,18
+1a62fd2d470da1ce51e2d26cea9a44ff,1,SP,atibaia,small_appliances,2018-04,2018-Q2,credit_card,129.9,9.26,139.16,4
+1a63c19c8d289d696b2be1e4208eecf5,1,CE,independencia,telephony,2017-05,2017-Q2,credit_card,110.0,26.05,136.05,20
+1a647a88b6fa7b167cb5414a372edeb1,1,SP,potirendaba,health_beauty,2017-04,2017-Q2,credit_card,132.53,16.63,149.16,13
+1a68123d36b3a96ebeb710db015da2e3,1,SP,vinhedo,cool_stuff,2017-08,2017-Q3,credit_card,44.9,13.08,57.98,5
+1a713382b46a79377b949a677d232162,1,RJ,rio de janeiro,housewares,2018-06,2018-Q2,credit_card,138.0,60.2,198.2,13
+1a75bc259895ab33b0c12ebf388248b1,1,SP,borborema,sports_leisure,2018-03,2018-Q1,boleto,209.0,13.9,222.9,17
+1a777b4fbc5f78c56a4d194ce7311df5,1,ES,vila velha,housewares,2018-07,2018-Q3,credit_card,97.0,21.98,118.98,11
+1a79fd4d46c70e9342008e9057e615da,1,MG,santo antonio do grama,sports_leisure,2018-03,2018-Q1,credit_card,29.9,18.23,48.13,10
+1a7da20c277ccf1418cd18daa7a169a9,1,PR,curitiba,consoles_games,2017-08,2017-Q3,credit_card,19.9,15.1,35.0,8
+1a7ea14458cd657d2d1355cc8cb2f547,1,SP,sao caetano do sul,housewares,2018-03,2018-Q1,credit_card,34.9,12.96,47.86,2
+1a8c6cac549a7eb5b432c5617fe21ff3,1,SP,cravinhos,watches_gifts,2017-11,2017-Q4,credit_card,49.0,11.85,60.85,11
+1a930b135dee82f91b9653e2a764a512,1,RO,urupa,bed_bath_table,2017-12,2017-Q4,boleto,16.9,34.15,51.05,21
+1a9543c90f188e2e4fb14327ad4a9c9b,2,PR,curitiba,office_furniture,2018-01,2018-Q1,credit_card,79.99,30.4,110.39,45
+1a9543c90f188e2e4fb14327ad4a9c9b,4,PR,curitiba,office_furniture,2018-01,2018-Q1,credit_card,79.99,30.4,110.39,45
+1a9543c90f188e2e4fb14327ad4a9c9b,5,PR,curitiba,office_furniture,2018-01,2018-Q1,credit_card,79.99,30.4,110.39,45
+1a9543c90f188e2e4fb14327ad4a9c9b,3,PR,curitiba,office_furniture,2018-01,2018-Q1,credit_card,79.99,30.4,110.39,45
+1a9543c90f188e2e4fb14327ad4a9c9b,1,PR,curitiba,office_furniture,2018-01,2018-Q1,credit_card,79.99,30.4,110.39,45
+1a9543c90f188e2e4fb14327ad4a9c9b,6,PR,curitiba,office_furniture,2018-01,2018-Q1,credit_card,79.99,30.4,110.39,45
+1a96285240504cd5e3470a6dfed32e4d,1,SP,itupeva,health_beauty,2017-08,2017-Q3,boleto,98.0,13.71,111.71,18
+1a9b5dd397fc3ec9e54ff4b9a738a37e,1,SP,sao paulo,watches_gifts,2018-08,2018-Q3,credit_card,120.0,17.03,137.03,7
+1a9b9f5f7c4ed24f0e1e7c19cc9510a5,1,PI,floriano,bed_bath_table,2017-03,2017-Q1,credit_card,209.9,33.07,242.97,23
+1aa297bbbaf5713012d3a1431645b2b4,1,SP,pindamonhangaba,fashion_shoes,2018-05,2018-Q2,credit_card,365.0,20.63,385.63,12
+1aaeb5badaa812e15594d2c5d04e474a,1,SP,taubate,health_beauty,2017-04,2017-Q2,credit_card,65.0,11.06,76.06,12
+1ab042feaa17c3f7a85da45fe9a29a78,1,SP,votuporanga,auto,2018-05,2018-Q2,credit_card,69.9,14.58,84.48,6
+1ab14cf1dddb5af11ba2016a5368c210,1,SP,amparo,fashion_bags_accessories,2018-05,2018-Q2,credit_card,270.0,14.33,284.33,6
+1ab6256565ac0d87b4f559d9171b9323,1,BA,ilheus,baby,2017-09,2017-Q3,credit_card,150.99,17.5,168.49,8
+1ab69e6a88c55054f55e82b7ea1c9d34,1,SC,jaragua do sul,cool_stuff,2018-03,2018-Q1,credit_card,599.0,30.27,629.27,12
+1ab8a4448d9624d702acc5e544a1b04e,1,MG,sao lourenco,books_general_interest,2018-02,2018-Q1,credit_card,115.0,17.25,132.25,14
+1ac4c8f4bb93ff8b5f87ff821298a59b,1,SP,sao bernardo do campo,garden_tools,2018-07,2018-Q3,boleto,49.91,20.99,70.9,10
+1ada38b97a26793e53c1205050892669,1,SC,brusque,perfumery,2017-08,2017-Q3,boleto,90.0,8.37,98.37,3
+1ae00ef09991832a6fa6c8203c186b3a,2,BA,salvador,housewares,2017-11,2017-Q4,boleto,99.75,23.57,123.32,18
+1ae00ef09991832a6fa6c8203c186b3a,3,BA,salvador,housewares,2017-11,2017-Q4,boleto,99.75,23.57,123.32,18
+1ae00ef09991832a6fa6c8203c186b3a,1,BA,salvador,housewares,2017-11,2017-Q4,boleto,99.75,23.57,123.32,18
+1ae9416cc460b54e019ac44ba53f5b1b,1,SC,rio do sul,computers_accessories,2018-02,2018-Q1,credit_card,47.0,17.6,64.6,40
+1aeb6136411ab7da012863ac27055dcf,1,SP,varzea paulista,telephony,2017-08,2017-Q3,credit_card,14.99,11.85,26.84,10
+1af2f4aed1b8812719266b0a8f496c51,1,RS,casca,baby,2018-08,2018-Q3,credit_card,134.9,20.13,155.03,8
+1af8d93c6e62a97baeb370a572abe758,1,SP,santa cruz das palmeiras,consoles_games,2017-12,2017-Q4,boleto,50.0,15.17,65.17,10
+1b00c4d80c81cdbc36487c96c6e92f07,1,RJ,santo eduardo,sports_leisure,2017-05,2017-Q2,boleto,95.0,17.92,112.92,9
+1b03d26a97ac5fda045a6f88d0d88d7a,1,RJ,rio de janeiro,furniture_decor,2018-02,2018-Q1,boleto,28.0,13.79,41.79,9
+1b03d26a97ac5fda045a6f88d0d88d7a,2,RJ,rio de janeiro,unknown,2018-02,2018-Q1,boleto,29.45,13.79,43.24,9
+1b0b1c71db83d610e4cb483d0481a6eb,1,SC,palhoca,toys,2018-01,2018-Q1,credit_card,149.9,18.35,168.25,28
+1b0eaf74d5b9166e7e9dc0b39be862a8,1,RJ,rio de janeiro,health_beauty,2017-08,2017-Q3,credit_card,415.0,19.35,434.35,13
+1b18059100e6796d8551306a1876fc09,1,SP,sao paulo,food_drink,2018-08,2018-Q3,credit_card,12.99,8.29,21.28,3
+1b189bfb8d1d15887dd46da224744444,1,SC,jaragua do sul,garden_tools,2017-09,2017-Q3,boleto,59.9,17.67,77.57,18
+1b189bfb8d1d15887dd46da224744444,2,SC,jaragua do sul,garden_tools,2017-09,2017-Q3,boleto,59.9,17.67,77.57,18
+1b2da30f37813b73fff52c5d5f6cbcac,1,SP,guaratingueta,unknown,2017-12,2017-Q4,credit_card,157.77,12.6,170.37,11
+1b2db2aab76c9c5abd0f6538ca507016,1,SC,blumenau,watches_gifts,2017-11,2017-Q4,credit_card,29.0,15.1,44.1,13

@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Olist Big Data Intelligence Hub</title>
+  <style>
+    :root {
+      --paper: #f6f1e8;
+      --ink: #18212f;
+      --muted: #667085;
+      --panel: #fffdf8;
+      --line: #ded6c8;
+      --teal: #0f766e;
+      --gold: #b7791f;
+      --coral: #b84f3d;
+      --blue: #315f8c;
+      --green: #2f7d4f;
+      --shadow: 0 14px 35px rgba(24, 33, 47, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 62px;
+      padding: 0 34px;
+      background: rgba(246, 241, 232, 0.94);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(10px);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+    }
+
+    .mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--teal), var(--gold));
+    }
+
+    nav {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    nav a {
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    header {
+      display: grid;
+      grid-template-columns: minmax(320px, 1.05fr) minmax(320px, 0.95fr);
+      gap: 30px;
+      padding: 42px 48px 34px;
+      min-height: 560px;
+      align-items: center;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .eyebrow {
+      margin: 0 0 14px;
+      color: var(--teal);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 860px;
+      font-size: 54px;
+      line-height: 1.04;
+      letter-spacing: 0;
+    }
+
+    .lead {
+      max-width: 780px;
+      margin: 20px 0 0;
+      color: var(--muted);
+      font-size: 19px;
+      line-height: 1.55;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 17px;
+      border-radius: 6px;
+      border: 1px solid var(--ink);
+      background: var(--ink);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 14px;
+    }
+
+    .button.alt {
+      background: transparent;
+      color: var(--ink);
+    }
+
+    .hero-card {
+      padding: 24px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+    }
+
+    .signal-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .signal {
+      min-height: 122px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+    }
+
+    .signal strong {
+      display: block;
+      color: var(--teal);
+      font-size: 32px;
+      line-height: 1.05;
+    }
+
+    .signal span {
+      display: block;
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.35;
+    }
+
+    main {
+      padding: 30px 48px 56px;
+    }
+
+    section {
+      scroll-margin-top: 84px;
+      margin-bottom: 34px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 30px;
+      line-height: 1.15;
+    }
+
+    .section-note {
+      max-width: 610px;
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .panel,
+    .tile,
+    .chart-panel,
+    .table-wrap {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+    }
+
+    .pipeline {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(150px, 1fr));
+      gap: 14px;
+    }
+
+    .stage {
+      padding: 18px;
+      min-height: 170px;
+      position: relative;
+    }
+
+    .stage::after {
+      content: "";
+      position: absolute;
+      right: -12px;
+      top: 82px;
+      width: 20px;
+      height: 2px;
+      background: var(--gold);
+    }
+
+    .stage:last-child::after { display: none; }
+
+    .stage b {
+      display: block;
+      color: var(--teal);
+      font-size: 13px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .stage h3 {
+      margin: 0 0 10px;
+      font-size: 21px;
+    }
+
+    .stage p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.45;
+    }
+
+    .insight-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .tile {
+      padding: 20px;
+      min-height: 185px;
+    }
+
+    .tile h3 {
+      margin: 0 0 10px;
+      font-size: 20px;
+    }
+
+    .tile p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.48;
+    }
+
+    .tile .tag {
+      display: inline-block;
+      margin-bottom: 13px;
+      color: #fff;
+      background: var(--teal);
+      border-radius: 5px;
+      padding: 5px 8px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .chart-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(320px, 1fr));
+      gap: 18px;
+    }
+
+    .chart-panel {
+      padding: 18px;
+    }
+
+    .chart-panel h3 {
+      margin: 0 0 12px;
+      font-size: 20px;
+    }
+
+    .chart-panel img {
+      display: block;
+      width: 100%;
+      border-radius: 6px;
+      border: 1px solid #eee4d8;
+      background: #fff;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: minmax(280px, 0.9fr) minmax(320px, 1.1fr);
+      gap: 18px;
+    }
+
+    .panel {
+      padding: 22px;
+    }
+
+    .quality-row,
+    .rank-row {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 14px;
+      padding: 12px 0;
+      border-bottom: 1px solid #ece4d8;
+    }
+
+    .quality-row:last-child,
+    .rank-row:last-child {
+      border-bottom: 0;
+    }
+
+    .bar {
+      height: 10px;
+      border-radius: 99px;
+      background: #eadfce;
+      overflow: hidden;
+      margin-top: 6px;
+    }
+
+    .bar span {
+      display: block;
+      height: 100%;
+      background: linear-gradient(90deg, var(--teal), var(--gold));
+    }
+
+    .dataset-toolbar {
+      display: grid;
+      grid-template-columns: 1fr 180px 180px;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    input,
+    select {
+      min-height: 42px;
+      width: 100%;
+      border-radius: 6px;
+      border: 1px solid var(--line);
+      padding: 0 12px;
+      background: #fff;
+      color: var(--ink);
+      font: inherit;
+    }
+
+    .table-wrap {
+      overflow: auto;
+      max-height: 620px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 1020px;
+      background: #fff;
+    }
+
+    th {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      background: #f0e7da;
+      color: var(--ink);
+      text-align: left;
+      font-size: 12px;
+      text-transform: uppercase;
+    }
+
+    th,
+    td {
+      padding: 11px 12px;
+      border-bottom: 1px solid #eee4d8;
+      white-space: nowrap;
+    }
+
+    td {
+      color: #334155;
+      font-size: 13px;
+    }
+
+    .status-line {
+      margin: 12px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .problem-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(240px, 1fr));
+      gap: 12px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .problem-list li {
+      padding: 15px 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+      font-weight: 700;
+    }
+
+    footer {
+      padding: 26px 48px;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      background: #eee6d9;
+    }
+
+    @media (max-width: 1050px) {
+      header,
+      .split {
+        grid-template-columns: 1fr;
+      }
+
+      .pipeline,
+      .insight-grid,
+      .chart-grid {
+        grid-template-columns: repeat(2, minmax(260px, 1fr));
+      }
+
+      .stage::after { display: none; }
+    }
+
+    @media (max-width: 760px) {
+      .topbar {
+        align-items: flex-start;
+        padding: 14px 20px;
+        gap: 10px;
+        flex-direction: column;
+      }
+
+      header,
+      main,
+      footer {
+        padding-left: 20px;
+        padding-right: 20px;
+      }
+
+      h1 { font-size: 38px; }
+
+      .signal-grid,
+      .pipeline,
+      .insight-grid,
+      .chart-grid,
+      .problem-list,
+      .dataset-toolbar {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand"><span class="mark" aria-hidden="true"></span><span>Olist Big Data Intelligence Hub</span></div>
+    <nav aria-label="Page sections">
+      <a href="#pipeline">Pipeline</a>
+      <a href="#findings">Findings</a>
+      <a href="#quality">Quality</a>
+      <a href="#dataset">1,500 Rows</a>
+      <a href="reports/Big_Data_Ecommerce_Project_Report.pdf" target="_blank">PDF</a>
+      <a href="reports/Big_Data_Ecommerce_Project_Presentation.pptx">PPTX</a>
+    </nav>
+  </div>
+
+  <header>
+    <div>
+      <p class="eyebrow">PySpark + Hive + Pig academic big data project</p>
+      <h1>From 100k+ e-commerce records to an executive analytics website.</h1>
+      <p class="lead">This dashboard turns the Kaggle Olist Brazilian E-Commerce dataset into a complete decision-support experience: cleaned transaction data, joined dimensions, trend analysis, delivery intelligence, data quality checks, anomaly detection, and viva-ready implementation evidence.</p>
+      <div class="hero-actions">
+        <a class="button" href="#dataset">Explore 1,500 cleaned rows</a>
+        <a class="button alt" href="outputs/cleaned_sample_1500.csv">Download sample CSV</a>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="Dataset metrics">
+      <div class="signal-grid">
+        <div class="signal"><strong id="rawRows">112,650</strong><span>raw order-item records from Kaggle</span></div>
+        <div class="signal"><strong id="cleanRows">110,189</strong><span>clean integrated rows after filtering and joins</span></div>
+        <div class="signal"><strong id="deliveredOrders">96,470</strong><span>delivered orders used for analytics</span></div>
+        <div class="signal"><strong id="totalRevenue">15.42M</strong><span>total item revenue including freight</span></div>
+        <div class="signal"><strong id="deliveryDays">12.41</strong><span>average delivery days</span></div>
+        <div class="signal"><strong id="sampleRows">1,500</strong><span>cleaned rows loaded into this website</span></div>
+      </div>
+    </aside>
+  </header>
+
+  <main>
+    <section id="pipeline">
+      <div class="section-head">
+        <h2>Pipeline Architecture</h2>
+        <p class="section-note">The project is built to satisfy the PDF requirements while remaining runnable on this Windows machine. Pig and Hive scripts document those layers; PySpark performs the local execution and analytics.</p>
+      </div>
+      <div class="pipeline">
+        <article class="stage panel"><b>01 ingest</b><h3>Kaggle CSV</h3><p>Raw order, customer, product, payment, and category translation tables are stored under <strong>data/raw</strong>.</p></article>
+        <article class="stage panel"><b>02 clean</b><h3>Pig Flow</h3><p>Pig Latin script removes invalid prices, missing IDs, and duplicate order-item rows for HDFS-style preprocessing.</p></article>
+        <article class="stage panel"><b>03 warehouse</b><h3>HiveQL</h3><p>Hive SQL creates warehouse tables and aggregate queries for seller, revenue, and item-level reporting.</p></article>
+        <article class="stage panel"><b>04 analyze</b><h3>PySpark</h3><p>Spark joins six tables, builds clean parquet/CSV outputs, and computes trends, nulls, delivery stats, and anomalies.</p></article>
+        <article class="stage panel"><b>05 present</b><h3>Website + PPT</h3><p>Outputs are converted into charts, report PDF, presentation PPTX, and this interactive dashboard.</p></article>
+      </div>
+    </section>
+
+    <section id="findings">
+      <div class="section-head">
+        <h2>Business Findings</h2>
+        <p class="section-note">Each finding maps back to one of the six required problem statements and is backed by CSV output generated by the PySpark job.</p>
+      </div>
+      <div class="insight-grid">
+        <article class="tile"><span class="tag">TREND</span><h3>Revenue changes by month, not randomly.</h3><p>Monthly trend output shows the business has clear time-based behavior, making month-level forecasting and capacity planning useful.</p></article>
+        <article class="tile"><span class="tag">CATEGORY</span><h3>Top categories dominate the revenue pool.</h3><p>Category aggregation highlights which product groups deserve priority in inventory, logistics, and marketing decisions.</p></article>
+        <article class="tile"><span class="tag">DELIVERY</span><h3>Regional delivery performance is uneven.</h3><p>State-level delivery averages reveal where logistics experience is slowest and where service-level reviews should focus.</p></article>
+        <article class="tile"><span class="tag">QUALITY</span><h3>Null percentages are measurable and reportable.</h3><p>The pipeline checks important analytical fields so downstream reports can separate clean insights from data gaps.</p></article>
+        <article class="tile"><span class="tag">SEASONAL</span><h3>Quarterly comparison turns raw transactions into planning periods.</h3><p>Seasonal summaries help explain whether revenue is concentrated around particular quarters.</p></article>
+        <article class="tile"><span class="tag">ANOMALY</span><h3>High-value orders need separate attention.</h3><p>A simple statistical threshold identifies unusual order values that may represent premium purchases or fraud-review candidates.</p></article>
+      </div>
+    </section>
+
+    <section id="charts">
+      <div class="section-head">
+        <h2>Generated Analytics Charts</h2>
+        <p class="section-note">These are generated files from the PySpark results, not static placeholders.</p>
+      </div>
+      <div class="chart-grid">
+        <article class="chart-panel"><h3>Monthly Revenue Trend</h3><img src="charts/monthly_revenue.png" alt="Monthly revenue trend chart"></article>
+        <article class="chart-panel"><h3>Top Categories By Revenue</h3><img src="charts/top_categories.png" alt="Top categories by revenue chart"></article>
+        <article class="chart-panel"><h3>Slowest Delivery States</h3><img src="charts/delivery_by_state.png" alt="Slowest delivery states chart"></article>
+        <article class="chart-panel"><h3>Seasonal Revenue</h3><img src="charts/seasonal_revenue.png" alt="Seasonal revenue by quarter chart"></article>
+      </div>
+    </section>
+
+    <section id="quality" class="split">
+      <article class="panel">
+        <h2>Data Quality Monitor</h2>
+        <p class="section-note">Null percentage checks help defend the project during viva because they show that cleaning and validation were part of the pipeline.</p>
+        <div id="qualityRows"></div>
+      </article>
+      <article class="panel">
+        <h2>Top Revenue Categories</h2>
+        <p class="section-note">A ranked view from Spark's grouped aggregation output.</p>
+        <div id="rankRows"></div>
+      </article>
+    </section>
+
+    <section id="problems">
+      <div class="section-head">
+        <h2>Six Required Problem Statements</h2>
+        <p class="section-note">The website, report, scripts, and PPTX all align to these six questions.</p>
+      </div>
+      <ul class="problem-list">
+        <li>1. Analyze monthly revenue and order trends.</li>
+        <li>2. Find top product categories by revenue.</li>
+        <li>3. Compare delivery performance across customer states.</li>
+        <li>4. Detect null percentages in important fields.</li>
+        <li>5. Compare seasonal or quarterly revenue.</li>
+        <li>6. Detect high-value order anomalies.</li>
+      </ul>
+    </section>
+
+    <section id="dataset">
+      <div class="section-head">
+        <h2>Cleaned Dataset Explorer</h2>
+        <p class="section-note">This table loads <strong>1,500 cleaned transaction rows</strong> from the dataset sample generated by the project. Search, filter, and inspect real order-level values.</p>
+      </div>
+      <div class="dataset-toolbar">
+        <input id="searchBox" type="search" placeholder="Search order, city, category, payment...">
+        <select id="stateFilter"><option value="">All states</option></select>
+        <select id="categoryFilter"><option value="">All categories</option></select>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Order ID</th><th>State</th><th>City</th><th>Category</th><th>Month</th><th>Payment</th><th>Price</th><th>Freight</th><th>Revenue</th><th>Delivery Days</th>
+            </tr>
+          </thead>
+          <tbody id="recordBody"></tbody>
+        </table>
+      </div>
+      <p class="status-line" id="recordStatus">Loading cleaned records...</p>
+    </section>
+  </main>
+
+  <footer>
+    Project deliverables: Pig script, HiveQL file, PySpark pipeline, cleaned data, output CSVs, generated charts, PDF report, PPTX deck, and this advanced analytics website.
+  </footer>
+
+  <script>
+    const fmt = new Intl.NumberFormat("en-US");
+    const money = new Intl.NumberFormat("en-US", { maximumFractionDigits: 2 });
+    let records = [];
+
+    function setText(id, value) {
+      const el = document.getElementById(id);
+      if (el) el.textContent = value;
+    }
+
+    function metricNumber(value, suffix = "") {
+      const number = Number(value || 0);
+      if (suffix === "M") return `${(number / 1000000).toFixed(2)}M`;
+      return fmt.format(number);
+    }
+
+    function renderQuality(rows) {
+      const host = document.getElementById("qualityRows");
+      host.innerHTML = rows.map((row) => {
+        const pct = Number(row.null_percentage || 0);
+        return `<div class="quality-row"><div><strong>${row.column_name}</strong><div class="bar"><span style="width:${Math.max(2, pct)}%"></span></div></div><span>${pct.toFixed(2)}%</span></div>`;
+      }).join("");
+    }
+
+    function renderRanks(rows) {
+      const host = document.getElementById("rankRows");
+      host.innerHTML = rows.slice(0, 8).map((row, index) => {
+        return `<div class="rank-row"><div><strong>${index + 1}. ${row.category}</strong><br><span>${fmt.format(Number(row.orders || 0))} orders</span></div><span>${money.format(Number(row.revenue || 0))}</span></div>`;
+      }).join("");
+    }
+
+    function fillFilters() {
+      const states = [...new Set(records.map((row) => row.state).filter(Boolean))].sort();
+      const categories = [...new Set(records.map((row) => row.category).filter(Boolean))].sort();
+      document.getElementById("stateFilter").innerHTML = `<option value="">All states</option>` + states.map((value) => `<option>${value}</option>`).join("");
+      document.getElementById("categoryFilter").innerHTML = `<option value="">All categories</option>` + categories.map((value) => `<option>${value}</option>`).join("");
+    }
+
+    function renderTable() {
+      const query = document.getElementById("searchBox").value.trim().toLowerCase();
+      const state = document.getElementById("stateFilter").value;
+      const category = document.getElementById("categoryFilter").value;
+      const filtered = records.filter((row) => {
+        const haystack = `${row.order_id} ${row.city} ${row.category} ${row.payment} ${row.month}`.toLowerCase();
+        return (!query || haystack.includes(query)) && (!state || row.state === state) && (!category || row.category === category);
+      });
+      document.getElementById("recordBody").innerHTML = filtered.slice(0, 1500).map((row) => {
+        return `<tr><td>${row.order_id}</td><td>${row.state}</td><td>${row.city}</td><td>${row.category}</td><td>${row.month}</td><td>${row.payment}</td><td>${money.format(row.price)}</td><td>${money.format(row.freight)}</td><td>${money.format(row.revenue)}</td><td>${row.delivery_days}</td></tr>`;
+      }).join("");
+      document.getElementById("recordStatus").textContent = `Showing ${fmt.format(Math.min(filtered.length, 1500))} of ${fmt.format(records.length)} loaded cleaned rows. Full clean dataset has more than 100,000 rows.`;
+    }
+
+    fetch("outputs/dashboard_data.json")
+      .then((response) => response.json())
+      .then((data) => {
+        const summary = data.summary || {};
+        records = data.records || [];
+        setText("rawRows", metricNumber(summary.raw_item_rows));
+        setText("cleanRows", metricNumber(summary.clean_rows));
+        setText("deliveredOrders", metricNumber(summary.delivered_orders));
+        setText("totalRevenue", metricNumber(summary.total_revenue, "M"));
+        setText("deliveryDays", Number(summary.avg_delivery_days || 0).toFixed(2));
+        setText("sampleRows", fmt.format(data.record_count || records.length));
+        renderQuality(data.null_percentages || []);
+        renderRanks(data.top_categories || []);
+        fillFilters();
+        renderTable();
+      })
+      .catch(() => {
+        document.getElementById("recordStatus").textContent = "Dashboard data file is missing. Run run_all.ps1 or build_dashboard_data.py.";
+      });
+
+    ["searchBox", "stateFilter", "categoryFilter"].forEach((id) => {
+      document.getElementById(id).addEventListener("input", renderTable);
+    });
+  </script>
+</body>
+</html>
